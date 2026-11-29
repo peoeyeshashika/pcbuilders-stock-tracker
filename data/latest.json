@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T11:15:00.286Z",
+  "scraped_at": "2026-11-29T11:17:09.924Z",
   "counts": {
     "products": 1092,
-    "qty_known": 500,
+    "qty_known": 501,
     "qty_hidden": 41,
-    "backorder": 551,
+    "backorder": 550,
     "out_of_stock": 0,
-    "sum_qty": 1143,
-    "total_value": 32790990
+    "sum_qty": 1144,
+    "total_value": 32833990
   },
   "products": [
     {
@@ -4990,6 +4990,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-68.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 47854,
+      "name": "NZXT C850 Gold Core 850 Watt 80 PLUS Gold Fully Modular Power Supply (10 YEARS WARRANTY)",
+      "sku": "PSU-NEW-NZXT-C850-GOLD-CORE-850-WATT",
+      "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c850-gold-core-850-watt-gold/",
+      "price_lkr": 43000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-51.png",
+      "categories": "Power Supplies, PC Components"
     },
     {
       "id": 47842,
@@ -12220,21 +12235,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-53.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 47854,
-      "name": "NZXT C850 Gold Core 850 Watt 80 PLUS Gold Fully Modular Power Supply (10 YEARS WARRANTY)",
-      "sku": "PSU-NEW-NZXT-C850-GOLD-CORE-850-WATT",
-      "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c850-gold-core-850-watt-gold/",
-      "price_lkr": 43000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-51.png",
-      "categories": "Power Supplies, PC Components"
     },
     {
       "id": 47847,
