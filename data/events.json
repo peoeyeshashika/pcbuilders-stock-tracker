@@ -2302,5 +2302,21 @@
     "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png",
     "categories": "SIM RACING, Steering Wheels"
+  },
+  {
+    "at": "2026-11-29T09:51:14.409Z",
+    "date": "2026-11-29",
+    "direction": "decrease",
+    "id": 49716,
+    "name": "Corsair Vengeance RGB LPX 8GB (8&#215;1) DDR5 5200MHz Memory (10 YEARS WARRANTY)",
+    "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-LPX-8GB-8X1-DDR5-5",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 53000,
+    "value": 53000,
+    "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-lpx-8gb-8x1-ddr5-5-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-04T120908.761.png",
+    "categories": "Desktop RAM, Memory, PC Components"
   }
 ]

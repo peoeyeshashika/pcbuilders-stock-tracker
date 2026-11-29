@@ -1807,8 +1807,21 @@
   {
     "date": "2026-11-29",
     "compared_to": "2026-11-29 open",
-    "generated_at": "2026-11-29T09:49:15.581Z",
+    "generated_at": "2026-11-29T09:51:14.462Z",
     "decreases": [
+      {
+        "id": 49716,
+        "name": "Corsair Vengeance RGB LPX 8GB (8&#215;1) DDR5 5200MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-LPX-8GB-8X1-DDR5-5",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 53000,
+        "value": 53000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-lpx-8gb-8x1-ddr5-5-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-04T120908.761.png"
+      },
       {
         "id": 43564,
         "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
@@ -1865,14 +1878,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 1,
-      "decrease_units": 3,
+      "decrease_units": 4,
       "increase_units": 4,
-      "decrease_value": 58000,
+      "decrease_value": 111000,
       "increase_value": 7200,
-      "net_units": 1,
-      "net_value": -50800
+      "net_units": 0,
+      "net_value": -103800
     }
   }
 ]
