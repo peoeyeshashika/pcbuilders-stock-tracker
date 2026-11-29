@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T09:05:09.284Z",
+  "scraped_at": "2026-11-29T09:07:16.977Z",
   "counts": {
-    "products": 1092,
-    "qty_known": 497,
+    "products": 1091,
+    "qty_known": 496,
     "qty_hidden": 41,
     "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1141,
-    "total_value": 32398490
+    "sum_qty": 1140,
+    "total_value": 32395490
   },
   "products": [
     {
@@ -3070,21 +3070,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/5qG1QjE969UvDF7ddsxo47kK3mpP3nsSfXVEC80X.webp",
       "categories": "Gaming Peripherals, Mouse"
-    },
-    {
-      "id": 61028,
-      "name": "FANTECH MARS II HQ54 WIRED GAMING HEADSET (6 MONTHS WARRANTY)",
-      "sku": "HS-NEW-FANTECH-MARS-II-HQ54-WIRED-GAMING",
-      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-mars-ii-hq54-wired-gaming/",
-      "price_lkr": 3000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/hq54-official-500x625.png",
-      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 60999,
