@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T08:29:19.783Z",
+  "scraped_at": "2026-11-29T08:31:28.165Z",
   "counts": {
-    "products": 1096,
-    "qty_known": 501,
+    "products": 1094,
+    "qty_known": 499,
     "qty_hidden": 41,
     "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1145,
-    "total_value": 32461990
+    "sum_qty": 1143,
+    "total_value": 32454990
   },
   "products": [
     {
@@ -3357,21 +3357,6 @@
       "categories": "Action Figures"
     },
     {
-      "id": 55465,
-      "name": "SUPER DRAGON BALL HERO ACTION FIGURERS – 11cm",
-      "sku": "ACC-NEW-SUPER-DRAGON-BALL-HERO-ACTION-FIGURERS&amp;#8211;",
-      "permalink": "https://pcbuilders.lk/super-action-figurers-11cm/",
-      "price_lkr": 4000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T145216.591.png",
-      "categories": "Action Figures"
-    },
-    {
       "id": 55462,
       "name": "DRAGON BALL Z SET ACTION FIGURERS – 8cm",
       "sku": "ACC-NEW-DRAGON-BALL-Z-SET-ACTION-FIGURERS&amp;#8212;8CM",
@@ -3564,21 +3549,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T105201.617.png",
-      "categories": "Action Figures"
-    },
-    {
-      "id": 55391,
-      "name": "BANPRESTO BLOOD ACTION FIGURE – 18cm",
-      "sku": "ACC-NEW-BANPRESTO-BLOOD-ACTION-FIGURE&amp;#8212;18CM",
-      "permalink": "https://pcbuilders.lk/banpresto-action-figure-18cm-2/",
-      "price_lkr": 3000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T104154.341.png",
       "categories": "Action Figures"
     },
     {
