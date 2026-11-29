@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T04:41:07.789Z",
+  "scraped_at": "2026-11-29T04:43:04.097Z",
   "counts": {
-    "products": 1095,
-    "qty_known": 500,
+    "products": 1096,
+    "qty_known": 501,
     "qty_hidden": 41,
     "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 32170290
+    "sum_qty": 1146,
+    "total_value": 32210290
   },
   "products": [
     {
@@ -223,7 +223,7 @@
     },
     {
       "id": 66275,
-      "name": "NB-A5C ERGONOMIC DUAL DESK 17&#8243;-32&#8243; MONITOR ARM",
+      "name": "NB-A5C ERGONOMIC DUAL DESK 17&#8243;-32&#8243; MONITOR ARM (1 YEARS WARRANTY)",
       "sku": "MON-NEW-NB-A5C-ERGONOMIC-DUAL-DESK-17-32-MONITOR-ARM",
       "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
       "price_lkr": 19500,
@@ -5994,6 +5994,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-01T140214.677.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 39625,
+      "name": "SOEYI V100 BLACK CASING WITH 400W POWER SUPPLY",
+      "sku": "CASE-NEW-SOEYI-V100-BLACK-400W",
+      "permalink": "https://pcbuilders.lk/soeyi-case-new-soeyi-v100-black-400w-black/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "4 in stock",
+      "qty": 4,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-01T140010.895.png",
       "categories": "PC Cases, PC Components"
     },
     {
