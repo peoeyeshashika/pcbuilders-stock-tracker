@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T04:55:11.472Z",
+  "scraped_at": "2026-11-29T04:57:04.427Z",
   "counts": {
     "products": 1095,
     "qty_known": 500,
@@ -30,7 +30,7 @@
       "id": 66456,
       "name": "Lenovo LEGION Slim 5 16AHP9 | Ryzen 7-8845HS | 16GB RAM | 512GB NVMe SSD | RTX 4050 6GB GPU LAPTOP (USED ITEM)",
       "sku": "LAP-USED-LENOVO-LEGION-SLIM-5-16AHP9-RYZEN-7-8845HS-16",
-      "permalink": "https://pcbuilders.lk/used-lenovo-lap-new-lenovo-legion-slim-5-16ahp9-ryzen-7-8845hs-16-512gb/",
+      "permalink": "https://pcbuilders.lk/used-lenovo-lap-used-lenovo-legion-slim-5-16ahp9-ryzen-7-8845hs-16-512gb/",
       "price_lkr": 360000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
@@ -39,7 +39,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-28T125850.634.png",
-      "categories": "Used Laptops, New Laptops"
+      "categories": "Used Laptops"
     },
     {
       "id": 66433,
@@ -3954,7 +3954,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-65.png",
-      "categories": "Used Laptops, Laptops, New Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 54197,
