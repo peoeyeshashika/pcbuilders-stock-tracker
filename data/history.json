@@ -1807,8 +1807,21 @@
   {
     "date": "2026-11-29",
     "compared_to": "2026-11-29 open",
-    "generated_at": "2026-11-29T07:39:01.801Z",
+    "generated_at": "2026-11-29T07:41:12.562Z",
     "decreases": [
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
+      },
       {
         "id": 65387,
         "name": "R8 KEYBOARD – GWK1000 COMBO KIT (6 MONTHS WARRANTY)",
@@ -1852,14 +1865,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 3,
       "increase_items": 1,
-      "decrease_units": 2,
+      "decrease_units": 3,
       "increase_units": 4,
-      "decrease_value": 13000,
+      "decrease_value": 58000,
       "increase_value": 7200,
-      "net_units": 2,
-      "net_value": -5800
+      "net_units": 1,
+      "net_value": -50800
     }
   }
 ]
