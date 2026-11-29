@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T07:09:07.789Z",
+  "scraped_at": "2026-11-29T07:11:11.553Z",
   "counts": {
     "products": 1096,
     "qty_known": 501,
     "qty_hidden": 41,
     "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1141,
-    "total_value": 32497990
+    "sum_qty": 1146,
+    "total_value": 32506990
   },
   "products": [
     {
@@ -5763,8 +5763,8 @@
       "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-white-pwm-white/",
       "price_lkr": 1800,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "6 in stock",
+      "qty": 6,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16455,5 +16455,5 @@
   "baseline": false,
   "previous_date": "2026-11-29 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

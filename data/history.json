@@ -1807,7 +1807,7 @@
   {
     "date": "2026-11-29",
     "compared_to": "2026-11-29 open",
-    "generated_at": "2026-11-29T07:09:07.819Z",
+    "generated_at": "2026-11-29T07:11:11.587Z",
     "decreases": [
       {
         "id": 65387,
@@ -1823,19 +1823,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T125015.422-500x494.png"
       },
       {
-        "id": 42281,
-        "name": "casing fans – 4 pro white – pwm",
-        "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-WHITE&amp;#8212;PWM",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 1800,
-        "value": 1800,
-        "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-white-pwm-white/",
-        "categories": "Case Fans, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T155611.810.png"
-      },
-      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -1849,16 +1836,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 42281,
+        "name": "casing fans – 4 pro white – pwm",
+        "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-WHITE&amp;#8212;PWM",
+        "from": 2,
+        "to": 6,
+        "delta": 4,
+        "price_lkr": 1800,
+        "value": 7200,
+        "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-white-pwm-white/",
+        "categories": "Case Fans, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T155611.810.png"
+      }
+    ],
     "totals": {
-      "decrease_items": 3,
-      "increase_items": 0,
-      "decrease_units": 3,
-      "increase_units": 0,
-      "decrease_value": 14800,
-      "increase_value": 0,
-      "net_units": -3,
-      "net_value": -14800
+      "decrease_items": 2,
+      "increase_items": 1,
+      "decrease_units": 2,
+      "increase_units": 4,
+      "decrease_value": 13000,
+      "increase_value": 7200,
+      "net_units": 2,
+      "net_value": -5800
     }
   }
 ]
