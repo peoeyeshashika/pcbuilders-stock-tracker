@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T04:01:09.124Z",
+  "scraped_at": "2026-11-29T04:03:07.112Z",
   "counts": {
     "products": 1094,
-    "qty_known": 500,
+    "qty_known": 499,
     "qty_hidden": 41,
-    "backorder": 553,
+    "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1143,
-    "total_value": 32107290
+    "sum_qty": 1142,
+    "total_value": 32042790
   },
   "products": [
     {
@@ -4344,21 +4344,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/chr14-meetion-official.png",
-      "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
-    },
-    {
-      "id": 51642,
-      "name": "MEETION CHR31 Breathable Ergonomic Gaming Chair with Footrest (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-MEETION-CHR31-BREATHABLE-GAMING-CHAIR-FO",
-      "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-chr31-breathable-gaming-chair-fo/",
-      "price_lkr": 64500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/chr31-meetion-official.png",
       "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
     },
     {
@@ -12010,6 +11995,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
       "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 48434,
+      "name": "MSI Pro MP245PG E14 23.8&#8243; Inch 144Hz 1ms FHD Ultra Slim Frameless Monitor With Adjustatble Stand (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-MSI-PRO-MP245PG-E14-23-8-INCH-144HZ-1MS-",
+      "permalink": "https://pcbuilders.lk/msi-pro-mp245pg-2/",
+      "price_lkr": 53000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T155353.802.png",
+      "categories": "Monitors, Monitors &amp;amp; Display"
     },
     {
       "id": 48415,
