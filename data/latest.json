@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T11:13:06.448Z",
+  "scraped_at": "2026-11-29T11:15:00.286Z",
   "counts": {
     "products": 1092,
-    "qty_known": 499,
+    "qty_known": 500,
     "qty_hidden": 41,
-    "backorder": 552,
+    "backorder": 551,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 32612990
+    "sum_qty": 1143,
+    "total_value": 32790990
   },
   "products": [
     {
@@ -4074,6 +4074,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-21T142455.083.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53654,
+      "name": "ASUS ROG STRIX Z890-F GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-F-GAMING-WIFI",
+      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-f-gaming-wifi/",
+      "price_lkr": 178000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-z890-f-gaming-wifi-box-500.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -11335,21 +11350,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T124658.245.png",
       "categories": "Mini PCs &amp;amp; All-in-One"
-    },
-    {
-      "id": 53654,
-      "name": "ASUS ROG STRIX Z890-F GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-F-GAMING-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-f-gaming-wifi/",
-      "price_lkr": 178000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-z890-f-gaming-wifi-box-500.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 53650,
