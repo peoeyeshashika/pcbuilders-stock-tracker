@@ -1807,7 +1807,7 @@
   {
     "date": "2026-11-29",
     "compared_to": "2026-11-29 open",
-    "generated_at": "2026-11-29T11:19:12.286Z",
+    "generated_at": "2026-11-29T11:21:07.689Z",
     "decreases": [
       {
         "id": 49716,
@@ -1849,6 +1849,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T125015.422-500x494.png"
       },
       {
+        "id": 49145,
+        "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS &#038; 6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 11000,
+        "value": 11000,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -1878,14 +1891,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 1,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 4,
-      "decrease_value": 111000,
+      "decrease_value": 122000,
       "increase_value": 7200,
-      "net_units": 0,
-      "net_value": -103800
+      "net_units": -1,
+      "net_value": -114800
     }
   }
 ]
