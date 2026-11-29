@@ -1,14 +1,14 @@
 {
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T09:01:29.879Z",
+  "scraped_at": "2026-11-29T09:03:06.577Z",
   "counts": {
     "products": 1092,
-    "qty_known": 498,
+    "qty_known": 497,
     "qty_hidden": 41,
-    "backorder": 553,
+    "backorder": 554,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 32446990
+    "sum_qty": 1141,
+    "total_value": 32398490
   },
   "products": [
     {
@@ -4315,21 +4315,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
       "categories": "Keyboards, Gaming Peripherals"
-    },
-    {
-      "id": 51647,
-      "name": "MEETION CHR14 Professional Racing Gaming Chair Orange (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-MEETION-CHR14-PROFESSIONAL-GAMING-CHAIR",
-      "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-chr14-professional-gaming-chair/",
-      "price_lkr": 48500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/chr14-meetion-official.png",
-      "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
     },
     {
       "id": 51473,
@@ -9002,6 +8987,21 @@
       "sku": "LAP-USED-DELL-LATITUDE-5420-INTEL-CORE-I5-11TH-GEN-16GB-256G",
       "permalink": "https://pcbuilders.lk/dell-latitude-5420-14-0-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
       "price_lkr": 101000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
+      "categories": "Used Laptops, Laptops"
+    },
+    {
+      "id": 62412,
+      "name": "DELL LATITUDE 5430 14.0&#8243; INTEL CORE I5 12TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
+      "sku": "LAP-USED-DELL-LATITUDE-5430-INTEL-CORE-I5-12TH-GEN-16GB-256G",
+      "permalink": "https://pcbuilders.lk/dell-latitude-5430-14-0-intel-core-i5-12th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
+      "price_lkr": 126500,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
