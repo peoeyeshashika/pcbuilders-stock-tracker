@@ -1904,18 +1904,32 @@
   {
     "date": "2026-11-30",
     "compared_to": "2026-11-30 open",
-    "generated_at": "2026-11-30T07:45:09.656Z",
-    "decreases": [],
+    "generated_at": "2026-11-30T07:47:25.924Z",
+    "decreases": [
+      {
+        "id": 50263,
+        "name": "MSI Pro MP225 E12VL 21.5&#8243; Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
+        "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 28000,
+        "value": 28000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 28000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -28000
     }
   }
 ]

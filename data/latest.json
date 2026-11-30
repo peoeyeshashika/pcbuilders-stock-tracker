@@ -1,14 +1,14 @@
 {
   "date": "2026-11-30",
-  "scraped_at": "2026-11-30T07:45:09.615Z",
+  "scraped_at": "2026-11-30T07:47:25.886Z",
   "counts": {
-    "products": 1093,
-    "qty_known": 503,
+    "products": 1092,
+    "qty_known": 502,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1145,
-    "total_value": 32890990
+    "sum_qty": 1143,
+    "total_value": 32816990
   },
   "products": [
     {
@@ -4428,8 +4428,8 @@
       "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
       "price_lkr": 28000,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7209,21 +7209,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-19T155740.477.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 25133,
-      "name": "ASUS PRIME B760M-K DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-PRIME-B760M-K-DDR4",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-b760m-k-ddr4/",
-      "price_lkr": 46000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-19T114840.417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -16410,5 +16395,5 @@
   "baseline": false,
   "previous_date": "2026-11-30 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
