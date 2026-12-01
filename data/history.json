@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T10:27:14.981Z",
+    "generated_at": "2026-12-01T10:29:07.613Z",
     "decreases": [
       {
         "id": 48531,
@@ -1975,6 +1975,19 @@
         "permalink": "https://pcbuilders.lk/auto-27/",
         "categories": "NVMe SSD",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-05T112117.190.png"
+      },
+      {
+        "id": 62147,
+        "name": "THERMALTAKE Smart BX3 Pro 850W POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-850W-80-PLUS-BRONZE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 29500,
+        "value": 29500,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-850w-80-plus-bronze/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T153258.496.png"
       },
       {
         "id": 28030,
@@ -2110,14 +2123,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 1,
-      "decrease_units": 11,
+      "decrease_units": 12,
       "increase_units": 1,
-      "decrease_value": 236950,
+      "decrease_value": 266450,
       "increase_value": 15500,
-      "net_units": -10,
-      "net_value": -221450
+      "net_units": -11,
+      "net_value": -250950
     }
   }
 ]

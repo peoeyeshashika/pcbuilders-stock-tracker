@@ -2574,5 +2574,21 @@
     "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm015-honeycomb-gaming/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/gm015-meetion-official.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-01T10:29:07.586Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 62147,
+    "name": "THERMALTAKE Smart BX3 Pro 850W POWER SUPPLY (5 YEARS WARRANTY)",
+    "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-850W-80-PLUS-BRONZE",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 29500,
+    "value": 29500,
+    "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-850w-80-plus-bronze/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T153258.496.png",
+    "categories": "PC Components, Power Supplies"
   }
 ]
