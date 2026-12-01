@@ -2606,5 +2606,21 @@
     "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png",
     "categories": "Earbuds, Mobile, Mobile Accessories"
+  },
+  {
+    "at": "2026-12-01T11:07:22.135Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 49642,
+    "name": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Graphics Card ( 3 YEARS WARRANTY )",
+    "sku": "GPU-NEW-ASUS-DUAL-RTX-5060-8GB-GDDR7-OC",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 180000,
+    "value": 180000,
+    "permalink": "https://pcbuilders.lk/asus-rtx-5060-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T160158.730.png",
+    "categories": "Graphics Cards, PC Components"
   }
 ]

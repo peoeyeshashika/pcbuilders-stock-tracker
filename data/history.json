@@ -1948,8 +1948,21 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T11:05:16.530Z",
+    "generated_at": "2026-12-01T11:07:22.171Z",
     "decreases": [
+      {
+        "id": 49642,
+        "name": "ASUS Dual GeForce RTX 5060 8GB GDDR7 OC Graphics Card ( 3 YEARS WARRANTY )",
+        "sku": "GPU-NEW-ASUS-DUAL-RTX-5060-8GB-GDDR7-OC",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 180000,
+        "value": 180000,
+        "permalink": "https://pcbuilders.lk/asus-rtx-5060-8gb/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T160158.730.png"
+      },
       {
         "id": 48531,
         "name": "Jungle Leopard CHILL ARC CA360 LIQUID COOLER – BLACK (3 YEARS WARRANTY)",
@@ -2136,14 +2149,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 1,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 1,
-      "decrease_value": 274950,
+      "decrease_value": 454950,
       "increase_value": 15500,
-      "net_units": -12,
-      "net_value": -259450
+      "net_units": -13,
+      "net_value": -439450
     }
   }
 ]
