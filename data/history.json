@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T07:27:11.087Z",
+    "generated_at": "2026-12-01T07:29:16.393Z",
     "decreases": [
       {
         "id": 48531,
@@ -1975,6 +1975,19 @@
         "permalink": "https://pcbuilders.lk/auto-27/",
         "categories": "NVMe SSD",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-05T112117.190.png"
+      },
+      {
+        "id": 28030,
+        "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-CX650-CERTIFIED",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png"
       },
       {
         "id": 61557,
@@ -2042,6 +2055,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
       },
       {
+        "id": 61177,
+        "name": "MEETION GM19 Programmable RGB Gaming Mouse (1 YEAR WARRANTY)",
+        "sku": "MOU-NEW-MEETION-GM19-PROGRAMMABLE-RGB",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -2057,14 +2083,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 10,
       "increase_items": 0,
-      "decrease_units": 8,
+      "decrease_units": 10,
       "increase_units": 0,
-      "decrease_value": 206650,
+      "decrease_value": 233150,
       "increase_value": 0,
-      "net_units": -8,
-      "net_value": -206650
+      "net_units": -10,
+      "net_value": -233150
     }
   }
 ]

@@ -2494,5 +2494,37 @@
     "permalink": "https://pcbuilders.lk/computer-4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
     "categories": "Power Cables, Cables &amp;amp; Adapters"
+  },
+  {
+    "at": "2026-12-01T07:29:16.357Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 61177,
+    "name": "MEETION GM19 Programmable RGB Gaming Mouse (1 YEAR WARRANTY)",
+    "sku": "MOU-NEW-MEETION-GM19-PROGRAMMABLE-RGB",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png",
+    "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-01T07:29:16.357Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 28030,
+    "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+    "sku": "PSU-NEW-CORSAIR-CX650-CERTIFIED",
+    "from": 10,
+    "to": 9,
+    "delta": -1,
+    "price_lkr": 22500,
+    "value": 22500,
+    "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png",
+    "categories": "PC Components, Power Supplies"
   }
 ]
