@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T12:19:22.160Z",
+    "generated_at": "2026-12-01T12:21:24.013Z",
     "decreases": [
       {
         "id": 49642,
@@ -2042,6 +2042,32 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-57.png"
       },
       {
+        "id": 47687,
+        "name": "Gamdias Aura GP650 – 650 WATT Efficient Power Supply (2 YEARS WARRANTY)",
+        "sku": "PSU-NEW-GAMDIAS-AURA-GP650&amp;#8212;650-WATT-EFFICIENT",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-aura-gp650-650-watt-efficient/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T113746.739.png"
+      },
+      {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      },
+      {
         "id": 27962,
         "name": "LOGITECH G402 HYPERION FURY FPS GAMING MOUSE (2 YEARS WARRANTY)",
         "sku": "MOU-NEW-LOGITECH-G402-HYPERION-FURY-FPS",
@@ -2092,6 +2118,19 @@
         "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
         "categories": "Earbuds, Mobile, Mobile Accessories",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
+      {
+        "id": 65845,
+        "name": "RUIX X4000 SE Fixed RGB AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-RUIX-X4000-SE-FIXED-RGB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/ruix-cool-new-ruix-x4000-se-fixed-rgb/",
+        "categories": "Air Coolers",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-15T095249.088.png"
       },
       {
         "id": 61177,
@@ -2175,14 +2214,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 18,
       "increase_items": 2,
-      "decrease_units": 15,
+      "decrease_units": 18,
       "increase_units": 2,
-      "decrease_value": 458550,
+      "decrease_value": 489050,
       "increase_value": 36000,
-      "net_units": -13,
-      "net_value": -422550
+      "net_units": -16,
+      "net_value": -453050
     }
   }
 ]
