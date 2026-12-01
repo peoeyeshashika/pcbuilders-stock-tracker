@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "scraped_at": "2026-12-01T11:19:20.794Z",
+  "scraped_at": "2026-12-01T11:21:12.964Z",
   "counts": {
     "products": 1081,
     "qty_known": 485,
@@ -7902,6 +7902,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 66591,
+      "name": "MSI PRO B760M P DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-USED-MSI-PRO-B760M-P-DDR5-3",
+      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-pro-b760m-p-ddr5-copy/",
+      "price_lkr": 47500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-08-26T103532.378.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 66365,
       "name": "Koorui G2511X 24.5″ FHD 240Hz Fast IPS Gaming Monitor (3 YEARS WARRANTY)",
       "sku": "MON-NEW-KOORUI-G2511X-24-5-FHD-240HZ-FAST-IPS",
@@ -8995,21 +9010,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-20T141910.143.png",
       "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 61639,
-      "name": "THERMALRIGHT ASSASSIN X120 REDEFINED DIGITAL ARGB WHITE AIR COOLER (3 YEARS WARRANTY)",
-      "sku": "COOL-TR-AX120-DIG-WH",
-      "permalink": "https://pcbuilders.lk/thermalright-assassin-x120-redefined-digital-argb-white-cooler/",
-      "price_lkr": 12000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-assassin-x120-redefined-digital-argb-white-air-cooler-official-500x625.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 61639,
