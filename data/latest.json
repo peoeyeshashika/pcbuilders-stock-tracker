@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "scraped_at": "2026-12-01T05:51:20.090Z",
+  "scraped_at": "2026-12-01T05:53:18.577Z",
   "counts": {
     "products": 1083,
-    "qty_known": 501,
+    "qty_known": 487,
     "qty_hidden": 41,
-    "backorder": 541,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 32773990
+    "sum_qty": 1120,
+    "total_value": 31418040
   },
   "products": [
     {
@@ -273,8 +273,8 @@
       "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
       "price_lkr": 9500,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -927,21 +927,6 @@
       "categories": "Combo Kits"
     },
     {
-      "id": 65319,
-      "name": "UGREEN 3 Meter 8K@60Hz HDMI to HDMI Cable – HD171 – 25911 (18 Months Warranty)",
-      "sku": "CABLE-NEW-UGREEN-3-METER-8K-60HZ-HDMI-TO-HDMI-CABLE-HD1",
-      "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-3-meter-8k-60hz-hdmi-to-hdmi-cable-hd1/",
-      "price_lkr": 5900,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T144045.526.png",
-      "categories": "HDMI Cables"
-    },
-    {
       "id": 65308,
       "name": "UGREEN HDMI USB/Type-C 2K 30Hz USB Video Capture Card – CM629 – 15389 (18 MONTHS Warranty)",
       "sku": "CAPTURE-NEW-UGREEN-HDMI-USB-TYPE-C-2K-30HZ-USB-VIDEO-CAPT",
@@ -1098,8 +1083,8 @@
       "permalink": "https://pcbuilders.lk/auto-27/",
       "price_lkr": 60000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -1150,21 +1135,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T152331.899.png",
       "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 64928,
-      "name": "AORUS GeForce RTX 3070 Ti MASTER 8GB GRAPHIC CARD (USED ITEM)",
-      "sku": "GPU-NEW-AORUS-GEFORCE-RTX-3070-TI-MASTER-8GB",
-      "permalink": "https://pcbuilders.lk/used-aorus-rtx-3070-ti-8gb/",
-      "price_lkr": 150000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-28T163304.849-500x466.png",
-      "categories": "Graphics Cards"
     },
     {
       "id": 64922,
@@ -2733,28 +2703,13 @@
       "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid1200-1200va-line-interactive-ups/",
       "price_lkr": 21900,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png",
-      "categories": "UPS, PC Components"
-    },
-    {
-      "id": 61545,
-      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
-      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
-      "price_lkr": 29500,
-      "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
-      "categories": "Steering Wheels, SIM RACING"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png",
+      "categories": "UPS, PC Components"
     },
     {
       "id": 61221,
@@ -2815,21 +2770,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-2-500x625.webp",
       "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 61192,
-      "name": "MEETION Magic A68 65% Magnetic Switch Hot-Swap Gaming Keyboard (1 YEAR WARRANTY)",
-      "sku": "KB-NEW-MEETION-MAGIC-A68-MAGNETIC-SWITCH",
-      "permalink": "https://pcbuilders.lk/meetion-magic-a68-65-magnetic-switch-hot-swap-gaming-keyboard-1-year-warranty/",
-      "price_lkr": 15900,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-a68-genuine-transparent-500x625.png",
-      "categories": "Gaming Peripherals, Keyboards"
     },
     {
       "id": 61190,
@@ -4062,21 +4002,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 53654,
-      "name": "ASUS ROG STRIX Z890-F GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-F-GAMING-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-f-gaming-wifi/",
-      "price_lkr": 178000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-z890-f-gaming-wifi-box-500.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 53622,
       "name": "DDR4 8GB 2666MHZ LAPTOP RAM (USED ITEM)",
       "sku": "RAM-USED-DDR4-8GB-2666MHZ-LAPTOP",
@@ -4149,21 +4074,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T105042.748.png",
-      "categories": "Network Cables, Cables &amp;amp; Adapters"
-    },
-    {
-      "id": 53227,
-      "name": "Ethernet Patch Internet White Cable Cat 6 – 15M",
-      "sku": "ACC-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT&amp;#8211;3",
-      "permalink": "https://pcbuilders.lk/ethernet-acc-new-ethernet-patch-internet-white-cable-cat-3-white/",
-      "price_lkr": 1000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T103957.359.png",
       "categories": "Network Cables, Cables &amp;amp; Adapters"
     },
     {
@@ -4330,21 +4240,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
       "categories": "Keyboards, Gaming Peripherals"
-    },
-    {
-      "id": 51647,
-      "name": "MEETION CHR14 Professional Racing Gaming Chair Orange (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-MEETION-CHR14-PROFESSIONAL-GAMING-CHAIR",
-      "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-chr14-professional-gaming-chair-orange/",
-      "price_lkr": 48500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/chr14-meetion-official.png",
-      "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
     },
     {
       "id": 51473,
@@ -4533,8 +4428,8 @@
       "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-hd-1080p-30fps-webcam-cm678-15728/",
       "price_lkr": 10750,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4908,8 +4803,8 @@
       "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-chill-arc-ca360-black-black/",
       "price_lkr": 74000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4990,21 +4885,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-68.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
-    },
-    {
-      "id": 47842,
-      "name": "NZXT C1000 Gold Core 1000 Watt 80 PLUS Gold Fully Modular Power Supply (10 YEARS WARRANTY)",
-      "sku": "PSU-NEW-NZXT-C1000-GOLD-CORE-1000-WATT",
-      "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c1000-gold-core-1000-watt-gold/",
-      "price_lkr": 49500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-45.png",
-      "categories": "Power Supplies, PC Components"
     },
     {
       "id": 47756,
@@ -5830,21 +5710,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T132522.314.png",
       "categories": "Case Fans, PC Components"
-    },
-    {
-      "id": 40588,
-      "name": "KOORUI G3441XC 34&#8243; 21:9 Curved UHD 240Hz 1ms Gaming Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-KOORUI-G3441XC-34-21-9-CURVED-UHD-240HZ-",
-      "permalink": "https://pcbuilders.lk/koorui-g3441xc/",
-      "price_lkr": 99000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x433.png",
-      "categories": "Monitors, Monitors &amp;amp; Display"
     },
     {
       "id": 40558,
@@ -6693,8 +6558,8 @@
       "permalink": "https://pcbuilders.lk/logitech-z313/",
       "price_lkr": 18000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6933,8 +6798,8 @@
       "permalink": "https://pcbuilders.lk/logitech-mou-new-logitech-g402-hyperion-fury-fps/",
       "price_lkr": 12000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7002,21 +6867,6 @@
       "categories": "WiFi Adapters, Networking &amp;amp; Connectivity"
     },
     {
-      "id": 27671,
-      "name": "Corsair Vengeance RGB 48GB (2X24) DDR5 CUDIMM DRAM 8200MHz Intel XMP Memory (10 YEARS WARRANTY)",
-      "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-48GB-2X24-DDR5-CUD",
-      "permalink": "https://pcbuilders.lk/corsair-vengeance-rgb-48gb-ddr5-8200mhz/",
-      "price_lkr": 290000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T113939.104.png",
-      "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
       "id": 27060,
       "name": "INTEL I5 – 9400 DESKTOP PROCESSOR (USED ITEM)",
       "sku": "CPU-USED-INTEL-I5-9400-DESKTOP",
@@ -7062,21 +6912,6 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
-      "id": 26540,
-      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-ULTRA-9-285K-24-THREADS-24-CORES",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
-      "price_lkr": 192500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 25905,
       "name": "ASUS PRIME B250M – K MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-ASUS-PRIME-B250M-K",
@@ -7120,21 +6955,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 25552,
-      "name": "FANTECH ALTO 7.1 HG26 RGB HEADSET GAMING (6 MONTHS WARRANTY)",
-      "sku": "HS-NEW-FANTECH-ALTO-7-1-HG26-RGB-HEADSET-GAMING",
-      "permalink": "https://pcbuilders.lk/fantech-alto-7/",
-      "price_lkr": 10500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-21.png",
-      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 25502,
@@ -7248,8 +7068,8 @@
       "permalink": "https://pcbuilders.lk/computer-4/",
       "price_lkr": 500,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7420,21 +7240,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 21929,
-      "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
-      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
-      "price_lkr": 12000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png",
-      "categories": "Gaming Peripherals, Microphones"
     },
     {
       "id": 21541,
@@ -7929,21 +7734,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/05/image-removebg-preview-96-2.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 20642,
-      "name": "THERMALTAKE AH T600 FULL-TOWER GAMING BLACK",
-      "sku": "CASE-NEW-THERMALTAKE-AH-T600-FULL-TOWER-GAMING-BL",
-      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-ah-t600-full-tower-gaming-bl-black/",
-      "price_lkr": 67000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/image-removebg-preview-2023-10-04T013648.010.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -8515,6 +8305,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T143423.048-500x496.png",
       "categories": "Monitors"
+    },
+    {
+      "id": 65319,
+      "name": "UGREEN 3 Meter 8K@60Hz HDMI to HDMI Cable – HD171 – 25911 (18 Months Warranty)",
+      "sku": "CABLE-NEW-UGREEN-3-METER-8K-60HZ-HDMI-TO-HDMI-CABLE-HD1",
+      "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-3-meter-8k-60hz-hdmi-to-hdmi-cable-hd1/",
+      "price_lkr": 5900,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T144045.526.png",
+      "categories": "HDMI Cables"
     },
     {
       "id": 65083,
@@ -9447,6 +9252,21 @@
       "categories": "Steering Wheels, SIM RACING"
     },
     {
+      "id": 61545,
+      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
+      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
+      "price_lkr": 29500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
+      "categories": "Steering Wheels, SIM RACING"
+    },
+    {
       "id": 61234,
       "name": "MEETION BK200 Smart Dual RGB Ambient Lighting Towers (1 YEAR WARRANTY)",
       "sku": "ACC-NEW-MEETION-BK200-SMART-DUAL-RGB-LIGHT-TOWERS",
@@ -9730,6 +9550,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c490-meetion-official-500x625.png",
       "categories": "Combo Kits, Gaming Peripherals"
+    },
+    {
+      "id": 61192,
+      "name": "MEETION Magic A68 65% Magnetic Switch Hot-Swap Gaming Keyboard (1 YEAR WARRANTY)",
+      "sku": "KB-NEW-MEETION-MAGIC-A68-MAGNETIC-SWITCH",
+      "permalink": "https://pcbuilders.lk/meetion-magic-a68-65-magnetic-switch-hot-swap-gaming-keyboard-1-year-warranty/",
+      "price_lkr": 15900,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-a68-genuine-transparent-500x625.png",
+      "categories": "Gaming Peripherals, Keyboards"
     },
     {
       "id": 61186,
@@ -11367,6 +11202,21 @@
       "categories": "Mini PCs &amp;amp; All-in-One"
     },
     {
+      "id": 53654,
+      "name": "ASUS ROG STRIX Z890-F GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-F-GAMING-WIFI",
+      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-f-gaming-wifi/",
+      "price_lkr": 178000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-z890-f-gaming-wifi-box-500.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 53650,
       "name": "ASUS PRIME B840M-A WIFI-CSM MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-NEW-ASUS-PRIME-B840M-A-WIFI-CSM",
@@ -12249,6 +12099,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-47.png",
+      "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 47842,
+      "name": "NZXT C1000 Gold Core 1000 Watt 80 PLUS Gold Fully Modular Power Supply (10 YEARS WARRANTY)",
+      "sku": "PSU-NEW-NZXT-C1000-GOLD-CORE-1000-WATT",
+      "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c1000-gold-core-1000-watt-gold/",
+      "price_lkr": 49500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-45.png",
       "categories": "Power Supplies, PC Components"
     },
     {
@@ -13510,6 +13375,141 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T134731.910-500x433.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 36738,
+      "name": "KOORUI G2741L 27 Inch UHD Gaming Monitor (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-KOORUI-G2741L-27-INCH-UHD",
+      "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-g2741l-27-inch-uhd/",
+      "price_lkr": 88000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T115441.923-500x433.png",
+      "categories": "Monitors, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 36479,
+      "name": "BenQ GW2491 24 Inch Full HD IPS 100 Hz Eye Care Monitor (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-BENQ-GW2491-24-INCH-FULL-HD-IPS-100-HZ-E",
+      "permalink": "https://pcbuilders.lk/benq-gw2491/",
+      "price_lkr": 34000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-92.png",
+      "categories": "Monitors, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 35571,
+      "name": "UREEN HiTune S5 WS210 White Bluetooth TWS Earbuds – 45761 (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-UREEN-HITUNE-S5-WS210-WHITE-BLUETOOTH-TW",
+      "permalink": "https://pcbuilders.lk/ureen-hitune-s5-white/",
+      "price_lkr": 9950,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-48.png",
+      "categories": "Earbuds, Mobile, Mobile Accessories"
+    },
+    {
+      "id": 35566,
+      "name": "UGREEN HiTune S5 True Wireless Earbuds – WS210 – 45760 (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-UGREEN-HITUNE-S5-TRUE-WIRELESS-EARBUDS-W",
+      "permalink": "https://pcbuilders.lk/ugreen-hitune-s5/",
+      "price_lkr": 9950,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-47.png",
+      "categories": "Earbuds, Mobile, Mobile Accessories"
+    },
+    {
+      "id": 35497,
+      "name": "UGREEN 1Meter 8K Type-C to Display Port Cable – 25157 (1 YEAR WARRANTY)",
+      "sku": "ACC-NEW-UGREEN-1METER-8K-TYPE-C-TO-DISPLAY-PORT-",
+      "permalink": "https://pcbuilders.lk/ugreen-1meter/",
+      "price_lkr": 4500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-33-1.png",
+      "categories": "DisplayPort Cables, Cables &amp;amp; Adapters"
+    },
+    {
+      "id": 35492,
+      "name": "UGREEN Type-C to HDMI Adapter – 40273 (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-UGREEN-TYPE-C-TO-HDMI-ADAPTER&amp;#8212;40273",
+      "permalink": "https://pcbuilders.lk/ugreen-hdmi-adapter-40273/",
+      "price_lkr": 5300,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-32-1.png",
+      "categories": "Converters, Networking &amp;amp; Connectivity"
+    },
+    {
+      "id": 35490,
+      "name": "UGREEN 2 Meter 4K HDMI Cable Male to Male – 10107 (1 YEAR WARRANTY)",
+      "sku": "ACC-NEW-UGREEN-2-METER-4K-HDMI-CABLE-MALE-TO-MAL",
+      "permalink": "https://pcbuilders.lk/ugreen-2-2/",
+      "price_lkr": 2850,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-29-500x480.png",
+      "categories": "HDMI Cables, Cables &amp;amp; Adapters"
+    },
+    {
+      "id": 35487,
+      "name": "UGREEN DP to HDMI Female Converter 4K 30Hz – 40363 (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-UGREEN-DP-TO-HDMI-FEMALE-CONVERTER-4K-30",
+      "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-dp-to-hdmi-female-converter-4k-30/",
+      "price_lkr": 4350,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-31-1.png",
+      "categories": "Converters, Networking &amp;amp; Connectivity"
+    },
+    {
+      "id": 35481,
+      "name": "UGREEN VGA Male To HDMI Female Converter – 50945 (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-UGREEN-MALE-TO-HDMI-FEMALE-CONVERTER&amp;#8212;5",
+      "permalink": "https://pcbuilders.lk/ugreen-female-converter-50945/",
+      "price_lkr": 4500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-30-1.png",
+      "categories": "Converters, Networking &amp;amp; Connectivity"
     },
     {
       "id": 35462,
@@ -16260,5 +16260,5 @@
   "baseline": false,
   "previous_date": "2026-12-01 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 8
 }

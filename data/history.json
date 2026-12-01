@@ -1948,18 +1948,123 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T05:51:20.150Z",
-    "decreases": [],
+    "generated_at": "2026-12-01T05:53:18.616Z",
+    "decreases": [
+      {
+        "id": 48531,
+        "name": "Jungle Leopard CHILL ARC CA360 LIQUID COOLER – BLACK (3 YEARS WARRANTY)",
+        "sku": "COOL-NEW-JUNGLE-LEOPARD-CHILL-ARC-CA360&amp;#8212;BLACK",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 74000,
+        "value": 74000,
+        "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-chill-arc-ca360-black-black/",
+        "categories": "Liquid Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-05-26T114703.036.png"
+      },
+      {
+        "id": 65173,
+        "name": "Lexar THOR PRO 1TB PCIe Gen4X4 NVMe SSD (3 years warranty)",
+        "sku": "SSD-NEW-LEXAR-THOR-PRO-1TB-PCIE-GEN4X4-NVME-SSD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 60000,
+        "value": 60000,
+        "permalink": "https://pcbuilders.lk/auto-27/",
+        "categories": "NVMe SSD",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-05T112117.190.png"
+      },
+      {
+        "id": 61557,
+        "name": "AWP AID1200 1200VA LINE INTERACTIVE UPS (UNIT 5Y / BATTERY 2Y)",
+        "sku": "GEN-NEW-AWP-AID1200-1200VA-LINE-INTERACTIVE-UPS",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 21900,
+        "value": 21900,
+        "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid1200-1200va-line-interactive-ups/",
+        "categories": "UPS, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png"
+      },
+      {
+        "id": 32275,
+        "name": "LOGITECH Z313 2.1 SPEAKER SYSTEM (2 YEARS WARRANTY)",
+        "sku": "GEN-NEW-LOGITECH-Z313-2-1-SPEAKER-SYSTEM",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/logitech-z313/",
+        "categories": "Speakers and Sound, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-57.png"
+      },
+      {
+        "id": 27962,
+        "name": "LOGITECH G402 HYPERION FURY FPS GAMING MOUSE (2 YEARS WARRANTY)",
+        "sku": "MOU-NEW-LOGITECH-G402-HYPERION-FURY-FPS",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/logitech-mou-new-logitech-g402-hyperion-fury-fps/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-14.png"
+      },
+      {
+        "id": 49794,
+        "name": "UGREEN HD 1080P 30FPS Webcam – CM678 – 15728 (1 Year Warranty)",
+        "sku": "GEN-NEW-UGREEN-HD-1080P-30FPS-WEBCAM-CM678-15728",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 10750,
+        "value": 10750,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-hd-1080p-30fps-webcam-cm678-15728/",
+        "categories": "Webcams, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T104822.079.png"
+      },
+      {
+        "id": 66270,
+        "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 9500,
+        "value": 9500,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
+      },
+      {
+        "id": 24694,
+        "name": "COMPUTER CABLE – POWER CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/computer-4/",
+        "categories": "Power Cables, Cables &amp;amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 206650,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -8,
+      "net_value": -206650
     }
   }
 ]
