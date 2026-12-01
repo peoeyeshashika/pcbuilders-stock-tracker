@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T11:11:18.076Z",
+    "generated_at": "2026-12-01T11:13:19.072Z",
     "decreases": [
       {
         "id": 49642,
@@ -2120,6 +2120,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/gm015-meetion-official.png"
       },
       {
+        "id": 65273,
+        "name": "UGREEN Bluetooth 6.0 Adapter Connecting Mouse/Keyboard/ Headset – CM748 – 75073 (18 months Warranty)",
+        "sku": "ACC-NEW-UGREEN-BLUETOOTH-6-0-ADAPTER-CONNECTING-MOUSE",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 3600,
+        "value": 3600,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-bluetooth-6-0-adapter-connecting-mouse/",
+        "categories": "Bluetooth Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T150120.862.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -2135,6 +2148,19 @@
     ],
     "increases": [
       {
+        "id": 35654,
+        "name": "INTEL CORE I5 – 8400 PROCESSOR (USED ITEM)",
+        "sku": "CPU-USED-INTEL-CORE-I5&amp;#8212;8400",
+        "from": 2,
+        "to": 3,
+        "delta": 1,
+        "price_lkr": 20500,
+        "value": 20500,
+        "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-8400/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png"
+      },
+      {
         "id": 61107,
         "name": "ASUS RA04 TUF GAMING K1 RGB GAMING KEYBOARD (1 YEAR WARRANTY)",
         "sku": "KB-NEW-ASUS-RA04-TUF-GAMING-K1-RGB",
@@ -2149,14 +2175,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
-      "increase_items": 1,
-      "decrease_units": 14,
-      "increase_units": 1,
-      "decrease_value": 454950,
-      "increase_value": 15500,
+      "decrease_items": 15,
+      "increase_items": 2,
+      "decrease_units": 15,
+      "increase_units": 2,
+      "decrease_value": 458550,
+      "increase_value": 36000,
       "net_units": -13,
-      "net_value": -439450
+      "net_value": -422550
     }
   }
 ]

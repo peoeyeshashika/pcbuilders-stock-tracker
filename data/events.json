@@ -2622,5 +2622,37 @@
     "permalink": "https://pcbuilders.lk/asus-rtx-5060-8gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T160158.730.png",
     "categories": "Graphics Cards, PC Components"
+  },
+  {
+    "at": "2026-12-01T11:13:19.037Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 65273,
+    "name": "UGREEN Bluetooth 6.0 Adapter Connecting Mouse/Keyboard/ Headset – CM748 – 75073 (18 months Warranty)",
+    "sku": "ACC-NEW-UGREEN-BLUETOOTH-6-0-ADAPTER-CONNECTING-MOUSE",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 3600,
+    "value": 3600,
+    "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-bluetooth-6-0-adapter-connecting-mouse/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T150120.862.png",
+    "categories": "Bluetooth Adapters"
+  },
+  {
+    "at": "2026-12-01T11:13:19.037Z",
+    "date": "2026-12-01",
+    "direction": "increase",
+    "id": 35654,
+    "name": "INTEL CORE I5 – 8400 PROCESSOR (USED ITEM)",
+    "sku": "CPU-USED-INTEL-CORE-I5&amp;#8212;8400",
+    "from": 2,
+    "to": 3,
+    "delta": 1,
+    "price_lkr": 20500,
+    "value": 20500,
+    "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-8400/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
