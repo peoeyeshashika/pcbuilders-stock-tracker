@@ -2558,5 +2558,21 @@
     "permalink": "https://pcbuilders.lk/asus-kb-new-asus-ra04-tuf-gaming-k1-rgb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2026-12-01T09:43:15.803Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 61175,
+    "name": "MEETION GM015 Ultralight Honeycomb Wired Gaming Mouse (1 YEAR WARRANTY)",
+    "sku": "MOU-NEW-MEETION-GM015-HONEYCOMB-GAMING",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 3800,
+    "value": 3800,
+    "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm015-honeycomb-gaming/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/gm015-meetion-official.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]

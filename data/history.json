@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T09:41:22.578Z",
+    "generated_at": "2026-12-01T09:43:15.849Z",
     "decreases": [
       {
         "id": 48531,
@@ -2068,6 +2068,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png"
       },
       {
+        "id": 61175,
+        "name": "MEETION GM015 Ultralight Honeycomb Wired Gaming Mouse (1 YEAR WARRANTY)",
+        "sku": "MOU-NEW-MEETION-GM015-HONEYCOMB-GAMING",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 3800,
+        "value": 3800,
+        "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm015-honeycomb-gaming/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/gm015-meetion-official.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -2097,14 +2110,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 1,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 1,
-      "decrease_value": 233150,
+      "decrease_value": 236950,
       "increase_value": 15500,
-      "net_units": -9,
-      "net_value": -217650
+      "net_units": -10,
+      "net_value": -221450
     }
   }
 ]
