@@ -2526,5 +2526,21 @@
     "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png",
     "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-01T08:21:23.971Z",
+    "date": "2026-12-01",
+    "direction": "increase",
+    "id": 61107,
+    "name": "ASUS RA04 TUF GAMING K1 RGB GAMING KEYBOARD (1 YEAR WARRANTY)",
+    "sku": "KB-NEW-ASUS-RA04-TUF-GAMING-K1-RGB",
+    "from": 1,
+    "to": 3,
+    "delta": 2,
+    "price_lkr": 15500,
+    "value": 31000,
+    "permalink": "https://pcbuilders.lk/asus-kb-new-asus-ra04-tuf-gaming-k1-rgb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png",
+    "categories": "Gaming Peripherals, Keyboards"
   }
 ]
