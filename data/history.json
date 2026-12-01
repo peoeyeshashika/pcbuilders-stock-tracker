@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T08:29:20.411Z",
+    "generated_at": "2026-12-01T08:31:23.828Z",
     "decreases": [
       {
         "id": 48531,
@@ -2087,10 +2087,10 @@
         "name": "ASUS RA04 TUF GAMING K1 RGB GAMING KEYBOARD (1 YEAR WARRANTY)",
         "sku": "KB-NEW-ASUS-RA04-TUF-GAMING-K1-RGB",
         "from": 1,
-        "to": 3,
-        "delta": 2,
+        "to": 2,
+        "delta": 1,
         "price_lkr": 15500,
-        "value": 31000,
+        "value": 15500,
         "permalink": "https://pcbuilders.lk/asus-kb-new-asus-ra04-tuf-gaming-k1-rgb/",
         "categories": "Gaming Peripherals, Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png"
@@ -2100,11 +2100,11 @@
       "decrease_items": 10,
       "increase_items": 1,
       "decrease_units": 10,
-      "increase_units": 2,
+      "increase_units": 1,
       "decrease_value": 233150,
-      "increase_value": 31000,
-      "net_units": -8,
-      "net_value": -202150
+      "increase_value": 15500,
+      "net_units": -9,
+      "net_value": -217650
     }
   }
 ]
