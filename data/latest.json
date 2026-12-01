@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "scraped_at": "2026-12-01T08:59:11.805Z",
+  "scraped_at": "2026-12-01T09:01:48.109Z",
   "counts": {
-    "products": 1082,
-    "qty_known": 486,
+    "products": 1083,
+    "qty_known": 487,
     "qty_hidden": 41,
     "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1118,
-    "total_value": 31382540
+    "sum_qty": 1119,
+    "total_value": 31423540
   },
   "products": [
     {
@@ -7495,6 +7495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-22T150751.018.png",
       "categories": "Gaming Peripherals, Microphones"
+    },
+    {
+      "id": 19416,
+      "name": "ELGATO CAM LINK 4K (2 YEAR WARRANTY)",
+      "sku": "GEN-NEW-ELGATO-CAM-LINK-4K",
+      "permalink": "https://pcbuilders.lk/elgato-gen-new-elgato-cam-link-4k/",
+      "price_lkr": 41000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T140555.231.png",
+      "categories": "Capture Cards, Gaming Peripherals"
     },
     {
       "id": 19416,
