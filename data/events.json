@@ -2590,5 +2590,21 @@
     "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-850w-80-plus-bronze/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T153258.496.png",
     "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-01T10:41:25.140Z",
+    "date": "2026-12-01",
+    "direction": "decrease",
+    "id": 35639,
+    "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-ANKER-A3959H11-SOUNDCORE-R50I-NC-TRUE-WI",
+    "from": 8,
+    "to": 7,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png",
+    "categories": "Earbuds, Mobile, Mobile Accessories"
   }
 ]

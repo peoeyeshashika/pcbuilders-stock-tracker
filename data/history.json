@@ -1948,7 +1948,7 @@
   {
     "date": "2026-12-01",
     "compared_to": "2026-12-01 open",
-    "generated_at": "2026-12-01T10:39:14.295Z",
+    "generated_at": "2026-12-01T10:41:25.183Z",
     "decreases": [
       {
         "id": 48531,
@@ -2068,6 +2068,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
       },
       {
+        "id": 35639,
+        "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-A3959H11-SOUNDCORE-R50I-NC-TRUE-WI",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
+      {
         "id": 61177,
         "name": "MEETION GM19 Programmable RGB Gaming Mouse (1 YEAR WARRANTY)",
         "sku": "MOU-NEW-MEETION-GM19-PROGRAMMABLE-RGB",
@@ -2123,14 +2136,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 1,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 1,
-      "decrease_value": 266450,
+      "decrease_value": 274950,
       "increase_value": 15500,
-      "net_units": -11,
-      "net_value": -250950
+      "net_units": -12,
+      "net_value": -259450
     }
   }
 ]
