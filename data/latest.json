@@ -1,14 +1,14 @@
 {
   "date": "2026-12-01",
-  "scraped_at": "2026-12-01T11:17:07.559Z",
+  "scraped_at": "2026-12-01T11:19:20.794Z",
   "counts": {
-    "products": 1079,
-    "qty_known": 484,
+    "products": 1081,
+    "qty_known": 485,
     "qty_hidden": 41,
-    "backorder": 554,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1112,
-    "total_value": 31078640
+    "sum_qty": 1113,
+    "total_value": 31112640
   },
   "products": [
     {
@@ -7392,6 +7392,21 @@
       "categories": "PC Components, UPS"
     },
     {
+      "id": 20153,
+      "name": "MSI PRO B760M P DDR5 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-MSI-PRO-B760M-P-DDR5-2",
+      "permalink": "https://pcbuilders.lk/used-msi-mb-new-msi-pro-b760m-p-ddr5/",
+      "price_lkr": 34000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-08-26T103532.378.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 20031,
       "name": "MSI H610M-E PRO DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-NEW-MSI-H610M-E-PRO-DDR5",
@@ -8980,6 +8995,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-20T141910.143.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 61639,
+      "name": "THERMALRIGHT ASSASSIN X120 REDEFINED DIGITAL ARGB WHITE AIR COOLER (3 YEARS WARRANTY)",
+      "sku": "COOL-TR-AX120-DIG-WH",
+      "permalink": "https://pcbuilders.lk/thermalright-assassin-x120-redefined-digital-argb-white-cooler/",
+      "price_lkr": 12000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-assassin-x120-redefined-digital-argb-white-air-cooler-official-500x625.png",
+      "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 61639,
