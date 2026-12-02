@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T13:19:24.444Z",
+  "scraped_at": "2026-12-02T13:21:25.143Z",
   "counts": {
     "products": 1088,
     "qty_known": 491,
@@ -14829,7 +14829,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
-      "categories": "PC Components, Processors, INTEL"
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26484,
