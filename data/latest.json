@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T11:19:14.200Z",
+  "scraped_at": "2026-12-02T11:21:15.794Z",
   "counts": {
     "products": 1083,
     "qty_known": 486,
@@ -10512,6 +10512,21 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
+      "id": 55561,
+      "name": "ADDLINKA Spider S5 DDR5 6000MHZ Gaming Memory (5 YEARS WARRANTY)",
+      "sku": "RAM-NEW-ADDLINKA-SPIDER-S5-DDR5-6000MHZ-GAMING",
+      "permalink": "https://pcbuilders.lk/addlinka-ram-new-addlinka-spider-s5-ddr5-6000mhz-gaming/",
+      "price_lkr": 91000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T105744.425.png",
+      "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
       "id": 55558,
       "name": "ADDLINK P30 1TB MAGNETIC PORTABLE EXTERNAL SSD (3 YEARS WARRANTY)",
       "sku": "GEN-NEW-ADDLINK-P30-1TB-MAGNETIC-PORTABLE-EXTERN",
@@ -11215,21 +11230,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T124658.245.png",
       "categories": "Mini PCs &amp;amp; All-in-One"
-    },
-    {
-      "id": 53654,
-      "name": "ASUS ROG STRIX Z890-F GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-F-GAMING-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-f-gaming-wifi/",
-      "price_lkr": 178000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-z890-f-gaming-wifi-box-500.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 53650,
