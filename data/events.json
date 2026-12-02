@@ -2846,5 +2846,21 @@
     "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
     "categories": "UPS, PC Components"
+  },
+  {
+    "at": "2026-12-02T09:25:23.068Z",
+    "date": "2026-12-02",
+    "direction": "decrease",
+    "id": 62769,
+    "name": "UGREEN 2.5 Inch SATA HDD / SSD 5GBPS Hard Drive Enclosure – US221 – 30847 (1 Year Warranty)",
+    "sku": "ACC-NEW-UGREEN-2-5-INCH-SATA-HDD-SSD-5GBPS-HARD-DRIVE",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 4400,
+    "value": 4400,
+    "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-2-5-inch-sata-hdd-ssd-5gbps-hard-drive/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T110729.416.png",
+    "categories": "Storage Enclosures"
   }
 ]

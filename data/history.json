@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T09:23:21.847Z",
+    "generated_at": "2026-12-02T09:25:23.094Z",
     "decreases": [
       {
         "id": 54941,
@@ -2282,6 +2282,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T102847.133.png"
       },
       {
+        "id": 62769,
+        "name": "UGREEN 2.5 Inch SATA HDD / SSD 5GBPS Hard Drive Enclosure – US221 – 30847 (1 Year Warranty)",
+        "sku": "ACC-NEW-UGREEN-2-5-INCH-SATA-HDD-SSD-5GBPS-HARD-DRIVE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4400,
+        "value": 4400,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-2-5-inch-sata-hdd-ssd-5gbps-hard-drive/",
+        "categories": "Storage Enclosures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T110729.416.png"
+      },
+      {
         "id": 61169,
         "name": "MEETION M371 RGB Backlit Wired Gaming Mouse (1 YEAR WARRANTY)",
         "sku": "MOU-NEW-MEETION-M371-RGB-GAMING",
@@ -2311,14 +2324,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 1,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 1,
-      "decrease_value": 64200,
+      "decrease_value": 68600,
       "increase_value": 17000,
-      "net_units": -4,
-      "net_value": -47200
+      "net_units": -5,
+      "net_value": -51600
     }
   }
 ]
