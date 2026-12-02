@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T12:53:14.368Z",
+    "generated_at": "2026-12-02T12:55:14.880Z",
     "decreases": [
       {
         "id": 54941,
@@ -2241,6 +2241,19 @@
         "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-astria-600-black-argb-lighti-black/",
         "categories": "Air Coolers, CPU Cooling, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-06T122001.142.png"
+      },
+      {
+        "id": 25093,
+        "name": "LEXAR NM620 256GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-256GB-NVME",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png"
       },
       {
         "id": 20821,
@@ -2324,14 +2337,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 1,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 1,
-      "decrease_value": 68600,
+      "decrease_value": 91100,
       "increase_value": 17000,
-      "net_units": -5,
-      "net_value": -51600
+      "net_units": -6,
+      "net_value": -74100
     }
   }
 ]
