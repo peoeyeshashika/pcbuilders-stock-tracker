@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T06:43:28.198Z",
+    "generated_at": "2026-12-02T06:45:17.823Z",
     "decreases": [
       {
         "id": 54941,
@@ -2282,6 +2282,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
       },
       {
+        "id": 65427,
+        "name": "UGREEN 2 Meter 4K Type-C to HDMI with PD Port Cable – CM675 – 55330 (18 Months Warranty)",
+        "sku": "CABLE-NEW-UGREEN-2-METER-4K-TYPE-C-TO-HDMI-WITH-PD-PORT",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 7600,
+        "value": 7600,
+        "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-2-meter-4k-type-c-to-hdmi-with-pd-port/",
+        "categories": "HDMI Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T102847.133.png"
+      },
+      {
         "id": 61169,
         "name": "MEETION M371 RGB Backlit Wired Gaming Mouse (1 YEAR WARRANTY)",
         "sku": "MOU-NEW-MEETION-M371-RGB-GAMING",
@@ -2311,14 +2324,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 1,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 1,
-      "decrease_value": 68600,
+      "decrease_value": 76200,
       "increase_value": 17000,
-      "net_units": -5,
-      "net_value": -51600
+      "net_units": -6,
+      "net_value": -59200
     }
   }
 ]

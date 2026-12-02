@@ -2814,5 +2814,21 @@
     "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-m371-rgb-gaming/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m371-meetion-official.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-02T06:45:17.788Z",
+    "date": "2026-12-02",
+    "direction": "decrease",
+    "id": 65427,
+    "name": "UGREEN 2 Meter 4K Type-C to HDMI with PD Port Cable – CM675 – 55330 (18 Months Warranty)",
+    "sku": "CABLE-NEW-UGREEN-2-METER-4K-TYPE-C-TO-HDMI-WITH-PD-PORT",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 7600,
+    "value": 7600,
+    "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-2-meter-4k-type-c-to-hdmi-with-pd-port/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T102847.133.png",
+    "categories": "HDMI Cables"
   }
 ]
