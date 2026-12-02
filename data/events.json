@@ -2974,5 +2974,21 @@
     "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png",
     "categories": "NVMe SSD, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-02T13:03:19.114Z",
+    "date": "2026-12-02",
+    "direction": "decrease",
+    "id": 65507,
+    "name": "PXN P5 Wireless Gamepad (1 Year warranty)",
+    "sku": "CTRL-NEW-PXN-P5-WIRELESS-GAMEPAD",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 10000,
+    "value": 10000,
+    "permalink": "https://pcbuilders.lk/pxn-ctrl-new-pxn-p5-wireless-gamepad/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-12T103846.790.png",
+    "categories": "Game Controllers"
   }
 ]

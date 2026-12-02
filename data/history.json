@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T13:01:32.839Z",
+    "generated_at": "2026-12-02T13:03:19.175Z",
     "decreases": [
       {
         "id": 54941,
@@ -2280,6 +2280,19 @@
         "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
         "categories": "Earbuds, Mobile, Mobile Accessories",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
+      },
+      {
+        "id": 65507,
+        "name": "PXN P5 Wireless Gamepad (1 Year warranty)",
+        "sku": "CTRL-NEW-PXN-P5-WIRELESS-GAMEPAD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/pxn-ctrl-new-pxn-p5-wireless-gamepad/",
+        "categories": "Game Controllers",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-12T103846.790.png"
       },
       {
         "id": 65427,
@@ -2337,14 +2350,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 1,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 1,
-      "decrease_value": 91100,
+      "decrease_value": 101100,
       "increase_value": 17000,
-      "net_units": -6,
-      "net_value": -74100
+      "net_units": -7,
+      "net_value": -84100
     }
   }
 ]
