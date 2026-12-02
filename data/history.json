@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T06:35:17.041Z",
+    "generated_at": "2026-12-02T06:37:31.336Z",
     "decreases": [
       {
         "id": 54941,
@@ -2267,6 +2267,19 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
         "categories": "UPS, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png"
+      },
+      {
+        "id": 49145,
+        "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS &#038; 6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 11000,
+        "value": 11000,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
       }
     ],
     "increases": [
@@ -2285,14 +2298,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 1,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 1,
-      "decrease_value": 56000,
+      "decrease_value": 67000,
       "increase_value": 17000,
-      "net_units": -3,
-      "net_value": -39000
+      "net_units": -4,
+      "net_value": -50000
     }
   }
 ]

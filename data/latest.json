@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T06:35:16.997Z",
+  "scraped_at": "2026-12-02T06:37:31.296Z",
   "counts": {
-    "products": 1085,
+    "products": 1084,
     "qty_known": 488,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1129,
-    "total_value": 31640140
+    "sum_qty": 1130,
+    "total_value": 31702140
   },
   "products": [
     {
@@ -4578,8 +4578,8 @@
       "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
       "price_lkr": 11000,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6657,21 +6657,6 @@
       "categories": "Headsets, Gaming Peripherals"
     },
     {
-      "id": 31283,
-      "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/fantech-nc22/",
-      "price_lkr": 8000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
-      "categories": "Laptop Coolers, Laptops"
-    },
-    {
       "id": 31245,
       "name": "COMPUTER SATA CABLE",
       "sku": "ACC-NEW-COMPUTER-SATA-CABLE",
@@ -7509,6 +7494,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-5.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 19871,
+      "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-MSI-A520M-A-PRO",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+      "price_lkr": 27000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -9002,21 +9002,6 @@
       "sku": "LAP-USED-HP-PROBOOK-450-G8-INTEL-CORE-I5-11TH-GEN-16GB-256GB",
       "permalink": "https://pcbuilders.lk/hp-probook-450-g8-15-6-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
       "price_lkr": 125000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
-    },
-    {
-      "id": 62405,
-      "name": "HP PROBOOK 650 G9 15.6&#8243; INTEL CORE I5 11TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
-      "sku": "LAP-USED-HP-PROBOOK-650-G9-INTEL-CORE-I5-11TH-GEN-16GB-256GB",
-      "permalink": "https://pcbuilders.lk/hp-probook-650-g9-15-6-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
-      "price_lkr": 138000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -16290,5 +16275,5 @@
   "baseline": false,
   "previous_date": "2026-12-02 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
