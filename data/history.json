@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T05:43:07.841Z",
+    "generated_at": "2026-12-02T05:45:23.925Z",
     "decreases": [
       {
         "id": 54941,
@@ -2241,6 +2241,19 @@
         "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-astria-600-black-argb-lighti-black/",
         "categories": "Air Coolers, CPU Cooling, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-06T122001.142.png"
+      },
+      {
+        "id": 20821,
+        "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+        "from": 13,
+        "to": 12,
+        "delta": -1,
+        "price_lkr": 20000,
+        "value": 20000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
       },
       {
         "id": 39286,
@@ -2272,14 +2285,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 3,
       "increase_items": 1,
-      "decrease_units": 3,
+      "decrease_units": 4,
       "increase_units": 1,
-      "decrease_value": 36000,
+      "decrease_value": 56000,
       "increase_value": 17000,
-      "net_units": -2,
-      "net_value": -19000
+      "net_units": -3,
+      "net_value": -39000
     }
   }
 ]

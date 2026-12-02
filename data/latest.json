@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T05:43:07.802Z",
+  "scraped_at": "2026-12-02T05:45:23.888Z",
   "counts": {
-    "products": 1087,
-    "qty_known": 490,
+    "products": 1086,
+    "qty_known": 489,
     "qty_hidden": 41,
     "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1134,
-    "total_value": 31749140
+    "sum_qty": 1132,
+    "total_value": 31721140
   },
   "products": [
     {
@@ -4722,21 +4722,6 @@
       "categories": "Case Fans, PC Components"
     },
     {
-      "id": 48628,
-      "name": "Jungle Leopard K400 PRO CPU Cooler BLACK (6 MONTHS WARRANTY)",
-      "sku": "COOL-NEW-JUNGLE-LEOPARD-K400-PRO-BLACK",
-      "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k400-pro-black-black/",
-      "price_lkr": 8000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T153102.440.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
       "id": 48600,
       "name": "Corsair Vengeance LPX 16GB (16&#215;1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
       "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
@@ -7428,8 +7413,8 @@
       "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
       "price_lkr": 20000,
       "is_in_stock": true,
-      "stock_text": "13 in stock",
-      "qty": 13,
+      "stock_text": "12 in stock",
+      "qty": 12,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16320,5 +16305,5 @@
   "baseline": false,
   "previous_date": "2026-12-02 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
