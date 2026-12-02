@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T04:09:17.085Z",
+  "scraped_at": "2026-12-02T04:11:10.688Z",
   "counts": {
     "products": 1088,
-    "qty_known": 492,
+    "qty_known": 491,
     "qty_hidden": 41,
-    "backorder": 555,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1138,
-    "total_value": 31822140
+    "sum_qty": 1137,
+    "total_value": 31802140
   },
   "products": [
     {
@@ -7030,21 +7030,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/POWER1.png",
       "categories": "Power Cables, Cables &amp;amp; Adapters"
-    },
-    {
-      "id": 25206,
-      "name": "MSI A520M – A PRO MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-MSI-A520M-A-PRO",
-      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-a-pro/",
-      "price_lkr": 20000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 25150,
@@ -15009,6 +14994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-54.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 23766,
+      "name": "GAMDIAS CHIONE E4-360 ARGB 360MM LIQUID COOLER (3 YEARS WARRANTY)",
+      "sku": "COOL-NEW-GAMDIAS-CHIONE-E4-360-ARGB-360MM",
+      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-chione-e4-360-argb-360mm/",
+      "price_lkr": 31500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-30-1.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
