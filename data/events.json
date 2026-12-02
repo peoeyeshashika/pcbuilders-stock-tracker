@@ -2830,5 +2830,21 @@
     "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-2-meter-4k-type-c-to-hdmi-with-pd-port/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T102847.133.png",
     "categories": "HDMI Cables"
+  },
+  {
+    "at": "2026-12-02T07:53:08.076Z",
+    "date": "2026-12-02",
+    "direction": "increase",
+    "id": 39286,
+    "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
+    "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
+    "from": 1,
+    "to": 3,
+    "delta": 2,
+    "price_lkr": 6000,
+    "value": 12000,
+    "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
+    "categories": "UPS, PC Components"
   }
 ]

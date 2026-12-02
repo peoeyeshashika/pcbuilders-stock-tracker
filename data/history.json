@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T07:51:07.913Z",
+    "generated_at": "2026-12-02T07:53:08.102Z",
     "decreases": [
       {
         "id": 54941,
@@ -2254,19 +2254,6 @@
         "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
         "categories": "Desktop RAM, Memory, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
-      },
-      {
-        "id": 39286,
-        "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
-        "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
-        "from": 3,
-        "to": 1,
-        "delta": -2,
-        "price_lkr": 6000,
-        "value": 12000,
-        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
-        "categories": "UPS, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png"
       },
       {
         "id": 49145,
@@ -2324,14 +2311,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 5,
       "increase_items": 1,
-      "decrease_units": 7,
+      "decrease_units": 5,
       "increase_units": 1,
-      "decrease_value": 76200,
+      "decrease_value": 64200,
       "increase_value": 17000,
-      "net_units": -6,
-      "net_value": -59200
+      "net_units": -4,
+      "net_value": -47200
     }
   }
 ]
