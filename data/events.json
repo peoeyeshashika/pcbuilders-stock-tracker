@@ -2798,5 +2798,21 @@
     "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png",
     "categories": "Earbuds, Mobile, Mobile Accessories"
+  },
+  {
+    "at": "2026-12-02T06:39:19.127Z",
+    "date": "2026-12-02",
+    "direction": "decrease",
+    "id": 61169,
+    "name": "MEETION M371 RGB Backlit Wired Gaming Mouse (1 YEAR WARRANTY)",
+    "sku": "MOU-NEW-MEETION-M371-RGB-GAMING",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 1600,
+    "value": 1600,
+    "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-m371-rgb-gaming/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m371-meetion-official.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]

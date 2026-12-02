@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T06:37:31.296Z",
+  "scraped_at": "2026-12-02T06:39:19.127Z",
   "counts": {
     "products": 1084,
-    "qty_known": 488,
+    "qty_known": 487,
     "qty_hidden": 41,
-    "backorder": 555,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1130,
-    "total_value": 31702140
+    "sum_qty": 1128,
+    "total_value": 31552540
   },
   "products": [
     {
@@ -475,21 +475,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T161634.673.png",
       "categories": "NUC Systems"
-    },
-    {
-      "id": 65807,
-      "name": "Chuwi Rzbook plus AMD Ryzen 5 3450U LAPTOP (2 YEARS WARRANTY)",
-      "sku": "CPU-NEW-CHUWI-RZBOOK-PLUS-AMD-RYZEN-5-3450U-LAPTOP",
-      "permalink": "https://pcbuilders.lk/chuwi-cpu-new-chuwi-rzbook-plus-amd-ryzen-5-3450u-laptop-256gb/",
-      "price_lkr": 148000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T160142.462.png",
-      "categories": "New Laptops"
     },
     {
       "id": 65792,
@@ -2898,8 +2883,8 @@
       "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-m371-rgb-gaming/",
       "price_lkr": 1600,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -9002,6 +8987,21 @@
       "sku": "LAP-USED-HP-PROBOOK-450-G8-INTEL-CORE-I5-11TH-GEN-16GB-256GB",
       "permalink": "https://pcbuilders.lk/hp-probook-450-g8-15-6-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
       "price_lkr": 125000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
+      "categories": "Used Laptops, Laptops"
+    },
+    {
+      "id": 62405,
+      "name": "HP PROBOOK 650 G9 15.6&#8243; INTEL CORE I5 11TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
+      "sku": "LAP-USED-HP-PROBOOK-650-G9-INTEL-CORE-I5-11TH-GEN-16GB-256GB",
+      "permalink": "https://pcbuilders.lk/hp-probook-650-g9-15-6-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
+      "price_lkr": 138000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
