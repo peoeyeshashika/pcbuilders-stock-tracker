@@ -2227,7 +2227,7 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T12:43:24.698Z",
+    "generated_at": "2026-12-02T12:45:18.900Z",
     "decreases": [
       {
         "id": 54941,
@@ -2267,19 +2267,6 @@
         "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
         "categories": "Earbuds, Mobile, Mobile Accessories",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
-      },
-      {
-        "id": 61052,
-        "name": "FANTECH ATOM X66 MK614 MECHANICAL GAMING KEYBOARD WHITE (6 MONTHS WARRANTY)",
-        "sku": "KB-NEW-FANTECH-ATOM-X66-MK614-MECHANICAL-GAMIN",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 9500,
-        "value": 9500,
-        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom-x66-mk614-mechanical-gamin-white/",
-        "categories": "Gaming Peripherals, Keyboards",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-19T100704.128.png"
       },
       {
         "id": 65427,
@@ -2337,14 +2324,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 6,
       "increase_items": 1,
-      "decrease_units": 7,
+      "decrease_units": 6,
       "increase_units": 1,
-      "decrease_value": 78100,
+      "decrease_value": 68600,
       "increase_value": 17000,
-      "net_units": -6,
-      "net_value": -61100
+      "net_units": -5,
+      "net_value": -51600
     }
   }
 ]
