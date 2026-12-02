@@ -2227,8 +2227,21 @@
   {
     "date": "2026-12-02",
     "compared_to": "2026-12-02 open",
-    "generated_at": "2026-12-02T13:05:16.809Z",
+    "generated_at": "2026-12-02T13:07:31.066Z",
     "decreases": [
+      {
+        "id": 49299,
+        "name": "AMD RYZEN 5 5500GT PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500GT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 55000,
+        "value": 55000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500gt/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png"
+      },
       {
         "id": 54941,
         "name": "Thermaltake Astria 600 Black ARGB Lighting CPU COOLER (6 YEARS WARRANTY)",
@@ -2350,14 +2363,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 1,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 1,
-      "decrease_value": 101100,
+      "decrease_value": 156100,
       "increase_value": 17000,
-      "net_units": -7,
-      "net_value": -84100
+      "net_units": -8,
+      "net_value": -139100
     }
   }
 ]
