@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T11:11:32.086Z",
+  "scraped_at": "2026-12-03T11:13:33.194Z",
   "counts": {
-    "products": 1085,
+    "products": 1084,
     "qty_known": 495,
     "qty_hidden": 41,
-    "backorder": 549,
+    "backorder": 548,
     "out_of_stock": 0,
     "sum_qty": 1133,
     "total_value": 32613290
@@ -12009,21 +12009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-22T135827.408.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 48148,
-      "name": "Gamdias Boreas M2-51D ARGB CPU White Air Cooler (3 YEARS WARANTY)",
-      "sku": "COOL-NEW-GAMDIAS-BOREAS-M2-51D-ARGB-WHITE-3-YEARS",
-      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-m2-51d-argb-white-3-years-white/",
-      "price_lkr": 13500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-22T134821.917.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
