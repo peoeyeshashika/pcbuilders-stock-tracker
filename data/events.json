@@ -3038,5 +3038,53 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-03T06:13:42.461Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 65751,
+    "name": "MARVEL FALCON (20cm)",
+    "sku": "FIGURE-NEW-FALCON-20CM",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-falcon-20cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png",
+    "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-03T06:13:42.461Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 35644,
+    "name": "Anker A3949H12 Soundcore R50i Earbuds (18 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-ANKER-A3949H12-SOUNDCORE-R50I-EARBUDS",
+    "from": 7,
+    "to": 6,
+    "delta": -1,
+    "price_lkr": 6000,
+    "value": 6000,
+    "permalink": "https://pcbuilders.lk/anker-a3949h12/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png",
+    "categories": "Earbuds, Mobile, Mobile Accessories"
+  },
+  {
+    "at": "2026-12-03T06:13:42.461Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 24085,
+    "name": "COMPUTER CABLE – VGA CABLE",
+    "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;CABLE",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/vga-cable/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x550.png",
+    "categories": "Other Cables, Cables &amp;amp; Adapters"
   }
 ]

@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T05:59:38.160Z",
+    "generated_at": "2026-12-03T06:13:42.501Z",
     "decreases": [
       {
         "id": 66270,
@@ -2390,18 +2390,57 @@
         "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
         "categories": "Monitor Arms",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
+      },
+      {
+        "id": 35644,
+        "name": "Anker A3949H12 Soundcore R50i Earbuds (18 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-A3949H12-SOUNDCORE-R50I-EARBUDS",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 6000,
+        "value": 6000,
+        "permalink": "https://pcbuilders.lk/anker-a3949h12/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
+      {
+        "id": 65751,
+        "name": "MARVEL FALCON (20cm)",
+        "sku": "FIGURE-NEW-FALCON-20CM",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/marvel-figure-new-falcon-20cm/",
+        "categories": "Action Figures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png"
+      },
+      {
+        "id": 24085,
+        "name": "COMPUTER CABLE – VGA CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;CABLE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/vga-cable/",
+        "categories": "Other Cables, Cables &amp;amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x550.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 9500,
+      "decrease_value": 21000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -9500
+      "net_units": -4,
+      "net_value": -21000
     }
   }
 ]
