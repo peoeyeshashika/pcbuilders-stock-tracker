@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T04:17:10.787Z",
+  "scraped_at": "2026-12-03T04:19:12.987Z",
   "counts": {
     "products": 1088,
     "qty_known": 491,
@@ -9012,6 +9012,21 @@
       "categories": "Used Laptops, Laptops"
     },
     {
+      "id": 62409,
+      "name": "HP ELITEBOOK 840 G8 14.0&#8243; INTEL CORE I5 11TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
+      "sku": "LAP-USED-HP-ELITEBOOK-840-G8-INTEL-CORE-I5-11TH-GEN-16GB-256",
+      "permalink": "https://pcbuilders.lk/hp-elitebook-840-g8-14-0-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
+      "price_lkr": 116000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
+      "categories": "Used Laptops, Laptops"
+    },
+    {
       "id": 62408,
       "name": "HP ZBOOK FIREFLY 14 G7 14.0&#8243; INTEL CORE I5 10TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
       "sku": "LAP-USED-HP-ZBOOK-FIREFLY-14-G7-INTEL-CORE-I5-10TH-GEN-16GB-",
@@ -9384,21 +9399,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bk100-meetion-official.png",
-      "categories": "Gaming Peripherals"
-    },
-    {
-      "id": 61231,
-      "name": "MEETION CAM601 1080P Full HD Auto-Focus Webcam (1 YEAR WARRANTY)",
-      "sku": "CAM-NEW-MEETION-CAM601-1080P-WEBCAM",
-      "permalink": "https://pcbuilders.lk/meetion-cam601-1080p-full-hd-auto-focus-webcam-1-year-warranty/",
-      "price_lkr": 6500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cam601-meetion-official.png",
       "categories": "Gaming Peripherals"
     },
     {
