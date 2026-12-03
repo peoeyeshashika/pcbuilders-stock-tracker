@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T04:31:15.149Z",
+  "scraped_at": "2026-12-03T04:33:13.778Z",
   "counts": {
     "products": 1088,
     "qty_known": 492,
@@ -2814,7 +2814,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x625.png",
-      "categories": "Gaming Peripherals"
+      "categories": "Gaming Peripherals, Webcams"
     },
     {
       "id": 61221,
@@ -14836,7 +14836,7 @@
       "name": "AMD RYZEN 7 9700X PROCESSOR( TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-7-9700X",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-9700x/",
-      "price_lkr": 95000,
+      "price_lkr": 78500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
