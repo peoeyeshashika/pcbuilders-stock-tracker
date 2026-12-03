@@ -3326,5 +3326,21 @@
     "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-ac650-high-gain-dual-band-wireless-usb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T151109.048.png",
     "categories": "WiFi Adapters"
+  },
+  {
+    "at": "2026-12-03T10:57:40.115Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 19683,
+    "name": "ANTEC GRAPHICS CARD HOLDER",
+    "sku": "GEN-NEW-ANTEC-HOLDER",
+    "from": 16,
+    "to": 15,
+    "delta": -1,
+    "price_lkr": 2000,
+    "value": 2000,
+    "permalink": "https://pcbuilders.lk/antec-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-06-21T161610.409.png",
+    "categories": "Gaming &amp;amp; Desk Setup, GPU Holders &amp;amp; Mounts"
   }
 ]
