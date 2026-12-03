@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T07:03:24.912Z",
+  "scraped_at": "2026-12-03T07:05:38.619Z",
   "counts": {
-    "products": 1086,
+    "products": 1087,
     "qty_known": 491,
     "qty_hidden": 41,
-    "backorder": 554,
+    "backorder": 555,
     "out_of_stock": 0,
     "sum_qty": 1132,
     "total_value": 32439990
@@ -8987,6 +8987,21 @@
       "sku": "LAP-USED-HP-ELITEBOOK-840-G8-INTEL-CORE-I5-11TH-GEN-16GB-256",
       "permalink": "https://pcbuilders.lk/hp-elitebook-840-g8-14-0-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
       "price_lkr": 116000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
+      "categories": "Used Laptops, Laptops"
+    },
+    {
+      "id": 62408,
+      "name": "HP ZBOOK FIREFLY 14 G7 14.0&#8243; INTEL CORE I5 10TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
+      "sku": "LAP-USED-HP-ZBOOK-FIREFLY-14-G7-INTEL-CORE-I5-10TH-GEN-16GB-",
+      "permalink": "https://pcbuilders.lk/hp-zbook-firefly-14-g7-14-0-intel-core-i5-10th-gen-16gb-ram-256gb-nvme-ssd/",
+      "price_lkr": 112000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
