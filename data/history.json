@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T09:45:48.324Z",
+    "generated_at": "2026-12-03T09:47:35.464Z",
     "decreases": [
       {
         "id": 48427,
@@ -2548,6 +2548,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png"
       },
       {
+        "id": 65277,
+        "name": "UGREEN AC650 High-Gain Dual Band Wireless USB Wi-Fi Adapter – CM496 – 90339 (18 months WARRANTY)",
+        "sku": "ACC-NEW-UGREEN-AC650-HIGH-GAIN-DUAL-BAND-WIRELESS-USB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4700,
+        "value": 4700,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-ac650-high-gain-dual-band-wireless-usb/",
+        "categories": "WiFi Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T151109.048.png"
+      },
+      {
         "id": 62760,
         "name": "UGREEN Display Port to HDMI Female Converter 1080P – MM137 – 40362 (18 MONTHS Warranty)",
         "sku": "ACC-NEW-UGREEN-DISPLAY-PORT-TO-HDMI-FEMALE-CONVERTER",
@@ -2590,14 +2603,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 1,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 1,
-      "decrease_value": 295450,
+      "decrease_value": 300150,
       "increase_value": 33000,
-      "net_units": -15,
-      "net_value": -262450
+      "net_units": -16,
+      "net_value": -267150
     }
   }
 ]

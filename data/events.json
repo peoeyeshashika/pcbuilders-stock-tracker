@@ -3310,5 +3310,21 @@
     "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i3-8100/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-13T151858.475.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-03T09:47:35.412Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 65277,
+    "name": "UGREEN AC650 High-Gain Dual Band Wireless USB Wi-Fi Adapter – CM496 – 90339 (18 months WARRANTY)",
+    "sku": "ACC-NEW-UGREEN-AC650-HIGH-GAIN-DUAL-BAND-WIRELESS-USB",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 4700,
+    "value": 4700,
+    "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-ac650-high-gain-dual-band-wireless-usb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T151109.048.png",
+    "categories": "WiFi Adapters"
   }
 ]
