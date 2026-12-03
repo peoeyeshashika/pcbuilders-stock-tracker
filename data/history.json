@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T08:43:24.084Z",
+    "generated_at": "2026-12-03T08:45:22.852Z",
     "decreases": [
       {
         "id": 48427,
@@ -2416,6 +2416,19 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 20596,
+        "name": "SEAGATE BARRACUDA 1TB ST1000DM010 (3 YEARS WARRANTY)",
+        "sku": "GEN-NEW-SEAGATE-BARRACUDA-1TB-ST1000DM010",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 31000,
+        "value": 31000,
+        "permalink": "https://pcbuilders.lk/seagate-gen-new-seagate-barracuda-1tb-st1000dm010-1tb/",
+        "categories": "Hard Drives, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-09T022657.674.png"
       },
       {
         "id": 19871,
@@ -2590,14 +2603,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 2,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 2,
-      "decrease_value": 264450,
+      "decrease_value": 295450,
       "increase_value": 41000,
-      "net_units": -13,
-      "net_value": -223450
+      "net_units": -14,
+      "net_value": -254450
     }
   }
 ]

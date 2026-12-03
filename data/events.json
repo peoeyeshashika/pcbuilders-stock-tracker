@@ -3278,5 +3278,21 @@
     "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
     "categories": "Graphics Cards, PC Components"
+  },
+  {
+    "at": "2026-12-03T08:45:22.791Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 20596,
+    "name": "SEAGATE BARRACUDA 1TB ST1000DM010 (3 YEARS WARRANTY)",
+    "sku": "GEN-NEW-SEAGATE-BARRACUDA-1TB-ST1000DM010",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 31000,
+    "value": 31000,
+    "permalink": "https://pcbuilders.lk/seagate-gen-new-seagate-barracuda-1tb-st1000dm010-1tb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-09T022657.674.png",
+    "categories": "Hard Drives, PC Components, Storage"
   }
 ]
