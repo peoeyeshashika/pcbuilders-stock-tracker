@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T04:19:12.987Z",
+  "scraped_at": "2026-12-03T04:21:26.773Z",
   "counts": {
     "products": 1088,
-    "qty_known": 491,
+    "qty_known": 492,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1144,
-    "total_value": 32570040
+    "sum_qty": 1145,
+    "total_value": 32576540
   },
   "products": [
     {
@@ -2800,6 +2800,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png",
       "categories": "UPS, PC Components"
+    },
+    {
+      "id": 61231,
+      "name": "MEETION CAM601 1080P Full HD Auto-Focus Webcam (1 YEAR WARRANTY)",
+      "sku": "CAM-NEW-MEETION-CAM601-1080P-WEBCAM",
+      "permalink": "https://pcbuilders.lk/meetion-cam-new-meetion-cam601-1080p-webcam/",
+      "price_lkr": 6500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x625.png",
+      "categories": "Gaming Peripherals"
     },
     {
       "id": 61221,
@@ -8987,21 +9002,6 @@
       "sku": "LAP-USED-HP-PROBOOK-440-G7-INTEL-CORE-I5-10TH-GEN-16GB-256GB",
       "permalink": "https://pcbuilders.lk/hp-probook-440-g7-14-0-intel-core-i5-10th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
       "price_lkr": 105000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
-    },
-    {
-      "id": 62409,
-      "name": "HP ELITEBOOK 840 G8 14.0&#8243; INTEL CORE I5 11TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
-      "sku": "LAP-USED-HP-ELITEBOOK-840-G8-INTEL-CORE-I5-11TH-GEN-16GB-256",
-      "permalink": "https://pcbuilders.lk/hp-elitebook-840-g8-14-0-intel-core-i5-11th-gen-16gb-ram-256gb-nvme-ssd-laptop/",
-      "price_lkr": 116000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
