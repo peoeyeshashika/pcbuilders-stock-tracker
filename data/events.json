@@ -3022,5 +3022,21 @@
     "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png",
     "categories": "Monitor Arms"
+  },
+  {
+    "at": "2026-12-03T04:51:21.497Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 18890,
+    "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 98000,
+    "value": 98000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
