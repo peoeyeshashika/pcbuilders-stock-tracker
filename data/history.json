@@ -2376,8 +2376,21 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T06:49:28.352Z",
+    "generated_at": "2026-12-03T06:53:31.708Z",
     "decreases": [
+      {
+        "id": 48427,
+        "name": "MSI Pro MP243L E14 24.5&#8243; Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-PRO-MP243L-E14-24-5-INCH-144HZ-1MS-F",
+        "from": 8,
+        "to": 6,
+        "delta": -2,
+        "price_lkr": 35000,
+        "value": 70000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png"
+      },
       {
         "id": 47679,
         "name": "Corsair RMe RM750E CYBERNETICS-750 WATT 80 Plus Gold Certified Fully Modular Power Supply (7 YEARS WARRANTY)",
@@ -2390,6 +2403,97 @@
         "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rme-rm750e-cybernetics-750-watt-gold/",
         "categories": "Power Supplies, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T112026.312.png"
+      },
+      {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 34000,
+        "value": 34000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 19871,
+        "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-MSI-A520M-A-PRO",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
+        "id": 47687,
+        "name": "Gamdias Aura GP650 – 650 WATT Efficient Power Supply (2 YEARS WARRANTY)",
+        "sku": "PSU-NEW-GAMDIAS-AURA-GP650&amp;#8212;650-WATT-EFFICIENT",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-aura-gp650-650-watt-efficient/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T113746.739.png"
+      },
+      {
+        "id": 65387,
+        "name": "R8 KEYBOARD – GWK1000 COMBO KIT (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-R8-KEYBOARD-GWK1000-COMBO-KIT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/r8-gen-new-r8-keyboard-gwk1000-combo-kit/",
+        "categories": "Combo Kits",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T125015.422-500x494.png"
+      },
+      {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      },
+      {
+        "id": 39733,
+        "name": "ANTEC VX310 ARGB GAMING CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-ANTEC-VX310-ARGB-GAMING-CASE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
+      },
+      {
+        "id": 20382,
+        "name": "PROLINK UPS PRO701SFC (2 YEARS BOARD &amp; 1 YEARS BATTERY)",
+        "sku": "GEN-NEW-PROLINK-UPS-PRO701SFC-2-YEARS-BOARD-1-YE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 11000,
+        "value": 11000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro701sfc-2-years-board-1-ye/",
+        "categories": "PC Components, UPS",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/138-20220228073521-pro701sfc-500x600.png"
       },
       {
         "id": 66270,
@@ -2431,6 +2535,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png"
       },
       {
+        "id": 62760,
+        "name": "UGREEN Display Port to HDMI Female Converter 1080P – MM137 – 40362 (18 MONTHS Warranty)",
+        "sku": "ACC-NEW-UGREEN-DISPLAY-PORT-TO-HDMI-FEMALE-CONVERTER",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 3950,
+        "value": 3950,
+        "permalink": "https://pcbuilders.lk/ugreen-female-converter-1080p/",
+        "categories": "Converters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T101632.276.png"
+      },
+      {
         "id": 24085,
         "name": "COMPUTER CABLE – VGA CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;CABLE",
@@ -2460,14 +2577,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 14,
       "increase_items": 1,
-      "decrease_units": 5,
+      "decrease_units": 15,
       "increase_units": 1,
-      "decrease_value": 67500,
+      "decrease_value": 264450,
       "increase_value": 8000,
-      "net_units": -4,
-      "net_value": -59500
+      "net_units": -14,
+      "net_value": -256450
     }
   }
 ]
