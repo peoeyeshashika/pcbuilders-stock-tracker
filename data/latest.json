@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T12:33:35.270Z",
+  "scraped_at": "2026-12-03T12:35:37.440Z",
   "counts": {
     "products": 1084,
     "qty_known": 494,
@@ -8,24 +8,9 @@
     "backorder": 549,
     "out_of_stock": 0,
     "sum_qty": 1132,
-    "total_value": 32581290
+    "total_value": 32597290
   },
   "products": [
-    {
-      "id": 66736,
-      "name": "R8 HT02 HEADSET HOLDER (6 MONTHS WARRANTY)",
-      "sku": "STAND-NEW-R8-HT02-HEADSET-HOLDER",
-      "permalink": "https://pcbuilders.lk/r8-stand-new-r8-ht02-headset-holder/",
-      "price_lkr": 4000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-25-500x554.png",
-      "categories": "Headset Stands"
-    },
     {
       "id": 66709,
       "name": "ASROCK H310CM-DVS MOTHERBOARD (USED ITEM)",
@@ -4509,6 +4494,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-23T140126.042.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 49953,
+      "name": "MSI A520M PRO MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-MSI-A520M-PRO",
+      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-pro/",
+      "price_lkr": 20000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/image-removebg-preview-2024-08-09T110254.054-500x456.png",
       "categories": "Motherboards, PC Components"
     },
     {
