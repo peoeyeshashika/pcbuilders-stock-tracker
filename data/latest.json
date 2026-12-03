@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T07:09:35.979Z",
+  "scraped_at": "2026-12-03T07:11:27.644Z",
   "counts": {
     "products": 1087,
     "qty_known": 492,
@@ -15,7 +15,7 @@
       "id": 66721,
       "name": "EMTEK GeForce GTX 1050 Ti GRAPHIC CARD (USED ITEM)",
       "sku": "GPU-USED-EMTEK-GEFORCE-GTX-1050-TI",
-      "permalink": "https://pcbuilders.lk/auto-8/",
+      "permalink": "https://pcbuilders.lk/used-emtek-gtx-1050-ti/",
       "price_lkr": 33000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
