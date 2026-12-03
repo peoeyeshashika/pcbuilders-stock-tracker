@@ -2376,8 +2376,21 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T06:25:46.636Z",
+    "generated_at": "2026-12-03T06:27:38.785Z",
     "decreases": [
+      {
+        "id": 47679,
+        "name": "Corsair RMe RM750E CYBERNETICS-750 WATT 80 Plus Gold Certified Fully Modular Power Supply (7 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-RME-RM750E-CYBERNETICS-750-WATT-",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 46500,
+        "value": 46500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rme-rm750e-cybernetics-750-watt-gold/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T112026.312.png"
+      },
       {
         "id": 66270,
         "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
@@ -2433,14 +2446,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 21000,
+      "decrease_value": 67500,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -21000
+      "net_units": -5,
+      "net_value": -67500
     }
   }
 ]

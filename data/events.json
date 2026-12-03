@@ -3086,5 +3086,21 @@
     "permalink": "https://pcbuilders.lk/vga-cable/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x550.png",
     "categories": "Other Cables, Cables &amp;amp; Adapters"
+  },
+  {
+    "at": "2026-12-03T06:27:38.719Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 47679,
+    "name": "Corsair RMe RM750E CYBERNETICS-750 WATT 80 Plus Gold Certified Fully Modular Power Supply (7 YEARS WARRANTY)",
+    "sku": "PSU-NEW-CORSAIR-RME-RM750E-CYBERNETICS-750-WATT-",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 46500,
+    "value": 46500,
+    "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rme-rm750e-cybernetics-750-watt-gold/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T112026.312.png",
+    "categories": "Power Supplies, PC Components"
   }
 ]
