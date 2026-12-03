@@ -3102,5 +3102,21 @@
     "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rme-rm750e-cybernetics-750-watt-gold/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T112026.312.png",
     "categories": "Power Supplies, PC Components"
+  },
+  {
+    "at": "2026-12-03T06:37:43.195Z",
+    "date": "2026-12-03",
+    "direction": "increase",
+    "id": 55260,
+    "name": "INTEL CORE I3 8100 PROCESSOR (USED ITEM)",
+    "sku": "CPU-USED-INTEL-CORE-I3-8100",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 8000,
+    "value": 8000,
+    "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i3-8100/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-13T151858.475.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]

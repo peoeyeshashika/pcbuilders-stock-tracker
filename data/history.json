@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T06:35:43.253Z",
+    "generated_at": "2026-12-03T06:37:43.260Z",
     "decreases": [
       {
         "id": 47679,
@@ -2444,16 +2444,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x550.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 55260,
+        "name": "INTEL CORE I3 8100 PROCESSOR (USED ITEM)",
+        "sku": "CPU-USED-INTEL-CORE-I3-8100",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 8000,
+        "value": 8000,
+        "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i3-8100/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-13T151858.475.png"
+      }
+    ],
     "totals": {
       "decrease_items": 5,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 5,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 67500,
-      "increase_value": 0,
-      "net_units": -5,
-      "net_value": -67500
+      "increase_value": 8000,
+      "net_units": -4,
+      "net_value": -59500
     }
   }
 ]
