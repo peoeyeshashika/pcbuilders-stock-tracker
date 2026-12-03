@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T09:39:39.530Z",
+    "generated_at": "2026-12-03T09:43:45.380Z",
     "decreases": [
       {
         "id": 48427,
@@ -2587,30 +2587,17 @@
         "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png"
-      },
-      {
-        "id": 55260,
-        "name": "INTEL CORE I3 8100 PROCESSOR (USED ITEM)",
-        "sku": "CPU-USED-INTEL-CORE-I3-8100",
-        "from": 1,
-        "to": 2,
-        "delta": 1,
-        "price_lkr": 8000,
-        "value": 8000,
-        "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i3-8100/",
-        "categories": "INTEL, PC Components, Processors",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-13T151858.475.png"
       }
     ],
     "totals": {
       "decrease_items": 15,
-      "increase_items": 2,
+      "increase_items": 1,
       "decrease_units": 16,
-      "increase_units": 2,
+      "increase_units": 1,
       "decrease_value": 295450,
-      "increase_value": 41000,
-      "net_units": -14,
-      "net_value": -254450
+      "increase_value": 33000,
+      "net_units": -15,
+      "net_value": -262450
     }
   }
 ]

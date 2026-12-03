@@ -3294,5 +3294,21 @@
     "permalink": "https://pcbuilders.lk/seagate-gen-new-seagate-barracuda-1tb-st1000dm010-1tb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-09T022657.674.png",
     "categories": "Hard Drives, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-03T09:43:45.298Z",
+    "date": "2026-12-03",
+    "direction": "decrease",
+    "id": 55260,
+    "name": "INTEL CORE I3 8100 PROCESSOR (USED ITEM)",
+    "sku": "CPU-USED-INTEL-CORE-I3-8100",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 8000,
+    "value": 8000,
+    "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i3-8100/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-13T151858.475.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
