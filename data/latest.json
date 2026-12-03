@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T12:31:51.540Z",
+  "scraped_at": "2026-12-03T12:33:35.270Z",
   "counts": {
-    "products": 1085,
-    "qty_known": 495,
+    "products": 1084,
+    "qty_known": 494,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1133,
-    "total_value": 32601290
+    "sum_qty": 1132,
+    "total_value": 32581290
   },
   "products": [
     {
@@ -4509,21 +4509,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-23T140126.042.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 49953,
-      "name": "MSI A520M PRO MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-MSI-A520M-PRO",
-      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-pro/",
-      "price_lkr": 20000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/image-removebg-preview-2024-08-09T110254.054-500x456.png",
       "categories": "Motherboards, PC Components"
     },
     {
