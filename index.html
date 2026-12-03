@@ -3,15 +3,17 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>PCBuilders.lk Stock Tracker</title>
+<title>PCBuilders.lk &amp; Sense.lk — Stock Tracker</title>
 <style>
   :root {
     --bg: #0f1419;
     --panel: #1a222c;
+    --panel-2: #222b36;
     --line: #2a3544;
     --text: #e8eef5;
     --muted: #8b9bb0;
     --accent: #3dd68c;
+    --sense: #38bdf8;
     --warn: #f5a524;
     --danger: #f04438;
     --link: #6cb6ff;
@@ -21,7 +23,7 @@
   * { box-sizing: border-box; }
   body {
     margin: 0;
-    font-family: "Segoe UI", system-ui, sans-serif;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
     background: radial-gradient(1200px 600px at 10% -10%, #1b2a3a 0%, var(--bg) 55%);
     color: var(--text);
     min-height: 100vh;
@@ -29,15 +31,67 @@
   header {
     position: sticky; top: 0; z-index: 20;
     backdrop-filter: blur(10px);
-    background: rgba(15,20,25,.9);
+    background: rgba(15,20,25,.92);
     border-bottom: 1px solid var(--line);
     padding: 14px 20px 0;
   }
-  .wrap { max-width: 1200px; margin: 0 auto; }
-  h1 { margin: 0 0 4px; font-size: 1.25rem; font-weight: 650; }
-  .sub { color: var(--muted); font-size: .85rem; margin-bottom: 12px; }
-  .tabs { display: flex; gap: 6px; }
+  .wrap { max-width: 1220px; margin: 0 auto; }
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  h1 { margin: 0; font-size: 1.25rem; font-weight: 650; }
+  .store-tabs {
+    display: inline-flex;
+    gap: 6px;
+    background: #121820;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 4px;
+  }
+  .store-btn {
+    width: auto;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    border-radius: 9px;
+    padding: 7px 14px;
+    font-size: .88rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: background .15s, color .15s, border-color .15s;
+  }
+  .store-btn:hover { color: var(--text); border-color: transparent; background: rgba(255,255,255,.04); }
+  .store-btn.active[data-store="pcbuilders"] {
+    background: rgba(61,214,140,.14);
+    color: var(--accent);
+    border-color: rgba(61,214,140,.4);
+  }
+  .store-btn.active[data-store="sense"] {
+    background: rgba(56,189,248,.14);
+    color: var(--sense);
+    border-color: rgba(56,189,248,.4);
+  }
+  .store-count {
+    font-size: .74rem;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: rgba(255,255,255,.07);
+    color: inherit;
+    font-variant-numeric: tabular-nums;
+  }
+  .sub { color: var(--muted); font-size: .84rem; margin-bottom: 12px; }
+  .tabs { display: flex; gap: 6px; overflow-x: auto; }
   .tab {
+    width: auto;
     border: 1px solid var(--line);
     background: transparent;
     color: var(--muted);
@@ -46,29 +100,28 @@
     cursor: pointer;
     font: inherit;
     border-bottom: none;
+    white-space: nowrap;
   }
   .tab.active {
     background: var(--panel);
     color: var(--text);
+    font-weight: 600;
   }
-  .panel { display: none; padding: 16px 20px 40px; max-width: 1200px; margin: 0 auto; }
+  .panel { display: none; padding: 16px 20px 44px; max-width: 1220px; margin: 0 auto; }
   .panel.active { display: block; }
   .controls {
     display: grid;
-    grid-template-columns: 1.4fr .8fr .7fr .7fr auto;
+    grid-template-columns: 1.4fr .85fr .75fr .75fr auto;
     gap: 10px;
     margin: 12px 0 0;
   }
   .controls-day {
     display: grid;
-    grid-template-columns: .7fr 1fr auto;
+    grid-template-columns: .75fr 1fr auto;
     gap: 10px;
     margin: 12px 0 0;
   }
-  .live-search {
-    width: 100%;
-    margin-top: 12px;
-  }
+  .live-search { width: 100%; margin-top: 12px; }
   @media (max-width: 900px) {
     .controls, .controls-day { grid-template-columns: 1fr 1fr; }
   }
@@ -82,7 +135,8 @@
     font: inherit;
   }
   button { cursor: pointer; background: #243041; }
-  button:hover { border-color: var(--accent); }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
   .stats {
     display: flex; flex-wrap: wrap; gap: 10px;
     margin: 16px 0 0;
@@ -92,20 +146,42 @@
     border: 1px solid var(--line);
     border-radius: 12px;
     padding: 10px 14px;
-    min-width: 130px;
+    min-width: 135px;
   }
-  .stat b { display: block; font-size: 1.05rem; }
+  .stat b { display: block; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
   .stat span { color: var(--muted); font-size: .75rem; }
   .stat.down b { color: var(--down); }
   .stat.up b { color: var(--up); }
+  .pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: .84rem;
+    color: var(--muted);
+  }
+  .pager-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .pager-controls button, .pager-controls select {
+    width: auto;
+    padding: 6px 11px;
+    font-size: .82rem;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin-top: 12px;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+  }
   table {
     width: 100%;
     border-collapse: collapse;
     background: var(--panel);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    overflow: hidden;
-    margin-top: 14px;
   }
   th, td {
     padding: 10px 12px;
@@ -115,49 +191,52 @@
     font-size: .9rem;
   }
   th {
-    background: #222b36;
+    background: var(--panel-2);
     color: var(--muted);
     font-weight: 600;
     cursor: pointer;
     user-select: none;
+    white-space: nowrap;
   }
+  th[data-sort]:hover { color: var(--text); }
+  tr:last-child td { border-bottom: none; }
   tr:hover td { background: rgba(255,255,255,.03); }
   .thumb {
     width: 44px; height: 44px; object-fit: contain;
     background: #10161d; border-radius: 8px;
   }
+  body.store-sense .thumb { background: #fff; padding: 2px; }
   a { color: var(--link); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .qty { font-weight: 700; font-variant-numeric: tabular-nums; }
   .qty.low { color: var(--warn); }
   .qty.ok { color: var(--accent); }
   .qty.out { color: var(--danger); }
-  .delta-down { color: var(--down); font-weight: 700; }
-  .delta-up { color: var(--up); font-weight: 700; }
+  .delta-down { color: var(--down); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .delta-up { color: var(--up); font-weight: 700; font-variant-numeric: tabular-nums; }
   .badge {
     display: inline-block;
     padding: 2px 8px;
     border-radius: 999px;
-    font-size: .75rem;
+    font-size: .74rem;
     border: 1px solid var(--line);
     color: var(--muted);
+    white-space: nowrap;
   }
   .badge.in { color: var(--accent); border-color: rgba(61,214,140,.35); }
+  .badge.warn { color: var(--warn); border-color: rgba(245,165,36,.35); }
   .badge.out { color: var(--danger); border-color: rgba(240,68,56,.35); }
   .muted { color: var(--muted); font-size: .8rem; }
   .empty { text-align: center; padding: 40px; color: var(--muted); }
-  .section-title {
-    margin: 22px 0 0;
-    font-size: 1rem;
-    font-weight: 650;
-  }
+  .section-title { margin: 22px 0 0; font-size: 1rem; font-weight: 650; }
   .note {
     margin-top: 10px;
     padding: 12px 14px;
     border: 1px dashed var(--line);
     border-radius: 12px;
     color: var(--muted);
-    font-size: .9rem;
+    font-size: .88rem;
+    line-height: 1.5;
   }
   .chart-box {
     margin-top: 14px;
@@ -166,11 +245,7 @@
     border-radius: 14px;
     padding: 14px;
   }
-  .chart-wrap {
-    position: relative;
-    width: 100%;
-    height: 360px;
-  }
+  .chart-wrap { position: relative; width: 100%; height: 360px; }
   .controls-analysis {
     display: grid;
     grid-template-columns: .8fr .7fr .7fr .7fr auto;
@@ -187,7 +262,17 @@
 <body>
 <header>
   <div class="wrap">
-    <h1>PCBuilders.lk — Stock Tracker</h1>
+    <div class="header-top">
+      <h1 id="pageTitle">PCBuilders.lk — Stock Tracker</h1>
+      <div class="store-tabs" role="tablist" aria-label="Store selector">
+        <button class="store-btn active" data-store="pcbuilders" type="button">
+          PCBuilders.lk <span class="store-count" id="count-pcbuilders">—</span>
+        </button>
+        <button class="store-btn" data-store="sense" type="button">
+          Sense.lk <span class="store-count" id="count-sense">—</span>
+        </button>
+      </div>
+    </div>
     <div class="sub" id="subtitle">Loading…</div>
     <div class="tabs">
       <button class="tab active" data-tab="stock" type="button">Stock</button>
@@ -200,16 +285,9 @@
 
 <section class="panel active" id="panel-stock">
   <div class="controls">
-    <input id="q" type="search" placeholder="Search name, SKU, category..." />
+    <input id="q" type="search" placeholder="Search name, SKU, ID, category..." />
     <select id="cat"><option value="">All categories</option></select>
-    <select id="stockFilter">
-      <option value="">All stock</option>
-      <option value="qty">Exact qty known</option>
-      <option value="low">Low (qty ≤ 2)</option>
-      <option value="hidden">In stock (qty hidden)</option>
-      <option value="backorder">Backorder</option>
-      <option value="out">Out of stock</option>
-    </select>
+    <select id="stockFilter"></select>
     <select id="sort">
       <option value="qty-desc">Qty high → low</option>
       <option value="qty-asc">Qty low → high</option>
@@ -221,27 +299,44 @@
     <button id="exportStock" type="button">Export CSV</button>
   </div>
   <div class="stats" id="stockStats"></div>
-  <table>
-    <thead>
-      <tr>
-        <th style="width:56px"></th>
-        <th data-sort="name">Product</th>
-        <th data-sort="categories">Category</th>
-        <th data-sort="price_lkr">Price</th>
-        <th data-sort="qty">Qty</th>
-        <th data-sort="line_value">Line value</th>
-        <th>Status</th>
-        <th>Link</th>
-      </tr>
-    </thead>
-    <tbody id="stockRows"></tbody>
-  </table>
+  <div class="pager" id="stockPager">
+    <span id="pagerInfo"></span>
+    <div class="pager-controls">
+      <label class="muted" for="pageSize">Rows:</label>
+      <select id="pageSize">
+        <option value="100" selected>100</option>
+        <option value="250">250</option>
+        <option value="500">500</option>
+        <option value="99999">All</option>
+      </select>
+      <button id="prevPage" type="button">← Prev</button>
+      <span id="pageNumLabel"></span>
+      <button id="nextPage" type="button">Next →</button>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:56px"></th>
+          <th data-sort="name">Product</th>
+          <th data-sort="categories">Category</th>
+          <th data-sort="price_lkr">Price</th>
+          <th data-sort="qty">Qty</th>
+          <th data-sort="line_value">Line value</th>
+          <th>Status</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="stockRows"></tbody>
+    </table>
+  </div>
   <div class="empty" id="stockEmpty" hidden>No products match.</div>
 </section>
 
 <section class="panel" id="panel-live">
-  <input id="liveQ" class="live-search" type="search" placeholder="Search product name or SKU..." />
-  <div class="note">PC එකේ poll එක <b>සෑම මිනිත්තු 5කටම</b> වතාවක්. හැම poll එකකදීම live site එකේ Last check update වෙනවා. qty වෙනස් වුණාම මෙතන timestamp එක්ක පේනවා.</div>
+  <input id="liveQ" class="live-search" type="search" placeholder="Search product name, SKU, ID, or category..." />
+  <div class="note" id="liveNote"></div>
   <div class="stats" id="liveStats"></div>
   <div class="controls-day" style="margin-top:12px">
     <select id="liveMode">
@@ -254,20 +349,22 @@
     </select>
     <button id="exportLive" type="button">Export events CSV</button>
   </div>
-  <table>
-    <thead>
-      <tr>
-        <th>Time</th>
-        <th style="width:56px"></th>
-        <th>Product</th>
-        <th>From → To</th>
-        <th>Δ Qty</th>
-        <th>Value</th>
-        <th>Link</th>
-      </tr>
-    </thead>
-    <tbody id="liveRows"></tbody>
-  </table>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th style="width:56px"></th>
+          <th>Product</th>
+          <th>From → To</th>
+          <th>Δ Qty</th>
+          <th>Value</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="liveRows"></tbody>
+    </table>
+  </div>
   <div class="empty" id="liveEmpty" hidden>තවම live movement events නෑ — ඊළඟ poll එකේ qty වෙනස් වුණොත් මෙතන එනවා.</div>
 </section>
 
@@ -285,37 +382,41 @@
   <div class="note" id="dayNote" hidden></div>
 
   <h2 class="section-title" id="downTitle">Decreases (stock අඩු වුණේ)</h2>
-  <table>
-    <thead>
-      <tr>
-        <th style="width:56px"></th>
-        <th>Product</th>
-        <th>From → To</th>
-        <th>Δ Qty</th>
-        <th>Price</th>
-        <th>Value lost</th>
-        <th>Link</th>
-      </tr>
-    </thead>
-    <tbody id="downRows"></tbody>
-  </table>
+  <div class="table-wrap" id="downTableWrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:56px"></th>
+          <th>Product</th>
+          <th>From → To</th>
+          <th>Δ Qty</th>
+          <th>Price</th>
+          <th>Value lost</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="downRows"></tbody>
+    </table>
+  </div>
   <div class="empty" id="downEmpty" hidden>No decreases this day.</div>
 
   <h2 class="section-title" id="upTitle">Increases (stock වැඩි වුණේ)</h2>
-  <table>
-    <thead>
-      <tr>
-        <th style="width:56px"></th>
-        <th>Product</th>
-        <th>From → To</th>
-        <th>Δ Qty</th>
-        <th>Price</th>
-        <th>Value gained</th>
-        <th>Link</th>
-      </tr>
-    </thead>
-    <tbody id="upRows"></tbody>
-  </table>
+  <div class="table-wrap" id="upTableWrap">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:56px"></th>
+          <th>Product</th>
+          <th>From → To</th>
+          <th>Δ Qty</th>
+          <th>Price</th>
+          <th>Value gained</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="upRows"></tbody>
+    </table>
+  </div>
   <div class="empty" id="upEmpty" hidden>No increases this day.</div>
 </section>
 
@@ -341,76 +442,267 @@
 </section>
 
 <script src="./data/app-data.js"></script>
+<script src="./data/sense/app-data.js"></script>
 <script>
-const LATEST = window.STOCK_LATEST || { products: [], counts: {}, date: '—', baseline: true };
-const HISTORY = Array.isArray(window.STOCK_HISTORY) ? window.STOCK_HISTORY : [];
-const EVENTS = Array.isArray(window.STOCK_EVENTS) ? window.STOCK_EVENTS : [];
+const STORES = {
+  pcbuilders: {
+    key: 'pcbuilders',
+    title: 'PCBuilders.lk — Stock Tracker',
+    csvPrefix: 'pcbuilders',
+    defaultInterval: 2,
+    defaultSort: 'qty-desc',
+    defaultFilter: '',
+    defaultPageSize: '100',
+    latest: window.STOCK_LATEST || { products: [], counts: {}, date: '—', baseline: true },
+    history: Array.isArray(window.STOCK_HISTORY) ? window.STOCK_HISTORY : [],
+    events: Array.isArray(window.STOCK_EVENTS) ? window.STOCK_EVENTS : [],
+    filters: [
+      { value: '', label: 'All stock' },
+      { value: 'qty', label: 'Exact qty known' },
+      { value: 'low', label: 'Low (qty ≤ 2)' },
+      { value: 'hidden', label: 'In stock (qty hidden)' },
+      { value: 'backorder', label: 'Backorder' },
+      { value: 'out', label: 'Out of stock' },
+    ],
+  },
+  sense: {
+    key: 'sense',
+    title: 'Sense.lk — Stock Tracker',
+    csvPrefix: 'sense',
+    defaultInterval: 60,
+    defaultSort: 'value-desc',
+    defaultFilter: 'instock',
+    defaultPageSize: '100',
+    latest: window.SENSE_LATEST || { products: [], counts: {}, date: '—', baseline: true },
+    history: Array.isArray(window.SENSE_HISTORY) ? window.SENSE_HISTORY : [],
+    events: Array.isArray(window.SENSE_EVENTS) ? window.SENSE_EVENTS : [],
+    filters: [
+      { value: '', label: 'All scraped items' },
+      { value: 'instock', label: 'In stock (qty > 0)' },
+      { value: 'low', label: 'Low (qty 1–3)' },
+      { value: 'avail', label: 'Available soon' },
+      { value: 'out', label: 'Out of stock (qty = 0)' },
+    ],
+  },
+};
+
+let activeStoreKey = location.hash === '#sense' ? 'sense' : 'pcbuilders';
+let activeTab = 'stock';
+let currentPage = 1;
+let anChart = null;
+let anMonthLock = false;
+
+const S = () => STORES[activeStoreKey];
 
 const money = (n) => {
   if (n == null || n === '' || Number.isNaN(Number(n))) return '—';
   return 'LKR ' + Number(n).toLocaleString('en-LK', { maximumFractionDigits: 0 });
 };
-const esc = (s) => String(s ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const esc = (s) =>
+  String(s ?? '').replace(/[&<>"']/g, (m) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const qtyClass = (qty, known) => {
-  if (!known) return 'out';
+  if (!known || qty <= 0) return 'out';
   if (qty <= 2) return 'low';
   return 'ok';
 };
 
-document.getElementById('subtitle').textContent =
-  `Last check ${LATEST.scraped_at ? new Date(LATEST.scraped_at).toLocaleString() : '—'} · polls every ${LATEST.poll_interval_minutes || 5} min · exact qty only`;
+// Populate top store count badges
+(function initStoreBadges() {
+  const pcbCount = STORES.pcbuilders.latest?.counts?.qty_known ?? (STORES.pcbuilders.latest?.products || []).filter((p) => p.qty_known).length;
+  const senseCount = STORES.sense.latest?.counts?.in_stock ?? (STORES.sense.latest?.products || []).filter((p) => p.qty_known && p.qty > 0).length;
+  document.getElementById('count-pcbuilders').textContent = pcbCount.toLocaleString();
+  document.getElementById('count-sense').textContent = senseCount.toLocaleString();
+})();
 
-/* tabs */
-document.querySelectorAll('.tab').forEach(btn => {
-  btn.addEventListener('click', () => {
-    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === btn));
-    document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + btn.dataset.tab));
-    if (btn.dataset.tab === 'analysis') renderAnalysis();
-  });
-});
-
-/* -------- Stock tab -------- */
+/* DOM refs */
 const q = document.getElementById('q');
 const cat = document.getElementById('cat');
 const stockFilter = document.getElementById('stockFilter');
 const sort = document.getElementById('sort');
+const pageSizeSel = document.getElementById('pageSize');
+const prevPageBtn = document.getElementById('prevPage');
+const nextPageBtn = document.getElementById('nextPage');
+const pagerInfo = document.getElementById('pagerInfo');
+const pageNumLabel = document.getElementById('pageNumLabel');
 const stockRows = document.getElementById('stockRows');
 const stockEmpty = document.getElementById('stockEmpty');
 const stockStats = document.getElementById('stockStats');
 
-const cats = [...new Set((LATEST.products || []).flatMap(p => (p.categories || '').split(',').map(s => s.trim()).filter(Boolean)))].sort();
-cats.forEach(c => {
-  const o = document.createElement('option');
-  o.value = c; o.textContent = c; cat.appendChild(o);
+const liveQ = document.getElementById('liveQ');
+const liveMode = document.getElementById('liveMode');
+const liveDay = document.getElementById('liveDay');
+const liveRows = document.getElementById('liveRows');
+const liveEmpty = document.getElementById('liveEmpty');
+const liveStats = document.getElementById('liveStats');
+
+const daySelect = document.getElementById('daySelect');
+const dayMode = document.getElementById('dayMode');
+const dayStats = document.getElementById('dayStats');
+const dayNote = document.getElementById('dayNote');
+const downRows = document.getElementById('downRows');
+const upRows = document.getElementById('upRows');
+const downEmpty = document.getElementById('downEmpty');
+const upEmpty = document.getElementById('upEmpty');
+
+const anMonth = document.getElementById('anMonth');
+const anFrom = document.getElementById('anFrom');
+const anTo = document.getElementById('anTo');
+const anMetric = document.getElementById('anMetric');
+const anStats = document.getElementById('anStats');
+const anEmpty = document.getElementById('anEmpty');
+
+const SORT_FIELD_MAP = {
+  name: 'name',
+  categories: 'categories',
+  price: 'price_lkr',
+  price_lkr: 'price_lkr',
+  qty: 'qty',
+  value: 'line_value',
+  line_value: 'line_value',
+};
+
+/* Store switcher */
+function switchStore(storeKey, updateHash = true) {
+  if (!STORES[storeKey]) return;
+  activeStoreKey = storeKey;
+  document.body.classList.toggle('store-sense', storeKey === 'sense');
+  document.querySelectorAll('.store-btn').forEach((b) => b.classList.toggle('active', b.dataset.store === storeKey));
+  if (updateHash) {
+    const newHash = storeKey === 'sense' ? '#sense' : '#pcbuilders';
+    if (location.hash !== newHash) history.replaceState(null, '', newHash);
+  }
+
+  const st = S();
+  const LATEST = st.latest;
+  const interval = LATEST.poll_interval_minutes || st.defaultInterval;
+
+  document.getElementById('pageTitle').textContent = st.title;
+  document.title = st.title;
+
+  if (storeKey === 'sense') {
+    const meta = LATEST.scrape_meta || {};
+    document.getElementById('subtitle').textContent = LATEST.scraped_at
+      ? `Last check ${new Date(LATEST.scraped_at).toLocaleString()} · polls every ${interval} min · exact qty (${meta.pages_fetched || '?'} pages)`
+      : 'No Sense.lk data yet — run Sense scraper first.';
+    document.getElementById('liveNote').innerHTML =
+      `Sense.lk scheduled poll එක <b>සෑම මිනිත්තු ${interval}කටම</b> වතාවක්. හැම poll එකකදීම live site එකේ Last check update වෙනවා. qty වෙනස් වුණාම මෙතන timestamp එක්ක පේනවා.`;
+  } else {
+    document.getElementById('subtitle').textContent =
+      `Last check ${LATEST.scraped_at ? new Date(LATEST.scraped_at).toLocaleString() : '—'} · polls every ${interval} min · exact qty only`;
+    document.getElementById('liveNote').innerHTML =
+      `Server poll එක <b>සෑම මිනිත්තු ${interval}කටම</b> වතාවක්. හැම poll එකකදීම live site එකේ Last check update වෙනවා. qty වෙනස් වුණාම මෙතන timestamp එක්ක පේනවා.`;
+  }
+
+  // Rebuild categories
+  cat.innerHTML = '<option value="">All categories</option>';
+  const cats = [
+    ...new Set(
+      (LATEST.products || []).flatMap((p) =>
+        (p.categories || '')
+          .split(',')
+          .map((s) => s.trim())
+          .filter(Boolean)
+      )
+    ),
+  ].sort();
+  cats.forEach((c) => {
+    const o = document.createElement('option');
+    o.value = c;
+    o.textContent = c;
+    cat.appendChild(o);
+  });
+
+  // Rebuild stock filter options
+  stockFilter.innerHTML = '';
+  st.filters.forEach((f) => {
+    const o = document.createElement('option');
+    o.value = f.value;
+    o.textContent = f.label;
+    stockFilter.appendChild(o);
+  });
+  stockFilter.value = st.defaultFilter;
+  sort.value = st.defaultSort;
+  pageSizeSel.value = st.defaultPageSize;
+  q.value = '';
+  liveQ.value = '';
+  liveMode.value = 'both';
+  dayMode.value = 'both';
+  anFrom.value = '';
+  anTo.value = '';
+  anMetric.value = 'value';
+  currentPage = 1;
+
+  fillLiveDays();
+  fillDays();
+  fillAnalysisMonths();
+
+  renderStock();
+  renderLive();
+  renderDay();
+  renderAnalysis();
+}
+
+document.querySelectorAll('.store-btn').forEach((btn) => {
+  btn.addEventListener('click', () => switchStore(btn.dataset.store, true));
+});
+window.addEventListener('hashchange', () => {
+  const k = location.hash === '#sense' ? 'sense' : 'pcbuilders';
+  if (k !== activeStoreKey) switchStore(k, false);
 });
 
+/* Sub-tabs */
+document.querySelectorAll('.tab').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    activeTab = btn.dataset.tab;
+    document.querySelectorAll('.tab').forEach((t) => t.classList.toggle('active', t === btn));
+    document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + activeTab));
+    if (activeTab === 'analysis') renderAnalysis();
+  });
+});
+
+/* -------- Stock tab -------- */
 function filteredStock() {
+  const LATEST = S().latest;
   const term = q.value.trim().toLowerCase();
   const c = cat.value;
   const s = stockFilter.value;
-  let list = (LATEST.products || []).filter(p => {
-    if (term) {
-      const hay = `${p.name||''} ${p.sku||''} ${p.categories||''}`.toLowerCase();
-      if (!hay.includes(term)) return false;
-    }
-    if (c && !(p.categories || '').split(',').map(x => x.trim()).includes(c)) return false;
-    const qty = p.qty == null ? null : Number(p.qty);
-    if (s === 'qty' && !p.qty_known) return false;
-    if (s === 'hidden' && p.status !== 'in_stock_hidden') return false;
-    if (s === 'backorder' && p.status !== 'backorder') return false;
-    if (s === 'out' && p.status !== 'out_of_stock') return false;
-    if (s === 'low' && !(p.qty_known && qty != null && qty <= 2)) return false;
-    return true;
-  }).map(p => ({ ...p, line_value: p.qty_known ? (Number(p.qty)||0) * (Number(p.price_lkr)||0) : null }));
+  const list = (LATEST.products || [])
+    .filter((p) => {
+      if (term) {
+        const hay = `${p.id || ''} ${p.name || ''} ${p.sku || ''} ${p.categories || ''}`.toLowerCase();
+        if (!hay.includes(term)) return false;
+      }
+      if (c && !(p.categories || '').split(',').map((x) => x.trim()).includes(c)) return false;
+      const qty = p.qty == null ? null : Number(p.qty);
+      if (s === 'qty' && !p.qty_known) return false;
+      if (s === 'instock' && !(p.qty_known && qty > 0)) return false;
+      if (s === 'hidden' && p.status !== 'in_stock_hidden') return false;
+      if (s === 'backorder' && p.status !== 'backorder') return false;
+      if (s === 'avail' && p.status !== 'available_soon') return false;
+      if (s === 'out' && !(p.status === 'out_of_stock' || (p.qty_known && qty === 0))) return false;
+      if (s === 'low') {
+        const maxLow = activeStoreKey === 'sense' ? 3 : 2;
+        if (!(p.qty_known && qty != null && qty > 0 && qty <= maxLow)) return false;
+      }
+      return true;
+    })
+    .map((p) => ({
+      ...p,
+      line_value: p.qty_known ? (Number(p.qty) || 0) * (Number(p.price_lkr) || 0) : null,
+    }));
 
-  const [key, dir] = sort.value.split('-');
-  list.sort((a,b) => {
-    let av = a[key], bv = b[key];
+  const [rawKey, dir] = sort.value.split('-');
+  const key = SORT_FIELD_MAP[rawKey] || rawKey;
+  list.sort((a, b) => {
+    let av = a[key];
+    let bv = b[key];
     if (key === 'name' || key === 'categories') {
-      av = (av||'').toLowerCase(); bv = (bv||'').toLowerCase();
+      av = String(av || '').toLowerCase();
+      bv = String(bv || '').toLowerCase();
       return dir === 'asc' ? av.localeCompare(bv) : bv.localeCompare(av);
     }
-    av = Number(av); bv = Number(bv);
+    av = Number(av);
+    bv = Number(bv);
     if (Number.isNaN(av)) av = -1;
     if (Number.isNaN(bv)) bv = -1;
     return dir === 'asc' ? av - bv : bv - av;
@@ -419,39 +711,71 @@ function filteredStock() {
 }
 
 function renderStockStats(list) {
-  const known = list.filter(p => p.qty_known);
-  const totalQty = known.reduce((s,p) => s + (Number(p.qty)||0), 0);
-  const totalValue = known.reduce((s,p) => s + ((Number(p.qty)||0) * (Number(p.price_lkr)||0)), 0);
+  const LATEST = S().latest;
+  const known = list.filter((p) => p.qty_known && (activeStoreKey === 'sense' ? p.qty > 0 : true));
+  const totalQty = known.reduce((s, p) => s + (Number(p.qty) || 0), 0);
+  const totalValue = known.reduce((s, p) => s + (Number(p.qty) || 0) * (Number(p.price_lkr) || 0), 0);
   stockStats.innerHTML = `
-    <div class="stat"><b>${list.length}</b><span>Products shown</span></div>
-    <div class="stat"><b>${known.length}</b><span>Exact qty known</span></div>
+    <div class="stat"><b>${list.length.toLocaleString()}</b><span>Products shown</span></div>
+    <div class="stat"><b>${known.length.toLocaleString()}</b><span>${activeStoreKey === 'sense' ? 'In stock (qty > 0)' : 'Exact qty known'}</span></div>
     <div class="stat"><b>${totalQty.toLocaleString()}</b><span>Sum of known units</span></div>
     <div class="stat"><b>${money(totalValue)}</b><span>Total value (qty × price)</span></div>
-    <div class="stat"><b>${(LATEST.products||[]).length}</b><span>Full catalog</span></div>
+    <div class="stat"><b>${(LATEST.products || []).length.toLocaleString()}</b><span>${activeStoreKey === 'sense' ? 'Scraped catalog' : 'Full catalog'}</span></div>
   `;
 }
 
 function renderStock() {
   const list = filteredStock();
   renderStockStats(list);
+
+  const pageSize = Number(pageSizeSel.value) || 100;
+  const totalPages = Math.max(1, Math.ceil(list.length / pageSize));
+  if (currentPage > totalPages) currentPage = totalPages;
+  const start = (currentPage - 1) * pageSize;
+  const slice = list.slice(start, start + pageSize);
+
+  pagerInfo.textContent = list.length
+    ? `Showing ${(start + 1).toLocaleString()}–${Math.min(start + pageSize, list.length).toLocaleString()} of ${list.length.toLocaleString()}`
+    : '0 items';
+  pageNumLabel.textContent = `Page ${currentPage} / ${totalPages}`;
+  prevPageBtn.disabled = currentPage <= 1;
+  nextPageBtn.disabled = currentPage >= totalPages;
+
   stockRows.innerHTML = '';
   stockEmpty.hidden = list.length > 0;
   const frag = document.createDocumentFragment();
-  list.forEach(p => {
+  slice.forEach((p) => {
     const tr = document.createElement('tr');
     const img = p.image ? `<img class="thumb" src="${esc(p.image)}" alt="" loading="lazy" />` : '';
     let statusLabel = p.stock_text || '';
-    if (p.status === 'out_of_stock') statusLabel = 'Out of stock';
-    else if (p.status === 'backorder') statusLabel = statusLabel || 'Available on backorder';
-    else if (p.status === 'in_stock_hidden') statusLabel = 'In stock (qty hidden)';
+    let badgeCls = 'in';
+    if (p.status === 'available_soon') {
+      statusLabel = 'Available soon';
+      badgeCls = 'warn';
+    } else if (p.status === 'out_of_stock' || (activeStoreKey === 'sense' && p.qty_known && p.qty === 0)) {
+      statusLabel = 'Out of stock';
+      badgeCls = 'out';
+    } else if (p.status === 'backorder') {
+      statusLabel = statusLabel || 'Available on backorder';
+      badgeCls = 'warn';
+    } else if (p.status === 'in_stock_hidden') {
+      statusLabel = 'In stock (qty hidden)';
+    } else if (activeStoreKey === 'sense' && p.qty_known && p.qty <= 3) {
+      statusLabel = `Only ${p.qty} left`;
+      badgeCls = 'warn';
+    } else if (!statusLabel) {
+      statusLabel = 'In stock';
+    }
+
+    const subText = p.sku || (activeStoreKey === 'sense' ? `#${p.id}` : '');
     tr.innerHTML = `
       <td>${img}</td>
-      <td><div>${esc(p.name)}</div><div class="muted">${esc(p.sku)}</div></td>
+      <td><div>${esc(p.name)}</div><div class="muted">${esc(subText)}</div></td>
       <td class="muted">${esc(p.categories || '—')}</td>
       <td>${money(p.price_lkr)}</td>
-      <td class="qty ${qtyClass(p.qty, p.qty_known)}">${p.qty_known ? p.qty : '—'}</td>
+      <td class="qty ${qtyClass(p.qty, p.qty_known)}">${p.qty_known ? Number(p.qty).toLocaleString() : '—'}</td>
       <td>${p.qty_known ? money(p.line_value) : '—'}</td>
-      <td><span class="badge ${p.status === 'out_of_stock' ? 'out' : 'in'}">${esc(statusLabel)}</span></td>
+      <td><span class="badge ${badgeCls}">${esc(statusLabel)}</span></td>
       <td><a href="${esc(p.permalink)}" target="_blank" rel="noopener">Open</a></td>`;
     frag.appendChild(tr);
   });
@@ -459,10 +783,17 @@ function renderStock() {
 }
 
 function exportCsv(rows, cols, filename) {
-  const lines = [cols.join(',')].concat(rows.map(p => cols.map(c => {
-    let v = p[c]; if (v == null) v = '';
-    return `"${String(v).replace(/"/g, '""')}"`;
-  }).join(',')));
+  const lines = [cols.join(',')].concat(
+    rows.map((p) =>
+      cols
+        .map((c) => {
+          let v = p[c];
+          if (v == null) v = '';
+          return `"${String(v).replace(/"/g, '""')}"`;
+        })
+        .join(',')
+    )
+  );
   const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -471,55 +802,84 @@ function exportCsv(rows, cols, filename) {
   URL.revokeObjectURL(a.href);
 }
 
-['input','change'].forEach(evt => {
-  q.addEventListener(evt, renderStock);
-  cat.addEventListener(evt, renderStock);
-  stockFilter.addEventListener(evt, renderStock);
-  sort.addEventListener(evt, renderStock);
+let searchTimer = null;
+q.addEventListener('input', () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => {
+    currentPage = 1;
+    renderStock();
+  }, 100);
+});
+[cat, stockFilter, sort, pageSizeSel].forEach((el) =>
+  el.addEventListener('change', () => {
+    currentPage = 1;
+    renderStock();
+  })
+);
+prevPageBtn.addEventListener('click', () => {
+  if (currentPage > 1) {
+    currentPage -= 1;
+    renderStock();
+  }
+});
+nextPageBtn.addEventListener('click', () => {
+  currentPage += 1;
+  renderStock();
 });
 document.getElementById('exportStock').addEventListener('click', () => {
   const list = filteredStock();
-  exportCsv(list, ['id','name','sku','categories','price_lkr','qty','line_value','status','permalink'], 'pcbuilders-stock.csv');
+  exportCsv(
+    list,
+    ['id', 'name', 'sku', 'categories', 'price_lkr', 'qty', 'line_value', 'status', 'permalink'],
+    `${S().csvPrefix}-stock.csv`
+  );
 });
-document.querySelectorAll('#panel-stock th[data-sort]').forEach(th => {
+document.querySelectorAll('#panel-stock th[data-sort]').forEach((th) => {
   th.addEventListener('click', () => {
-    const key = th.dataset.sort === 'line_value' ? 'value' : th.dataset.sort;
-    const mapKey = th.dataset.sort === 'line_value' ? 'value' : key;
+    const map = { line_value: 'value', price_lkr: 'price', qty: 'qty', name: 'name', categories: 'categories' };
+    const sortKey = map[th.dataset.sort] || th.dataset.sort;
     const cur = sort.value;
-    const sortKey = th.dataset.sort === 'line_value' ? 'value' : th.dataset.sort;
-    if (cur.startsWith(sortKey + '-')) sort.value = sortKey + (cur.endsWith('asc') ? '-desc' : '-asc');
-    else sort.value = sortKey + (sortKey === 'name' || sortKey === 'categories' ? '-asc' : '-desc');
+    let nextVal;
+    if (cur.startsWith(sortKey + '-')) nextVal = sortKey + (cur.endsWith('asc') ? '-desc' : '-asc');
+    else nextVal = sortKey + (sortKey === 'name' || sortKey === 'categories' ? '-asc' : '-desc');
+    if (![...sort.options].some((o) => o.value === nextVal)) {
+      const o = document.createElement('option');
+      o.value = nextVal;
+      o.textContent = nextVal;
+      sort.appendChild(o);
+    }
+    sort.value = nextVal;
+    currentPage = 1;
     renderStock();
   });
 });
 
 /* -------- Live movement tab -------- */
-const liveQ = document.getElementById('liveQ');
-const liveMode = document.getElementById('liveMode');
-const liveDay = document.getElementById('liveDay');
-const liveRows = document.getElementById('liveRows');
-const liveEmpty = document.getElementById('liveEmpty');
-const liveStats = document.getElementById('liveStats');
-
-(function fillLiveDays() {
-  const days = [...new Set(EVENTS.map(e => e.date).filter(Boolean))].sort().reverse();
-  days.forEach(d => {
+function fillLiveDays() {
+  const EVENTS = S().events;
+  const LATEST = S().latest;
+  liveDay.innerHTML = '<option value="">All days</option>';
+  const days = [...new Set(EVENTS.map((e) => e.date).filter(Boolean))].sort().reverse();
+  days.forEach((d) => {
     const o = document.createElement('option');
-    o.value = d; o.textContent = d; liveDay.appendChild(o);
+    o.value = d;
+    o.textContent = d;
+    liveDay.appendChild(o);
   });
-  if (LATEST.date) liveDay.value = LATEST.date;
-})();
+  if (LATEST.date && days.includes(LATEST.date)) liveDay.value = LATEST.date;
+}
 
 function filteredEvents() {
+  const EVENTS = S().events;
   const mode = liveMode.value;
   const day = liveDay.value;
   const term = (liveQ.value || '').trim().toLowerCase();
-  return [...EVENTS].reverse().filter(e => {
+  return [...EVENTS].reverse().filter((e) => {
     if (day && e.date !== day) return false;
     if (mode === 'down' && e.direction !== 'decrease') return false;
     if (mode === 'up' && e.direction !== 'increase') return false;
     if (term) {
-      const hay = `${e.name || ''} ${e.sku || ''} ${e.categories || ''}`.toLowerCase();
+      const hay = `${e.id || ''} ${e.name || ''} ${e.sku || ''} ${e.categories || ''}`.toLowerCase();
       if (!hay.includes(term)) return false;
     }
     return true;
@@ -527,28 +887,30 @@ function filteredEvents() {
 }
 
 function renderLive() {
+  const st = S();
+  const LATEST = st.latest;
   const list = filteredEvents();
-  const downs = list.filter(e => e.direction === 'decrease');
-  const ups = list.filter(e => e.direction === 'increase');
-  const downVal = downs.reduce((s,e) => s + (Number(e.value)||0), 0);
-  const upVal = ups.reduce((s,e) => s + (Number(e.value)||0), 0);
+  const downs = list.filter((e) => e.direction === 'decrease');
+  const ups = list.filter((e) => e.direction === 'increase');
+  const downVal = downs.reduce((s, e) => s + (Number(e.value) || 0), 0);
+  const upVal = ups.reduce((s, e) => s + (Number(e.value) || 0), 0);
   liveStats.innerHTML = `
-    <div class="stat"><b>${list.length}</b><span>Events shown</span></div>
+    <div class="stat"><b>${list.length.toLocaleString()}</b><span>Events shown</span></div>
     <div class="stat down"><b>${money(downVal)}</b><span>Decrease value</span></div>
     <div class="stat up"><b>${money(upVal)}</b><span>Increase value</span></div>
-    <div class="stat"><b>every ${LATEST.poll_interval_minutes || 5} min</b><span>Poll interval</span></div>
+    <div class="stat"><b>every ${LATEST.poll_interval_minutes || st.defaultInterval} min</b><span>Poll interval</span></div>
   `;
   liveRows.innerHTML = '';
   liveEmpty.hidden = list.length > 0;
   const frag = document.createDocumentFragment();
-  list.forEach(e => {
+  list.slice(0, 500).forEach((e) => {
     const tr = document.createElement('tr');
     const down = e.direction === 'decrease';
     const img = e.image ? `<img class="thumb" src="${esc(e.image)}" alt="" loading="lazy" />` : '';
     tr.innerHTML = `
       <td class="muted">${e.at ? new Date(e.at).toLocaleString() : '—'}</td>
       <td>${img}</td>
-      <td><div>${esc(e.name)}</div><div class="muted">${esc(e.sku)}</div></td>
+      <td><div>${esc(e.name)}</div><div class="muted">${esc(e.sku || (activeStoreKey === 'sense' ? '#' + e.id : ''))}</div></td>
       <td>${e.from} → ${e.to}</td>
       <td class="${down ? 'delta-down' : 'delta-up'}">${down ? e.delta : '+' + e.delta}</td>
       <td class="${down ? 'delta-down' : 'delta-up'}">${money(e.value)}</td>
@@ -561,20 +923,17 @@ liveQ.addEventListener('input', renderLive);
 liveMode.addEventListener('change', renderLive);
 liveDay.addEventListener('change', renderLive);
 document.getElementById('exportLive').addEventListener('click', () => {
-  exportCsv(filteredEvents(), ['at','date','direction','id','name','sku','from','to','delta','price_lkr','value','permalink'], 'pcbuilders-live-events.csv');
+  exportCsv(
+    filteredEvents(),
+    ['at', 'date', 'direction', 'id', 'name', 'sku', 'from', 'to', 'delta', 'price_lkr', 'value', 'permalink'],
+    `${S().csvPrefix}-live-events.csv`
+  );
 });
 
 /* -------- Daily tab -------- */
-const daySelect = document.getElementById('daySelect');
-const dayMode = document.getElementById('dayMode');
-const dayStats = document.getElementById('dayStats');
-const dayNote = document.getElementById('dayNote');
-const downRows = document.getElementById('downRows');
-const upRows = document.getElementById('upRows');
-const downEmpty = document.getElementById('downEmpty');
-const upEmpty = document.getElementById('upEmpty');
-
 function fillDays() {
+  const HISTORY = S().history;
+  const LATEST = S().latest;
   daySelect.innerHTML = '';
   if (!HISTORY.length) {
     const o = document.createElement('option');
@@ -583,7 +942,7 @@ function fillDays() {
     daySelect.appendChild(o);
     return;
   }
-  [...HISTORY].reverse().forEach(h => {
+  [...HISTORY].reverse().forEach((h) => {
     const o = document.createElement('option');
     o.value = h.date;
     o.textContent = `${h.date}  (vs ${h.compared_to})`;
@@ -592,10 +951,11 @@ function fillDays() {
 }
 
 function currentDay() {
-  return HISTORY.find(h => h.date === daySelect.value) || null;
+  return S().history.find((h) => h.date === daySelect.value) || null;
 }
 
 function renderDay() {
+  const LATEST = S().latest;
   const day = currentDay();
   const mode = dayMode.value;
 
@@ -611,6 +971,8 @@ function renderDay() {
     upEmpty.hidden = false;
     document.getElementById('downTitle').style.display = '';
     document.getElementById('upTitle').style.display = '';
+    document.getElementById('downTableWrap').style.display = '';
+    document.getElementById('upTableWrap').style.display = '';
     return;
   }
 
@@ -619,18 +981,18 @@ function renderDay() {
   dayStats.innerHTML = `
     <div class="stat down"><b>${money(t.decrease_value)}</b><span>Decrease value (qty↓ × price)</span></div>
     <div class="stat up"><b>${money(t.increase_value)}</b><span>Increase value (qty↑ × price)</span></div>
-    <div class="stat down"><b>${(t.decrease_units||0).toLocaleString()}</b><span>Units decreased · ${t.decrease_items||0} items</span></div>
-    <div class="stat up"><b>${(t.increase_units||0).toLocaleString()}</b><span>Units increased · ${t.increase_items||0} items</span></div>
+    <div class="stat down"><b>${(t.decrease_units || 0).toLocaleString()}</b><span>Units decreased · ${t.decrease_items || 0} items</span></div>
+    <div class="stat up"><b>${(t.increase_units || 0).toLocaleString()}</b><span>Units increased · ${t.increase_items || 0} items</span></div>
     <div class="stat"><b>${money(t.net_value)}</b><span>Net value (up − down)</span></div>
-    <div class="stat"><b>${day.compared_to} → ${day.date}</b><span>Compared range</span></div>
+    <div class="stat"><b>${esc(day.compared_to)} → ${esc(day.date)}</b><span>Compared range</span></div>
   `;
 
   const showDown = mode !== 'up';
   const showUp = mode !== 'down';
   document.getElementById('downTitle').style.display = showDown ? '' : 'none';
   document.getElementById('upTitle').style.display = showUp ? '' : 'none';
-  downRows.parentElement.style.display = showDown ? '' : 'none';
-  upRows.parentElement.style.display = showUp ? '' : 'none';
+  document.getElementById('downTableWrap').style.display = showDown ? '' : 'none';
+  document.getElementById('upTableWrap').style.display = showUp ? '' : 'none';
 
   const downs = day.decreases || [];
   const ups = day.increases || [];
@@ -644,12 +1006,12 @@ function renderDay() {
 
   const mkRows = (items, tbody, down) => {
     const frag = document.createDocumentFragment();
-    items.forEach(p => {
+    items.forEach((p) => {
       const tr = document.createElement('tr');
       const img = p.image ? `<img class="thumb" src="${esc(p.image)}" alt="" loading="lazy" />` : '';
       tr.innerHTML = `
         <td>${img}</td>
-        <td><div>${esc(p.name)}</div><div class="muted">${esc(p.sku)}</div></td>
+        <td><div>${esc(p.name)}</div><div class="muted">${esc(p.sku || (activeStoreKey === 'sense' ? '#' + p.id : ''))}</div></td>
         <td>${p.from} → ${p.to}</td>
         <td class="${down ? 'delta-down' : 'delta-up'}">${down ? p.delta : '+' + p.delta}</td>
         <td>${money(p.price_lkr)}</td>
@@ -670,21 +1032,16 @@ document.getElementById('exportDay').addEventListener('click', () => {
   if (!day) return;
   const mode = dayMode.value;
   let rows = [];
-  if (mode !== 'up') rows = rows.concat((day.decreases||[]).map(r => ({...r, direction:'decrease'})));
-  if (mode !== 'down') rows = rows.concat((day.increases||[]).map(r => ({...r, direction:'increase'})));
-  exportCsv(rows, ['direction','id','name','sku','from','to','delta','price_lkr','value','permalink'], `pcbuilders-changes-${day.date}.csv`);
+  if (mode !== 'up') rows = rows.concat((day.decreases || []).map((r) => ({ ...r, direction: 'decrease' })));
+  if (mode !== 'down') rows = rows.concat((day.increases || []).map((r) => ({ ...r, direction: 'increase' })));
+  exportCsv(
+    rows,
+    ['direction', 'id', 'name', 'sku', 'from', 'to', 'delta', 'price_lkr', 'value', 'permalink'],
+    `${S().csvPrefix}-changes-${day.date}.csv`
+  );
 });
 
 /* -------- Analysis tab -------- */
-const anMonth = document.getElementById('anMonth');
-const anFrom = document.getElementById('anFrom');
-const anTo = document.getElementById('anTo');
-const anMetric = document.getElementById('anMetric');
-const anStats = document.getElementById('anStats');
-const anEmpty = document.getElementById('anEmpty');
-let anChart = null;
-let anMonthLock = false;
-
 function colomboDate(iso) {
   if (!iso) return '';
   return new Intl.DateTimeFormat('en-CA', {
@@ -696,23 +1053,26 @@ function colomboDate(iso) {
 }
 
 function fillAnalysisMonths() {
-  const months = [...new Set(EVENTS.map(e => (e.date || colomboDate(e.at) || '').slice(0, 7)).filter(Boolean))].sort().reverse();
+  const EVENTS = S().events;
+  const months = [...new Set(EVENTS.map((e) => (e.date || colomboDate(e.at) || '').slice(0, 7)).filter(Boolean))]
+    .sort()
+    .reverse();
   anMonth.innerHTML = '<option value="">All months</option>';
-  months.forEach(m => {
+  months.forEach((m) => {
     const o = document.createElement('option');
     o.value = m;
-    const [y, mo] = m.split('-');
-    o.textContent = `${y}-${mo}`;
+    o.textContent = m;
     anMonth.appendChild(o);
   });
   if (months[0]) anMonth.value = months[0];
 }
 
 function analysisEvents() {
+  const EVENTS = S().events;
   const month = anMonth.value;
   const from = anFrom.value;
   const to = anTo.value;
-  return EVENTS.filter(e => {
+  return EVENTS.filter((e) => {
     const d = e.date || colomboDate(e.at);
     if (!d) return false;
     if (month && !d.startsWith(month)) return false;
@@ -724,20 +1084,18 @@ function analysisEvents() {
 
 function dailySeries(list) {
   const map = new Map();
-  list.forEach(e => {
+  list.forEach((e) => {
     const d = e.date || colomboDate(e.at);
-    if (!map.has(d)) map.set(d, { date: d, downValue: 0, upValue: 0, downUnits: 0, upUnits: 0, downCount: 0, upCount: 0 });
+    if (!map.has(d)) map.set(d, { date: d, downValue: 0, upValue: 0, downUnits: 0, upUnits: 0 });
     const row = map.get(d);
     const units = Math.abs(Number(e.delta) || 0);
     const val = Number(e.value) || 0;
     if (e.direction === 'decrease') {
       row.downValue += val;
       row.downUnits += units;
-      row.downCount += 1;
     } else if (e.direction === 'increase') {
       row.upValue += val;
       row.upUnits += units;
-      row.upCount += 1;
     }
   });
   return [...map.values()].sort((a, b) => a.date.localeCompare(b.date));
@@ -757,17 +1115,18 @@ function renderAnalysis() {
     <div class="stat down"><b>${downUnits.toLocaleString()}</b><span>Units sold-style</span></div>
     <div class="stat up"><b>${upUnits.toLocaleString()}</b><span>Units added</span></div>
     <div class="stat"><b>${days.length}</b><span>Days in range</span></div>
-    <div class="stat"><b>${list.length}</b><span>Events</span></div>
+    <div class="stat"><b>${list.length.toLocaleString()}</b><span>Events</span></div>
   `;
 
   anEmpty.hidden = days.length > 0;
   const metric = anMetric.value;
-  const labels = days.map(d => d.date);
-  const downData = days.map(d => metric === 'units' ? d.downUnits : d.downValue);
-  const upData = days.map(d => metric === 'units' ? d.upUnits : d.upValue);
+  const labels = days.map((d) => d.date);
+  const downData = days.map((d) => (metric === 'units' ? d.downUnits : d.downValue));
+  const upData = days.map((d) => (metric === 'units' ? d.upUnits : d.upValue));
 
   const ctx = document.getElementById('anChart');
   if (anChart) anChart.destroy();
+  if (typeof Chart === 'undefined') return;
   anChart = new Chart(ctx, {
     type: 'line',
     data: {
@@ -801,9 +1160,9 @@ function renderAnalysis() {
         legend: { labels: { color: '#c9d4e0' } },
         tooltip: {
           callbacks: {
-            label: (ctx) => {
-              const v = ctx.parsed.y || 0;
-              const prefix = ctx.dataset.label || '';
+            label: (c) => {
+              const v = c.parsed.y || 0;
+              const prefix = c.dataset.label || '';
               if (metric === 'units') return `${prefix}: ${v.toLocaleString()}`;
               return `${prefix}: LKR ${Number(v).toLocaleString('en-LK')}`;
             },
@@ -818,7 +1177,7 @@ function renderAnalysis() {
         y: {
           ticks: {
             color: '#8b9bb0',
-            callback: (v) => metric === 'units' ? v : Number(v).toLocaleString('en-LK'),
+            callback: (v) => (metric === 'units' ? v : Number(v).toLocaleString('en-LK')),
           },
           grid: { color: 'rgba(42,53,68,.6)' },
           beginAtZero: true,
@@ -828,7 +1187,6 @@ function renderAnalysis() {
   });
 }
 
-fillAnalysisMonths();
 anMonth.addEventListener('change', () => {
   if (anMonthLock) return;
   if (anMonth.value) {
@@ -866,11 +1224,7 @@ document.getElementById('anReset').addEventListener('click', () => {
   renderAnalysis();
 });
 
-fillDays();
-renderStock();
-renderLive();
-renderDay();
-renderAnalysis();
+switchStore(activeStoreKey, false);
 </script>
 </body>
 </html>
