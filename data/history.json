@@ -2376,7 +2376,7 @@
   {
     "date": "2026-12-03",
     "compared_to": "2026-12-03 open",
-    "generated_at": "2026-12-03T07:05:38.684Z",
+    "generated_at": "2026-12-03T07:07:22.811Z",
     "decreases": [
       {
         "id": 48427,
@@ -2563,6 +2563,19 @@
     ],
     "increases": [
       {
+        "id": 20926,
+        "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
+        "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
+        "from": 2,
+        "to": 3,
+        "delta": 1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png"
+      },
+      {
         "id": 55260,
         "name": "INTEL CORE I3 8100 PROCESSOR (USED ITEM)",
         "sku": "CPU-USED-INTEL-CORE-I3-8100",
@@ -2578,13 +2591,13 @@
     ],
     "totals": {
       "decrease_items": 14,
-      "increase_items": 1,
+      "increase_items": 2,
       "decrease_units": 15,
-      "increase_units": 1,
+      "increase_units": 2,
       "decrease_value": 264450,
-      "increase_value": 8000,
-      "net_units": -14,
-      "net_value": -256450
+      "increase_value": 41000,
+      "net_units": -13,
+      "net_value": -223450
     }
   }
 ]

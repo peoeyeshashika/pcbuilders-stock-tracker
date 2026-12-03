@@ -3262,5 +3262,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-03T07:07:22.773Z",
+    "date": "2026-12-03",
+    "direction": "increase",
+    "id": 20926,
+    "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
+    "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
+    "from": 2,
+    "to": 3,
+    "delta": 1,
+    "price_lkr": 33000,
+    "value": 33000,
+    "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
+    "categories": "Graphics Cards, PC Components"
   }
 ]
