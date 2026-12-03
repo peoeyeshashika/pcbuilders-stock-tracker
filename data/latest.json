@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T11:13:33.194Z",
+  "scraped_at": "2026-12-03T11:15:32.236Z",
   "counts": {
     "products": 1084,
-    "qty_known": 495,
+    "qty_known": 494,
     "qty_hidden": 41,
-    "backorder": 548,
+    "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1133,
-    "total_value": 32613290
+    "sum_qty": 1132,
+    "total_value": 32597290
   },
   "products": [
     {
@@ -4390,21 +4390,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
       "categories": "Keyboards, Gaming Peripherals"
-    },
-    {
-      "id": 51473,
-      "name": "Corsair HS35 v2 Multiplatform Gaming Headset-Blue (2 Years Warranty)",
-      "sku": "HS-NEW-CORSAIR-HS35-V2-MULTIPLATFORM-GAMING-HEA",
-      "permalink": "https://pcbuilders.lk/corsair-hs35-blue/",
-      "price_lkr": 16000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-15T151657.376.png",
-      "categories": "Headsets, Gaming Peripherals"
     },
     {
       "id": 50636,
@@ -12009,6 +11994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-22T135827.408.png",
+      "categories": "Air Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 48148,
+      "name": "Gamdias Boreas M2-51D ARGB CPU White Air Cooler (3 YEARS WARANTY)",
+      "sku": "COOL-NEW-GAMDIAS-BOREAS-M2-51D-ARGB-WHITE-3-YEARS",
+      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-m2-51d-argb-white-3-years-white/",
+      "price_lkr": 13500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-22T134821.917.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
