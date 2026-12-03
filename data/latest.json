@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T04:47:14.263Z",
+  "scraped_at": "2026-12-03T04:49:20.879Z",
   "counts": {
-    "products": 1088,
-    "qty_known": 491,
+    "products": 1089,
+    "qty_known": 493,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1144,
-    "total_value": 32501540
+    "sum_qty": 1148,
+    "total_value": 32988040
   },
   "products": [
     {
@@ -6972,6 +6972,21 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
+      "id": 26540,
+      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-INTEL-ULTRA-9-285K-24-THREADS-24-CORES",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
+      "price_lkr": 192500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 25905,
       "name": "ASUS PRIME B250M – K MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-ASUS-PRIME-B250M-K",
@@ -7705,6 +7720,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-500x625.png",
       "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 18890,
+      "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
+      "price_lkr": 98000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 18888,
@@ -14815,21 +14845,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T101626.845.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 26540,
-      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-ULTRA-9-285K-24-THREADS-24-CORES",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
-      "price_lkr": 192500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
-      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26484,
