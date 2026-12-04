@@ -3390,5 +3390,21 @@
     "permalink": "https://pcbuilders.lk/antec-4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-06-21T161610.409.png",
     "categories": "Gaming &amp;amp; Desk Setup, GPU Holders &amp;amp; Mounts"
+  },
+  {
+    "at": "2026-12-04T10:45:02.029Z",
+    "date": "2026-12-04",
+    "direction": "decrease",
+    "id": 20926,
+    "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
+    "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 33000,
+    "value": 33000,
+    "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
+    "categories": "Graphics Cards, PC Components"
   }
 ]
