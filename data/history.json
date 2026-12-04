@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T08:55:05.734Z",
+    "generated_at": "2026-12-04T08:57:07.998Z",
     "decreases": [
       {
         "id": 50263,
@@ -2643,18 +2643,31 @@
         "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
         "categories": "Monitors, Monitors &amp;amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
+      },
+      {
+        "id": 25093,
+        "name": "LEXAR NM620 256GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-256GB-NVME",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 28000,
+      "decrease_value": 50500,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -28000
+      "net_units": -2,
+      "net_value": -50500
     }
   }
 ]
