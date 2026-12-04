@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T04:46:58.586Z",
+  "scraped_at": "2026-12-04T04:49:06.535Z",
   "counts": {
     "products": 1084,
     "qty_known": 493,
@@ -8358,7 +8358,7 @@
       "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-p27q-40-27-monitor/",
       "price_lkr": 103200,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
