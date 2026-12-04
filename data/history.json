@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T13:03:01.076Z",
+    "generated_at": "2026-12-04T13:05:01.095Z",
     "decreases": [
       {
         "id": 20926,
@@ -2684,6 +2684,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
       },
       {
+        "id": 27962,
+        "name": "LOGITECH G402 HYPERION FURY FPS GAMING MOUSE (2 YEARS WARRANTY)",
+        "sku": "MOU-NEW-LOGITECH-G402-HYPERION-FURY-FPS",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/logitech-mou-new-logitech-g402-hyperion-fury-fps/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-14.png"
+      },
+      {
         "id": 19481,
         "name": "FANTECH LUMINOUS C30 WEBCAM",
         "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
@@ -2712,14 +2725,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 114500,
+      "decrease_value": 126500,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -114500
+      "net_units": -8,
+      "net_value": -126500
     }
   }
 ]
