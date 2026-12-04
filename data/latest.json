@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T10:27:07.130Z",
+  "scraped_at": "2026-12-04T10:29:02.398Z",
   "counts": {
-    "products": 1083,
+    "products": 1084,
     "qty_known": 495,
     "qty_hidden": 41,
-    "backorder": 547,
+    "backorder": 548,
     "out_of_stock": 0,
     "sum_qty": 1133,
     "total_value": 32882290
@@ -11785,6 +11785,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T143332.136.png",
       "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 49067,
+      "name": "Gamidias ATLAS M4 ARGB Mid-Tower Case",
+      "sku": "CASE-NEW-GAMIDIAS-ATLAS-M4-ARGB-MID-TOWER-CASE",
+      "permalink": "https://pcbuilders.lk/gamidias-case-new-gamidias-atlas-m4-argb-mid-tower-case/",
+      "price_lkr": 24500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-12T134008.463.png",
+      "categories": "PC Cases, PC Components"
     },
     {
       "id": 48968,
