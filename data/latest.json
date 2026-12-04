@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T12:05:00.680Z",
+  "scraped_at": "2026-12-04T12:07:07.123Z",
   "counts": {
-    "products": 1095,
-    "qty_known": 505,
+    "products": 1096,
+    "qty_known": 506,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1140,
-    "total_value": 32724790
+    "sum_qty": 1141,
+    "total_value": 32808290
   },
   "products": [
     {
@@ -1495,6 +1495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T152331.899.png",
       "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 64922,
+      "name": "TTRACING SWIFT X PRO BLACK GAMING CHAIR (1 YEARS WARRANTY)",
+      "sku": "CHAIR-NEW-TTRACING-SWIFT-X-PRO-BLACK-GAMING-CHAIR",
+      "permalink": "https://pcbuilders.lk/ttracing-black/",
+      "price_lkr": 83500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ttracing-swift-x-pro-black-gaming-chair-ttrswiftxp-002.png",
+      "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
     },
     {
       "id": 64922,
