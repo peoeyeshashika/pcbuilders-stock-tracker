@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T11:56:58.680Z",
+    "generated_at": "2026-12-04T11:59:05.319Z",
     "decreases": [
       {
         "id": 20926,
@@ -2684,6 +2684,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x600.png"
       },
       {
+        "id": 66270,
+        "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 9500,
+        "value": 9500,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
+      },
+      {
         "id": 19683,
         "name": "ANTEC GRAPHICS CARD HOLDER",
         "sku": "GEN-NEW-ANTEC-HOLDER",
@@ -2699,14 +2712,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 95500,
+      "decrease_value": 105000,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -95500
+      "net_units": -6,
+      "net_value": -105000
     }
   }
 ]
