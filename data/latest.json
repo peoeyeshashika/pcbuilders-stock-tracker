@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T06:15:03.880Z",
+  "scraped_at": "2026-12-04T06:17:06.760Z",
   "counts": {
     "products": 1084,
-    "qty_known": 493,
+    "qty_known": 496,
     "qty_hidden": 41,
-    "backorder": 550,
+    "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1131,
-    "total_value": 32469790
+    "sum_qty": 1136,
+    "total_value": 32952790
   },
   "products": [
     {
@@ -4179,6 +4179,51 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T124136.770-500x456.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53447,
+      "name": "Asrock H610M-X D5 GEN5 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASROCK-H610M-X-D5-GEN5-WIFI",
+      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-h610m-x-d5-gen5-wifi/",
+      "price_lkr": 35000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T123508.251-500x456.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53441,
+      "name": "Asrock X870 TAICHI CREATOR MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASROCK-X870-TAICHI-CREATOR",
+      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-x870-taichi-creator/",
+      "price_lkr": 199000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T122311.991-500x456.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53436,
+      "name": "Asrock X870E TAICHI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASROCK-X870E-TAICHI",
+      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-x870e-taichi/",
+      "price_lkr": 179000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T121052.220-500x456.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -11364,51 +11409,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T143207.114-500x456.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 53447,
-      "name": "Asrock H610M-X D5 GEN5 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-H610M-X-D5-GEN5-WIFI",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-h610m-x-d5-gen5-wifi/",
-      "price_lkr": 35000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T123508.251-500x456.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 53441,
-      "name": "Asrock X870 TAICHI CREATOR MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-X870-TAICHI-CREATOR",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-x870-taichi-creator/",
-      "price_lkr": 199000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T122311.991-500x456.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 53436,
-      "name": "Asrock X870E TAICHI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-X870E-TAICHI",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-x870e-taichi/",
-      "price_lkr": 179000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T121052.220-500x456.png",
       "categories": "Motherboards, PC Components"
     },
     {
