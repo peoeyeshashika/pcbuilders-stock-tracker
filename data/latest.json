@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T05:55:00.757Z",
+  "scraped_at": "2026-12-04T05:57:01.162Z",
   "counts": {
     "products": 1084,
     "qty_known": 493,
@@ -8,7 +8,7 @@
     "backorder": 550,
     "out_of_stock": 0,
     "sum_qty": 1131,
-    "total_value": 32555290
+    "total_value": 32523790
   },
   "products": [
     {
@@ -1726,7 +1726,7 @@
       "name": "INTEL CORE I9-14900K PROCESSOR (TRAY) (USED ITEM)",
       "sku": "CPU-NEW-INTEL-CORE-I9-14900K-PROCESSOR-TRAY",
       "permalink": "https://pcbuilders.lk/used-intel-cpu-new-intel-core-i9-14900k-processor-tray/",
-      "price_lkr": 161500,
+      "price_lkr": 150000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
@@ -7576,7 +7576,7 @@
       "name": "INTEL CORE I9-14900K PROCESSOR (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-INTEL-CORE-I9-14900K",
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i9-14900k/",
-      "price_lkr": 170000,
+      "price_lkr": 165000,
       "is_in_stock": true,
       "stock_text": "4 in stock",
       "qty": 4,
