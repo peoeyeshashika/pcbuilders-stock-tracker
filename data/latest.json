@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T06:01:20.996Z",
+  "scraped_at": "2026-12-04T06:03:21.220Z",
   "counts": {
     "products": 1084,
     "qty_known": 493,
@@ -8,7 +8,7 @@
     "backorder": 550,
     "out_of_stock": 0,
     "sum_qty": 1131,
-    "total_value": 32499790
+    "total_value": 32469790
   },
   "products": [
     {
@@ -4921,7 +4921,7 @@
       "name": "MSI MAG 341CQP 34 INCH QD-OLED UWQHD (3440 X 1440) 175HZ 0.03MS AMD FREESYNC PREMIUM PRO COMPATIBLE FRAMELESS GAMING MONITOR (3 YEARS WARRANTY)",
       "sku": "MON-NEW-MSI-MAG-341CQP-34-INCH-QD-OLED-UWQHD-344",
       "permalink": "https://pcbuilders.lk/msi-mon-new-msi-mag-341cqp-34-inch-qd-oled-uwqhd-344/",
-      "price_lkr": 445000,
+      "price_lkr": 415000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
