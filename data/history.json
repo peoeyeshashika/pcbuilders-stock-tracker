@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T11:01:19.487Z",
+    "generated_at": "2026-12-04T11:03:04.464Z",
     "decreases": [
       {
         "id": 20926,
@@ -2671,6 +2671,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png"
       },
       {
+        "id": 19481,
+        "name": "FANTECH LUMINOUS C30 WEBCAM",
+        "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
+        "categories": "Gaming Peripherals, Webcams",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x600.png"
+      },
+      {
         "id": 19683,
         "name": "ANTEC GRAPHICS CARD HOLDER",
         "sku": "GEN-NEW-ANTEC-HOLDER",
@@ -2686,14 +2699,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 85500,
+      "decrease_value": 95500,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -85500
+      "net_units": -5,
+      "net_value": -95500
     }
   }
 ]

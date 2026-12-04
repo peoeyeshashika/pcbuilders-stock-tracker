@@ -3406,5 +3406,21 @@
     "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
     "categories": "Graphics Cards, PC Components"
+  },
+  {
+    "at": "2026-12-04T11:03:04.423Z",
+    "date": "2026-12-04",
+    "direction": "decrease",
+    "id": 19481,
+    "name": "FANTECH LUMINOUS C30 WEBCAM",
+    "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 10000,
+    "value": 10000,
+    "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x600.png",
+    "categories": "Gaming Peripherals, Webcams"
   }
 ]
