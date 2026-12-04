@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T12:53:00.611Z",
+    "generated_at": "2026-12-04T12:54:59.004Z",
     "decreases": [
       {
         "id": 20926,
@@ -2671,6 +2671,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png"
       },
       {
+        "id": 66270,
+        "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
+        "from": 7,
+        "to": 5,
+        "delta": -2,
+        "price_lkr": 9500,
+        "value": 19000,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
+      },
+      {
         "id": 19481,
         "name": "FANTECH LUMINOUS C30 WEBCAM",
         "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
@@ -2682,19 +2695,6 @@
         "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
         "categories": "Gaming Peripherals, Webcams",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x600.png"
-      },
-      {
-        "id": 66270,
-        "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
-        "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
-        "from": 7,
-        "to": 6,
-        "delta": -1,
-        "price_lkr": 9500,
-        "value": 9500,
-        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
-        "categories": "Monitor Arms",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
       },
       {
         "id": 19683,
@@ -2714,12 +2714,12 @@
     "totals": {
       "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 105000,
+      "decrease_value": 114500,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -105000
+      "net_units": -7,
+      "net_value": -114500
     }
   }
 ]
