@@ -1,31 +1,16 @@
 {
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T12:17:03.463Z",
+  "scraped_at": "2026-12-04T12:19:08.126Z",
   "counts": {
-    "products": 1094,
+    "products": 1093,
     "qty_known": 503,
-    "qty_hidden": 42,
+    "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
     "sum_qty": 1138,
     "total_value": 32718790
   },
   "products": [
-    {
-      "id": 66824,
-      "name": "Fantech ATOM104S MK878S YORU EDITION RGB Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
-      "sku": "KB-NEW-FANTECH-ATOM104S-MK878S-YORU-EDITION-RGB-MECH",
-      "permalink": "https://pcbuilders.lk/auto-8/",
-      "price_lkr": 7500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "in_stock_hidden",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x625.png",
-      "categories": "Keyboards"
-    },
     {
       "id": 66816,
       "name": "porsche 911 GT3 RSR SCALE 1:39 Vehicle",
