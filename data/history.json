@@ -2629,7 +2629,7 @@
   {
     "date": "2026-12-04",
     "compared_to": "2026-12-04 open",
-    "generated_at": "2026-12-04T10:31:31.687Z",
+    "generated_at": "2026-12-04T10:33:25.175Z",
     "decreases": [
       {
         "id": 50263,
@@ -2656,18 +2656,31 @@
         "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
         "categories": "NVMe SSD, PC Components, Storage",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png"
+      },
+      {
+        "id": 19683,
+        "name": "ANTEC GRAPHICS CARD HOLDER",
+        "sku": "GEN-NEW-ANTEC-HOLDER",
+        "from": 15,
+        "to": 14,
+        "delta": -1,
+        "price_lkr": 2000,
+        "value": 2000,
+        "permalink": "https://pcbuilders.lk/antec-4/",
+        "categories": "Gaming &amp;amp; Desk Setup, GPU Holders &amp;amp; Mounts",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-06-21T161610.409.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 3,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 3,
       "increase_units": 0,
-      "decrease_value": 50500,
+      "decrease_value": 52500,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -50500
+      "net_units": -3,
+      "net_value": -52500
     }
   }
 ]
