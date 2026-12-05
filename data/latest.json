@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T13:51:05.394Z",
+  "scraped_at": "2026-12-05T13:53:01.607Z",
   "counts": {
-    "products": 1125,
+    "products": 1124,
     "qty_known": 536,
     "qty_hidden": 41,
-    "backorder": 548,
+    "backorder": 547,
     "out_of_stock": 0,
     "sum_qty": 1227,
     "total_value": 33786840
@@ -15009,21 +15009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-98.png",
-      "categories": "Graphics Cards, PC Components"
-    },
-    {
-      "id": 32499,
-      "name": "GIGABYTE GEFORCE RTX 5060 TI EAGLE OC 8G GRAPHIC CARD (3 YEARS WARRANTY)",
-      "sku": "GPU-NEW-GIGABYTE-RTX-5060-TI-EAGLE-OC-8G",
-      "permalink": "https://pcbuilders.lk/gigabyte-rtx-5060-ti-2/",
-      "price_lkr": 193000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-88.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
