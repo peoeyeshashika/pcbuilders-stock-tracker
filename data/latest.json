@@ -1,25 +1,25 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T08:33:08.238Z",
+  "scraped_at": "2026-12-05T08:35:00.669Z",
   "counts": {
-    "products": 1121,
-    "qty_known": 532,
+    "products": 1122,
+    "qty_known": 533,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1225,
-    "total_value": 33624840
+    "sum_qty": 1227,
+    "total_value": 33693840
   },
   "products": [
     {
       "id": 66864,
       "name": "INTEL CORE I5-13400 TRAY PROCESSOR (used item)",
       "sku": "CPU-USED-INTEL-CORE-I5-13400-TRAY-PROCESSOR",
-      "permalink": "https://pcbuilders.lk/used-intel-cpu-new-intel-core-i5-13400-processor/",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-13400-tray-processor/",
       "price_lkr": 50000,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -415,6 +415,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-08T115244.344.png",
       "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 66527,
+      "name": "G.Skill Ripjaws v 8GB DDR4 3200MHz MEMORY (USED ITEM)",
+      "sku": "RAM-USED-G-SKILL-RIPJAWS-V-8GB-DDR4-3200MHZ-MEMORY",
+      "permalink": "https://pcbuilders.lk/used-g-ram-used-g-skill-ripjaws-s5-32gb-2x16gb-ddr5-5600mhz-m-32gb/",
+      "price_lkr": 19000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T144256.936-500x477.png",
+      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 66516,
@@ -16830,5 +16845,5 @@
   "baseline": false,
   "previous_date": "2026-12-05 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

@@ -3582,5 +3582,21 @@
     "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hq53-flash-light-weight-gaming-h/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-12.png",
     "categories": "Headsets, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-05T08:35:00.669Z",
+    "date": "2026-12-05",
+    "direction": "increase",
+    "id": 66864,
+    "name": "INTEL CORE I5-13400 TRAY PROCESSOR (used item)",
+    "sku": "CPU-USED-INTEL-CORE-I5-13400-TRAY-PROCESSOR",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 50000,
+    "value": 50000,
+    "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-13400-tray-processor/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4712-removebg-preview.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
