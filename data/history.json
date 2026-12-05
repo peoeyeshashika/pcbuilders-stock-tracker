@@ -2738,7 +2738,7 @@
   {
     "date": "2026-12-05",
     "compared_to": "2026-12-05 open",
-    "generated_at": "2026-12-05T07:25:13.704Z",
+    "generated_at": "2026-12-05T07:27:01.563Z",
     "decreases": [
       {
         "id": 20821,
@@ -2791,18 +2791,31 @@
         "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
         "categories": "Gaming Peripherals, Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png"
+      },
+      {
+        "id": 24694,
+        "name": "COMPUTER CABLE – POWER CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/computer-4/",
+        "categories": "Power Cables, Cables &amp;amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 65000,
+      "decrease_value": 65500,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -65000
+      "net_units": -6,
+      "net_value": -65500
     }
   }
 ]

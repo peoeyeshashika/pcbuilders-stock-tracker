@@ -3534,5 +3534,37 @@
     "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-05T07:27:01.528Z",
+    "date": "2026-12-05",
+    "direction": "decrease",
+    "id": 41117,
+    "name": "FANTECH WHG05 STELLAR Wireless Headset Black (6 MONTHS WARRANTY)",
+    "sku": "HS-NEW-FANTECH-WHG05-STELLAR-WIRELESS-HEADSET-B",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 10000,
+    "value": 10000,
+    "permalink": "https://pcbuilders.lk/fantech-whg05-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T100049.348.png",
+    "categories": "Headsets, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-05T07:27:01.528Z",
+    "date": "2026-12-05",
+    "direction": "decrease",
+    "id": 24694,
+    "name": "COMPUTER CABLE – POWER CABLE",
+    "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/computer-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
+    "categories": "Power Cables, Cables &amp;amp; Adapters"
   }
 ]
