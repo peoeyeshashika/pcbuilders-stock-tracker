@@ -1,16 +1,61 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T06:49:06.815Z",
+  "scraped_at": "2026-12-05T06:51:09.942Z",
   "counts": {
-    "products": 1100,
-    "qty_known": 510,
+    "products": 1123,
+    "qty_known": 533,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1140,
-    "total_value": 32935340
+    "sum_qty": 1230,
+    "total_value": 33610940
   },
   "products": [
+    {
+      "id": 66835,
+      "name": "FANTECH ATOM63 MK874V2 YORU Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM63-MK874V2-YORU-EDITION-MECHANICA",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
+      "price_lkr": 6500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x625.png",
+      "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
+      "id": 66831,
+      "name": "Fantech Atom87S MK877S YORU Edition Wired Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM87S-MK877S-YORU-EDITION-WIRED-MEC",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom87s-mk877s-yoru-edition-wired-mec/",
+      "price_lkr": 7300,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_Atom87S_MK877S_Wired_Mechanical_Gaming_Keyboard-500x625.png",
+      "categories": "Keyboards, Gaming Peripherals"
+    },
+    {
+      "id": 66824,
+      "name": "Fantech ATOM104S MK878S YORU EDITION RGB Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM104S-MK878S-YORU-EDITION-RGB-MECH",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom104s-mk878s-yoru-edition-rgb-mech/",
+      "price_lkr": 9000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x625.png",
+      "categories": "Keyboards"
+    },
     {
       "id": 66816,
       "name": "porsche 911 GT3 RSR SCALE 1:39 Vehicle",
@@ -3252,6 +3297,21 @@
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
+      "id": 61050,
+      "name": "FANTECH ATOM X83 MK612 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM-X83-MK612-MECHANICAL-GAMIN",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom-x83-mk612-mechanical-gamin/",
+      "price_lkr": 8500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mk612-official-500x625.png",
+      "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
       "id": 61046,
       "name": "FANTECH CRUZE HG31 7.1 SURROUND RGB GAMING HEADSET (6 MONTHS WARRANTY)",
       "sku": "HS-NEW-FANTECH-CRUZE-HG31-7-1-SURROUND-RGB",
@@ -4527,6 +4587,36 @@
       "categories": "Gaming Peripherals, Headsets"
     },
     {
+      "id": 52332,
+      "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-ZENITH-PRO-WGP18-WIRELESS-GAME",
+      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
+      "price_lkr": 13000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png",
+      "categories": "Game Controllers, Gaming Peripherals"
+    },
+    {
+      "id": 52319,
+      "name": "FANTECH NOVA II WGP16 D Wireless Bluetooth Game Controller (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-NOVA-II-WGP16-D-WIRELESS-BLUETOO",
+      "permalink": "https://pcbuilders.lk/fantech-nova-ii-wgp16-2/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T122637.375.png",
+      "categories": "Game Controllers, Gaming Peripherals"
+    },
+    {
       "id": 51734,
       "name": "Bluetooth Wireless LED Mouse (6 MONTHS WARRANTY)",
       "sku": "MOU-NEW-BLUETOOTH-WIRELESS-LED",
@@ -5230,6 +5320,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 47544,
+      "name": "FANTECH MK611 ATOM X63 AME Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-MK611-ATOM-X63-AME-EDITION-MECHA",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-mk611-atom-x63-ame-edition-mecha/",
+      "price_lkr": 7800,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-14T110054.239.png",
+      "categories": "Gaming Peripherals, Keyboards"
     },
     {
       "id": 47537,
@@ -6027,6 +6132,36 @@
       "categories": "Case Fans, PC Components"
     },
     {
+      "id": 41117,
+      "name": "FANTECH WHG05 STELLAR Wireless Headset Black (6 MONTHS WARRANTY)",
+      "sku": "HS-NEW-FANTECH-WHG05-STELLAR-WIRELESS-HEADSET-B",
+      "permalink": "https://pcbuilders.lk/fantech-whg05-black/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T100049.348.png",
+      "categories": "Headsets, Gaming Peripherals"
+    },
+    {
+      "id": 41107,
+      "name": "FANTECH P31 HERO BRAND NEW GAMING WIRED KEYBOARD, MOUSE &#038; PAD COMBO (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-P31-HERO-BRAND-NEW-GAMING-WIRED-",
+      "permalink": "https://pcbuilders.lk/fantech-p31/",
+      "price_lkr": 6500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/FjjCSEphapDk06ON8UL53C2txwelYFflpgbo5K44-500x600.png",
+      "categories": "Combo Kits, Gaming Peripherals"
+    },
+    {
       "id": 40588,
       "name": "KOORUI G3441XC 34&#8243; 21:9 Curved UHD 240Hz 1ms Gaming Monitor (3 YEARS WARRANTY)",
       "sku": "MON-NEW-KOORUI-G3441XC-34-21-9-CURVED-UHD-240HZ-",
@@ -6642,6 +6777,21 @@
       "categories": "USB Hubs, Networking &amp;amp; Connectivity"
     },
     {
+      "id": 35412,
+      "name": "FANTECH HQ53 FLASH Light Weight Gaming Headset (6 MONTHS WARRANTY)",
+      "sku": "HS-NEW-FANTECH-HQ53-FLASH-LIGHT-WEIGHT-GAMING-H",
+      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hq53-flash-light-weight-gaming-h/",
+      "price_lkr": 4000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-12.png",
+      "categories": "Headsets, Gaming Peripherals"
+    },
+    {
       "id": 35399,
       "name": "BASEUS 30W USB-C GAN5 MINI FAST CHARGER (6 MONTHS WARRANTY)",
       "sku": "GEN-NEW-BASEUS-30W-USB-C-GAN5-MINI-FAST-CHARGER",
@@ -6822,6 +6972,21 @@
       "categories": "Power Banks, Mobile, Mobile Accessories"
     },
     {
+      "id": 33679,
+      "name": "FANTECH C50 WEBCAM (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-C50-WEBCAM",
+      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-c50-webcam/",
+      "price_lkr": 12000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-18T095113.432.png",
+      "categories": "Webcams, Gaming Peripherals"
+    },
+    {
       "id": 33457,
       "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5060-TI-SHADOW-2X-OC-8GB",
@@ -7000,6 +7165,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-27.png",
       "categories": "Headsets, Gaming Peripherals"
+    },
+    {
+      "id": 31283,
+      "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+      "price_lkr": 8500,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
+      "categories": "Laptop Coolers, Laptops"
     },
     {
       "id": 31245,
@@ -7270,6 +7450,51 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-95.png",
       "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 26408,
+      "name": "FANTECH ATOM81 MK875V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM81-MK875V2-MECHANICAL",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom81-mk875v2-mechanical/",
+      "price_lkr": 7800,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-48.png",
+      "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
+      "id": 26401,
+      "name": "FANTECH ATOM96 MK890V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+      "sku": "KB-NEW-FANTECH-ATOM96-MK890V2-MECHANICAL",
+      "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
+      "price_lkr": 8500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png",
+      "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
+      "id": 26417,
+      "name": "FANTECH HG25 7.1 RGB GAMING HEADPHONE (6 MONTHS WARRANTY)",
+      "sku": "HS-NEW-FANTECH-HG25-7-1-RGB-GAMING-HEADPHONE",
+      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hg25-7-1-rgb-gaming-headphone/",
+      "price_lkr": 5500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image_1024__2_-removebg-preview.png",
+      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 25905,
@@ -7587,6 +7812,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 21929,
+      "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
+      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
+      "price_lkr": 12500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png",
+      "categories": "Gaming Peripherals, Microphones"
+    },
+    {
       "id": 21504,
       "name": "AMD RYZEN 5 8600G PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-8600G",
@@ -7600,6 +7840,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-13T104615.396.png",
       "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 21428,
+      "name": "FANTECH KANATA VX9 GAMING MOUSE (6 MONTHS WARRANTY)",
+      "sku": "MOU-NEW-FANTECH-KANATA-VX9",
+      "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
+      "price_lkr": 3200,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png",
+      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 21469,
@@ -7825,6 +8080,36 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T113534.087.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 19577,
+      "name": "FANTECH WGP14 V2 NOVA PRO CONTROLLER (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-FANTECH-WGP14-V2-NOVA-PRO",
+      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-wgp14-v2-nova-pro/",
+      "price_lkr": 12500,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-07-17T102015.444.png",
+      "categories": "Game Controllers, Gaming Peripherals"
+    },
+    {
+      "id": 19534,
+      "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+      "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+      "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+      "price_lkr": 4000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png",
+      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 19422,
@@ -8172,6 +8457,36 @@
       "categories": "Gaming &amp;amp; Desk Setup, GPU Holders &amp;amp; Mounts"
     },
     {
+      "id": 19585,
+      "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
+      "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
+      "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-x9-thor-wired-gaming-rgb-mouse/",
+      "price_lkr": 4000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x600.png",
+      "categories": "Gaming Peripherals, Mouse"
+    },
+    {
+      "id": 19533,
+      "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+      "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+      "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+      "price_lkr": 2500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png",
+      "categories": "Gaming Peripherals, Mouse Mats"
+    },
+    {
       "id": 19531,
       "name": "FANTECH VIGIL MP356 GAMING MOUSEPAD",
       "sku": "GEN-NEW-FANTECH-VIGIL-MP356-GAMING-MOUSEPAD",
@@ -8232,6 +8547,21 @@
       "categories": "Gaming Peripherals, Headsets"
     },
     {
+      "id": 19467,
+      "name": "FANTECH G13 RHASTA II GAMING RGB MOUSE",
+      "sku": "MOU-NEW-FANTECH-G13-RHASTA-II-GAMING-RGB",
+      "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-g13-rhasta-ii-gaming-rgb/",
+      "price_lkr": 2000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-SDSDSD-300x300.png",
+      "categories": "Gaming Peripherals, Mouse"
+    },
+    {
       "id": 19462,
       "name": "FANTECH CHIEF II HG20 GAMING HEADSET (6 MONTHS WARRANTY)",
       "sku": "HS-NEW-FANTECH-CHIEF-II-HG20-GAMING-HEADSET",
@@ -8244,6 +8574,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-94-500x387.png",
+      "categories": "Gaming Peripherals, Headsets"
+    },
+    {
+      "id": 19456,
+      "name": "FANTECH ALTO MH91 GAMING HEADSET (6 MONTHS WARRNTY)",
+      "sku": "HS-NEW-FANTECH-ALTO-MH91-GAMING-HEADSET",
+      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-mh91-gaming-headset/",
+      "price_lkr": 8200,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
