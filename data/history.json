@@ -2738,18 +2738,32 @@
   {
     "date": "2026-12-05",
     "compared_to": "2026-12-05 open",
-    "generated_at": "2026-12-05T02:24:58.819Z",
-    "decreases": [],
+    "generated_at": "2026-12-05T02:26:59.052Z",
+    "decreases": [
+      {
+        "id": 51651,
+        "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 8500,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -8500
     }
   }
 ]
