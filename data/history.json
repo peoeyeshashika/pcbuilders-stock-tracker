@@ -2738,7 +2738,7 @@
   {
     "date": "2026-12-05",
     "compared_to": "2026-12-05 open",
-    "generated_at": "2026-12-05T07:23:11.141Z",
+    "generated_at": "2026-12-05T07:25:13.704Z",
     "decreases": [
       {
         "id": 20821,
@@ -2778,18 +2778,31 @@
         "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
         "categories": "Keyboards, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      },
+      {
+        "id": 61177,
+        "name": "MEETION GM19 Programmable RGB Gaming Mouse (1 YEAR WARRANTY)",
+        "sku": "MOU-NEW-MEETION-GM19-PROGRAMMABLE-RGB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 61000,
+      "decrease_value": 65000,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -61000
+      "net_units": -5,
+      "net_value": -65000
     }
   }
 ]

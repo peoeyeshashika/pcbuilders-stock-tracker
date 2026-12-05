@@ -3518,5 +3518,21 @@
     "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png",
     "categories": "Desktop RAM, Memory, PC Components"
+  },
+  {
+    "at": "2026-12-05T07:25:13.682Z",
+    "date": "2026-12-05",
+    "direction": "decrease",
+    "id": 61177,
+    "name": "MEETION GM19 Programmable RGB Gaming Mouse (1 YEAR WARRANTY)",
+    "sku": "MOU-NEW-MEETION-GM19-PROGRAMMABLE-RGB",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-gm19-programmable-rgb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]
