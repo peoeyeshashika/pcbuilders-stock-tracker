@@ -2738,7 +2738,7 @@
   {
     "date": "2026-12-05",
     "compared_to": "2026-12-05 open",
-    "generated_at": "2026-12-05T10:09:07.311Z",
+    "generated_at": "2026-12-05T10:11:05.085Z",
     "decreases": [
       {
         "id": 20821,
@@ -2765,6 +2765,19 @@
         "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
         "categories": "PC Cases, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
+      },
+      {
+        "id": 66270,
+        "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 9500,
+        "value": 9500,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
       },
       {
         "id": 51651,
@@ -2821,14 +2834,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 74000,
+      "decrease_value": 83500,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -74000
+      "net_units": -8,
+      "net_value": -83500
     }
   }
 ]
