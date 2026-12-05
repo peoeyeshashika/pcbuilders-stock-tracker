@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T07:55:06.746Z",
+  "scraped_at": "2026-12-05T07:57:00.386Z",
   "counts": {
     "products": 1121,
     "qty_known": 531,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1225,
-    "total_value": 33578840
+    "sum_qty": 1224,
+    "total_value": 33574840
   },
   "products": [
     {
@@ -6768,8 +6768,8 @@
       "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hq53-flash-light-weight-gaming-h/",
       "price_lkr": 4000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16830,5 +16830,5 @@
   "baseline": false,
   "previous_date": "2026-12-05 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
