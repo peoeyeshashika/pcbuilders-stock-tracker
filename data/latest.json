@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T05:06:59.476Z",
+  "scraped_at": "2026-12-05T05:09:01.366Z",
   "counts": {
-    "products": 1098,
-    "qty_known": 508,
+    "products": 1100,
+    "qty_known": 510,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1138,
-    "total_value": 32929340
+    "sum_qty": 1140,
+    "total_value": 32935340
   },
   "products": [
     {
@@ -87,6 +87,21 @@
       "categories": "Action Figures"
     },
     {
+      "id": 66798,
+      "name": "FORD GT 2017 1:42 Scale Vehicle",
+      "sku": "FIGURE-NEW-FORD-GT-2017-1-42-SCALE-VEHICLE",
+      "permalink": "https://pcbuilders.lk/ford-figure-new-bmw-m4-1-42-scale-vehicle-copy/",
+      "price_lkr": 3000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71IbeBhdAIL._SL1500_-500x625.png",
+      "categories": "Action Figures"
+    },
+    {
       "id": 66795,
       "name": "BMW M4 1:42 Scale Vehicle",
       "sku": "FIGURE-NEW-BMW-M4-1-42-SCALE-VEHICLE",
@@ -144,6 +159,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-3-1-500x597.png",
+      "categories": "Action Figures"
+    },
+    {
+      "id": 66777,
+      "name": "Nissan GTR R35 50th Anniversary Edition Model Diecast 1:42 Scale Vehicle",
+      "sku": "FIGURE-NEW-NISSAN-GTR-R35-50TH-ANNIVERSARY-EDITION-MODEL",
+      "permalink": "https://pcbuilders.lk/nissan-figure-new-audi-r8-spyder-1-39-scale-vehicle-copy/",
+      "price_lkr": 3000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/250d9b0181cd5353617b409ed02bfcab-500x560.png",
       "categories": "Action Figures"
     },
     {
