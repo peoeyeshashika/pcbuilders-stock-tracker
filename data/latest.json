@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T08:27:01.456Z",
+  "scraped_at": "2026-12-05T08:29:01.552Z",
   "counts": {
     "products": 1120,
     "qty_known": 531,
@@ -12012,21 +12012,6 @@
       "categories": "Computer Desks, Gaming &amp;amp; Desk Setup"
     },
     {
-      "id": 53104,
-      "name": "Rae SlideDrawer – Under Desk Drawer",
-      "sku": "GEN-NEW-RAE-SLIDEDRAWER&amp;#8212;UNDER-DESK-DRAWER",
-      "permalink": "https://pcbuilders.lk/rae/",
-      "price_lkr": 8500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2.png",
-      "categories": "Computer Desks, Gaming &amp;amp; Desk Setup"
-    },
-    {
       "id": 53096,
       "name": "Rae Elevate Pro Dual Motor Sit Stand Desk (4 YEARS WARRANTY)",
       "sku": "GEN-NEW-RAE-ELEVATE-PRO-DUAL-MOTOR-SIT-STAND-DES",
@@ -13510,6 +13495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/jAA7Ua0eMnmdqcDNmexBLqXyZxBsz9jLbIbPXw5M-500x625.webp",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 40229,
+      "name": "PCCOOLER R4000 ARGB BLACK ED CPU COOLER (3 MONTHS WARRANTY)",
+      "sku": "COOL-NEW-PCCOOLER-R4000-ARGB-BLACK-ED",
+      "permalink": "https://pcbuilders.lk/pccooler-cool-new-pccooler-r4000-argb-black-ed-black/",
+      "price_lkr": 5500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-15T142608.219.png",
+      "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 40161,
