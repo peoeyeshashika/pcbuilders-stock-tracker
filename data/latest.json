@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T08:22:59.428Z",
+  "scraped_at": "2026-12-05T08:25:03.247Z",
   "counts": {
-    "products": 1121,
+    "products": 1120,
     "qty_known": 531,
     "qty_hidden": 41,
-    "backorder": 549,
+    "backorder": 548,
     "out_of_stock": 0,
     "sum_qty": 1224,
     "total_value": 33574840
@@ -16104,21 +16104,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 19750,
-      "name": "INTEL CORE I5-13400 PROCESSOR (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I5-13400",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-13400/",
-      "price_lkr": 66500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4712-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
     },
     {
