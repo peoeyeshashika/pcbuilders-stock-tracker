@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T10:13:09.400Z",
+  "scraped_at": "2026-12-05T10:15:06.524Z",
   "counts": {
     "products": 1125,
     "qty_known": 536,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1229,
-    "total_value": 33805840
+    "sum_qty": 1227,
+    "total_value": 33786840
   },
   "products": [
     {
@@ -678,8 +678,8 @@
       "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
       "price_lkr": 9500,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16890,5 +16890,5 @@
   "baseline": false,
   "previous_date": "2026-12-05 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
