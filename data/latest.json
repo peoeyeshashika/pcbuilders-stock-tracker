@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T07:29:11.070Z",
+  "scraped_at": "2026-12-05T07:31:11.472Z",
   "counts": {
     "products": 1121,
     "qty_known": 531,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1224,
-    "total_value": 33582840
+    "sum_qty": 1225,
+    "total_value": 33578840
   },
   "products": [
     {
@@ -6957,21 +6957,6 @@
       "categories": "Power Banks, Mobile, Mobile Accessories"
     },
     {
-      "id": 33679,
-      "name": "FANTECH C50 WEBCAM (6 MONTHS WARRANTY)",
-      "sku": "GEN-NEW-FANTECH-C50-WEBCAM",
-      "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-c50-webcam/",
-      "price_lkr": 12000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-18T095113.432.png",
-      "categories": "Webcams, Gaming Peripherals"
-    },
-    {
       "id": 33457,
       "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5060-TI-SHADOW-2X-OC-8GB",
@@ -7510,6 +7495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-08T102339.141.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 25900,
+      "name": "STOCK CPU COOLER – AMD",
+      "sku": "COOL-NEW-STOCK&amp;#8212;AMD",
+      "permalink": "https://pcbuilders.lk/stock/",
+      "price_lkr": 4000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png",
+      "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 25502,
