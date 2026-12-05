@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T07:21:09.175Z",
+  "scraped_at": "2026-12-05T07:23:11.108Z",
   "counts": {
-    "products": 1123,
-    "qty_known": 533,
+    "products": 1122,
+    "qty_known": 532,
     "qty_hidden": 41,
     "backorder": 549,
     "out_of_stock": 0,
-    "sum_qty": 1230,
-    "total_value": 33610940
+    "sum_qty": 1229,
+    "total_value": 33400940
   },
   "products": [
     {
@@ -6010,21 +6010,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-27T155919.524.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 42526,
-      "name": "Asus VivoBook X1504V-NJ192 | Core 5-120U | 8GB DDR4 | 512GB NVMe | 15.6&#8221; FHD | DOS | Cool Silver LAPTOP (1 YEAR WARRANTY)",
-      "sku": "LAP-NEW-ASUS-VIVOBOOK-X1504V-NJ192-CORE-5-120U-8",
-      "permalink": "https://pcbuilders.lk/asus-vivobook-x1504v-16gb-silver/",
-      "price_lkr": 210000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/2fef4b5ec309faa2ec7fb19539a28461e7790b02-500x500-1.png",
-      "categories": "New Laptops, Laptops"
     },
     {
       "id": 42281,
