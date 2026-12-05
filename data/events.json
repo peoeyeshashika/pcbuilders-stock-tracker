@@ -3502,5 +3502,21 @@
     "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png",
     "categories": "PC Cases, PC Components"
+  },
+  {
+    "at": "2026-12-05T04:31:00.295Z",
+    "date": "2026-12-05",
+    "direction": "decrease",
+    "id": 20821,
+    "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+    "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+    "from": 12,
+    "to": 10,
+    "delta": -2,
+    "price_lkr": 20000,
+    "value": 40000,
+    "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png",
+    "categories": "Desktop RAM, Memory, PC Components"
   }
 ]
