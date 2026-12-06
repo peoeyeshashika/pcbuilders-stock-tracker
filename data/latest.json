@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:47:03.876Z",
+  "scraped_at": "2026-12-06T10:49:00.340Z",
   "counts": {
     "products": 1132,
     "qty_known": 543,
@@ -8,9 +8,24 @@
     "backorder": 548,
     "out_of_stock": 0,
     "sum_qty": 1255,
-    "total_value": 35217640
+    "total_value": 35222940
   },
   "products": [
+    {
+      "id": 66970,
+      "name": "Gamdias Aura GC101M ARGB Micro-Tower Case (used item)",
+      "sku": "CASE-USED-GAMDIAS-AURA-GC101M-ARGB-MICRO-TOWER-CASE",
+      "permalink": "https://pcbuilders.lk/used-gamdias-case-new-gamdias-aura-gc101m-argb-micro-tower-case-2/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T125459.984.png",
+      "categories": "PC Cases"
+    },
     {
       "id": 66958,
       "name": "AMD RYZEN 5 5500X3D PROCESSOR (TRAY) (used item)",
@@ -1495,21 +1510,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T155352.594.png",
       "categories": "Power Banks"
-    },
-    {
-      "id": 65277,
-      "name": "UGREEN AC650 High-Gain Dual Band Wireless USB Wi-Fi Adapter – CM496 – 90339 (18 months WARRANTY)",
-      "sku": "ACC-NEW-UGREEN-AC650-HIGH-GAIN-DUAL-BAND-WIRELESS-USB",
-      "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-ac650-high-gain-dual-band-wireless-usb/",
-      "price_lkr": 4700,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T151109.048.png",
-      "categories": "WiFi Adapters"
     },
     {
       "id": 65277,
@@ -16995,5 +16995,5 @@
   "baseline": false,
   "previous_date": "2026-12-06 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
