@@ -248,7 +248,7 @@
   .chart-wrap { position: relative; width: 100%; height: 360px; }
   .controls-analysis {
     display: grid;
-    grid-template-columns: .8fr .7fr .7fr .7fr auto;
+    grid-template-columns: .95fr .75fr .7fr .7fr .7fr auto;
     gap: 10px;
     margin: 12px 0 0;
   }
@@ -421,8 +421,12 @@
 </section>
 
 <section class="panel" id="panel-analysis">
-  <div class="note">අඩු වීම = sales-style movement (qty ↓ × price). වැඩි වීම = stock add (qty ↑ × price). Month හෝ custom date range එකකින් filter කරන්න.</div>
+  <div class="note" id="anNote"><b>Daily Net (open → close)</b> මගින් staff typo / intra-day bounces අයින් කරලා ඇත්ත daily sales (qty ↓ × price) &amp; restock (qty ↑ × price) trend එක පෙන්වනවා. Month හෝ custom date range එකකින් filter කරන්න.</div>
   <div class="controls-analysis">
+    <select id="anSource" title="Data source">
+      <option value="daily" selected>Daily Net (Accurate)</option>
+      <option value="events">Raw Poll Events</option>
+    </select>
     <select id="anMonth"><option value="">All months</option></select>
     <input id="anFrom" type="date" title="From date" />
     <input id="anTo" type="date" title="To date" />
@@ -544,6 +548,8 @@ const upRows = document.getElementById('upRows');
 const downEmpty = document.getElementById('downEmpty');
 const upEmpty = document.getElementById('upEmpty');
 
+const anSource = document.getElementById('anSource');
+const anNote = document.getElementById('anNote');
 const anMonth = document.getElementById('anMonth');
 const anFrom = document.getElementById('anFrom');
 const anTo = document.getElementById('anTo');
@@ -627,6 +633,7 @@ function switchStore(storeKey, updateHash = true) {
   liveQ.value = '';
   liveMode.value = 'both';
   dayMode.value = 'both';
+  anSource.value = 'daily';
   anFrom.value = '';
   anTo.value = '';
   anMetric.value = 'value';
@@ -1053,10 +1060,12 @@ function colomboDate(iso) {
 }
 
 function fillAnalysisMonths() {
-  const EVENTS = S().events;
-  const months = [...new Set(EVENTS.map((e) => (e.date || colomboDate(e.at) || '').slice(0, 7)).filter(Boolean))]
-    .sort()
-    .reverse();
+  const prev = anMonth.value;
+  const dates = [
+    ...(S().history || []).map((h) => h.date || ''),
+    ...(S().events || []).map((e) => e.date || colomboDate(e.at) || ''),
+  ];
+  const months = [...new Set(dates.map((d) => d.slice(0, 7)).filter(Boolean))].sort().reverse();
   anMonth.innerHTML = '<option value="">All months</option>';
   months.forEach((m) => {
     const o = document.createElement('option');
@@ -1064,7 +1073,35 @@ function fillAnalysisMonths() {
     o.textContent = m;
     anMonth.appendChild(o);
   });
-  if (months[0]) anMonth.value = months[0];
+  if (prev && months.includes(prev)) anMonth.value = prev;
+  else if (months[0]) anMonth.value = months[0];
+}
+
+function analysisDailyFromHistory() {
+  const HISTORY = S().history || [];
+  const month = anMonth.value;
+  const from = anFrom.value;
+  const to = anTo.value;
+  return HISTORY.filter((h) => {
+    const d = h.date;
+    if (!d) return false;
+    if (month && !d.startsWith(month)) return false;
+    if (from && d < from) return false;
+    if (to && d > to) return false;
+    return true;
+  })
+    .map((h) => {
+      const t = h.totals || {};
+      return {
+        date: h.date,
+        downValue: Number(t.decrease_value) || 0,
+        upValue: Number(t.increase_value) || 0,
+        downUnits: Number(t.decrease_units) || 0,
+        upUnits: Number(t.increase_units) || 0,
+        itemsCount: (Number(t.decrease_items) || 0) + (Number(t.increase_items) || 0),
+      };
+    })
+    .sort((a, b) => a.date.localeCompare(b.date));
 }
 
 function analysisEvents() {
@@ -1086,10 +1123,11 @@ function dailySeries(list) {
   const map = new Map();
   list.forEach((e) => {
     const d = e.date || colomboDate(e.at);
-    if (!map.has(d)) map.set(d, { date: d, downValue: 0, upValue: 0, downUnits: 0, upUnits: 0 });
+    if (!map.has(d)) map.set(d, { date: d, downValue: 0, upValue: 0, downUnits: 0, upUnits: 0, itemsCount: 0 });
     const row = map.get(d);
     const units = Math.abs(Number(e.delta) || 0);
     const val = Number(e.value) || 0;
+    row.itemsCount += 1;
     if (e.direction === 'decrease') {
       row.downValue += val;
       row.downUnits += units;
@@ -1102,8 +1140,26 @@ function dailySeries(list) {
 }
 
 function renderAnalysis() {
-  const list = analysisEvents();
-  const days = dailySeries(list);
+  const useDaily = anSource.value === 'daily';
+  let days;
+  let countNum;
+  let countLabel;
+
+  if (useDaily) {
+    days = analysisDailyFromHistory();
+    countNum = days.reduce((s, d) => s + d.itemsCount, 0);
+    countLabel = 'Changed items';
+    anNote.innerHTML =
+      '<b>Daily Net (open → close)</b> මගින් staff typo corrections / intra-day bounces අයින් කරලා <b>Daily Changes</b> tab එකේ ඇත්ත daily sales (qty ↓ × price) &amp; restock (qty ↑ × price) trend එක පෙන්වනවා.';
+  } else {
+    const list = analysisEvents();
+    days = dailySeries(list);
+    countNum = list.length;
+    countLabel = 'Raw events';
+    anNote.innerHTML =
+      '<b>Raw Poll Events (Gross)</b> මගින් හැම poll එකකම සිදුවුණු සියලුම qty වෙනස්වීම් (staff edits සහ intra-day bounces ඇතුළුව) එකතු කර පෙන්වනවා.';
+  }
+
   const downVal = days.reduce((s, d) => s + d.downValue, 0);
   const upVal = days.reduce((s, d) => s + d.upValue, 0);
   const downUnits = days.reduce((s, d) => s + d.downUnits, 0);
@@ -1115,7 +1171,7 @@ function renderAnalysis() {
     <div class="stat down"><b>${downUnits.toLocaleString()}</b><span>Units sold-style</span></div>
     <div class="stat up"><b>${upUnits.toLocaleString()}</b><span>Units added</span></div>
     <div class="stat"><b>${days.length}</b><span>Days in range</span></div>
-    <div class="stat"><b>${list.length.toLocaleString()}</b><span>Events</span></div>
+    <div class="stat"><b>${countNum.toLocaleString()}</b><span>${countLabel}</span></div>
   `;
 
   anEmpty.hidden = days.length > 0;
@@ -1137,18 +1193,20 @@ function renderAnalysis() {
           data: downData,
           borderColor: '#f04438',
           backgroundColor: 'rgba(240,68,56,.15)',
-          tension: 0.25,
+          tension: 0.1,
           fill: false,
-          pointRadius: 3,
+          pointRadius: 4,
+          pointHoverRadius: 6,
         },
         {
           label: metric === 'units' ? 'Add units (qty ↑)' : 'Add value LKR (qty ↑)',
           data: upData,
           borderColor: '#3dd68c',
           backgroundColor: 'rgba(61,214,140,.15)',
-          tension: 0.25,
+          tension: 0.1,
           fill: false,
-          pointRadius: 3,
+          pointRadius: 4,
+          pointHoverRadius: 6,
         },
       ],
     },
@@ -1187,6 +1245,7 @@ function renderAnalysis() {
   });
 }
 
+anSource.addEventListener('change', renderAnalysis);
 anMonth.addEventListener('change', () => {
   if (anMonthLock) return;
   if (anMonth.value) {
@@ -1211,16 +1270,11 @@ anTo.addEventListener('change', () => {
 });
 anMetric.addEventListener('change', renderAnalysis);
 document.getElementById('anReset').addEventListener('click', () => {
+  anSource.value = 'daily';
   fillAnalysisMonths();
   anFrom.value = '';
   anTo.value = '';
   anMetric.value = 'value';
-  if (anMonth.value) {
-    anFrom.value = anMonth.value + '-01';
-    const [y, m] = anMonth.value.split('-').map(Number);
-    const last = new Date(Date.UTC(y, m, 0)).getUTCDate();
-    anTo.value = `${anMonth.value}-${String(last).padStart(2, '0')}`;
-  }
   renderAnalysis();
 });
 
