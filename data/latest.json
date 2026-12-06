@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:23:03.028Z",
+  "scraped_at": "2026-12-06T10:24:58.969Z",
   "counts": {
     "products": 1125,
-    "qty_known": 535,
+    "qty_known": 536,
     "qty_hidden": 41,
-    "backorder": 549,
+    "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1246,
-    "total_value": 35064940
+    "sum_qty": 1247,
+    "total_value": 35079940
   },
   "products": [
     {
@@ -7557,6 +7557,21 @@
       "categories": "Power Cables, Cables &amp;amp; Adapters"
     },
     {
+      "id": 25287,
+      "name": "H310 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-H310",
+      "permalink": "https://pcbuilders.lk/used-h310-mb-used-h310/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-10-26T164648.946.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 25206,
       "name": "MSI A520M – A PRO MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-MSI-A520M-A-PRO",
@@ -8995,21 +9010,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T115830.157.png",
       "categories": "Capture Cards"
-    },
-    {
-      "id": 65083,
-      "name": "THERMALTAKE TOUGHPOWER GT Snow 750W POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-SNOW-750W",
-      "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-snow-750w/",
-      "price_lkr": 36000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-01T124305.904.png",
-      "categories": "Power Supplies"
     },
     {
       "id": 65083,
