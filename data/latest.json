@@ -1,16 +1,31 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T06:09:00.001Z",
+  "scraped_at": "2026-12-06T06:11:12.957Z",
   "counts": {
     "products": 1125,
-    "qty_known": 536,
+    "qty_known": 537,
     "qty_hidden": 41,
-    "backorder": 548,
+    "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1252,
-    "total_value": 35200840
+    "sum_qty": 1254,
+    "total_value": 35300840
   },
   "products": [
+    {
+      "id": 66939,
+      "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (used item)",
+      "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-PROCESSOR-TARY",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600gt-processor-tary-copy/",
+      "price_lkr": 50000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+      "categories": "AMD, PC Components, Processors"
+    },
     {
       "id": 66909,
       "name": "ASROCK H610M COMBO II DDR4 &#038; DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
@@ -13495,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T140025.437-500x432.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
-    },
-    {
-      "id": 40666,
-      "name": "Gamdias Aura GC6 Elite ARGB Mid-Tower Case",
-      "sku": "CASE-NEW-GAMDIAS-AURA-GC6-ELITE-ARGB-MID-TOWER-CA",
-      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc6-elite-argb-mid-tower-ca/",
-      "price_lkr": 14000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/8378-removebg-preview.png",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 40666,
