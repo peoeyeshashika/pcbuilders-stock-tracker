@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:28:59.407Z",
+  "scraped_at": "2026-12-06T10:31:03.482Z",
   "counts": {
-    "products": 1125,
-    "qty_known": 536,
+    "products": 1128,
+    "qty_known": 539,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1247,
-    "total_value": 35079940
+    "sum_qty": 1254,
+    "total_value": 35134440
   },
   "products": [
     {
@@ -4512,6 +4512,36 @@
       "categories": "Graphics Cards, PC Components"
     },
     {
+      "id": 53295,
+      "name": "Arctic MX-7 (4g) (CN) Ultimate Performance Thermal Paste",
+      "sku": "GEN-NEW-ARCTIC-MX-7-4G-CN-ULTIMATE-PERFORMANCE-T",
+      "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
+      "price_lkr": 3500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png",
+      "categories": "Thermal Paste, CPU Cooling, PC Components"
+    },
+    {
+      "id": 53252,
+      "name": "GALAX GTX 960 2GB GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-GALAX-GTX-960-2GB",
+      "permalink": "https://pcbuilders.lk/used-galax-gtx-960-2gb/",
+      "price_lkr": 22000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T180705.960.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
       "id": 53236,
       "name": "Ethernet Patch Internet White Cable Cat 6 – 30M",
       "sku": "ACC-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT&amp;#8211;6",
@@ -5965,6 +5995,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T164534.122.png",
       "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 42915,
+      "name": "ECS H310CH5-M7 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-ECS-H310CH5-M7",
+      "permalink": "https://pcbuilders.lk/used-ecs-mb-used-ecs-h310ch5-m7/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-02T180459.065-500x417.png",
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 42915,
