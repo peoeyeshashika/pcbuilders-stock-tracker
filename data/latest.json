@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:35:00.998Z",
+  "scraped_at": "2026-12-06T10:36:59.756Z",
   "counts": {
-    "products": 1128,
-    "qty_known": 539,
+    "products": 1129,
+    "qty_known": 540,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1250,
-    "total_value": 35172940
+    "sum_qty": 1251,
+    "total_value": 35207940
   },
   "products": [
     {
@@ -145,6 +145,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x625.png",
       "categories": "Motherboards"
+    },
+    {
+      "id": 66872,
+      "name": "DDR5 8GB 5600MHz USED DESKTOP RAM (USED ITEM)",
+      "sku": "RAM-NEW-DDR5-8GB-5600MHZ-USED",
+      "permalink": "https://pcbuilders.lk/auto-8/",
+      "price_lkr": 35000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/DDR5_Non-ECC_Unbuffered_DIMM_1R_X16_1-zm-lg-500x625.png",
+      "categories": "Desktop RAM"
     },
     {
       "id": 66864,
