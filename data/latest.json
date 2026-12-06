@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T09:07:03.622Z",
+  "scraped_at": "2026-12-06T09:09:05.513Z",
   "counts": {
     "products": 1124,
     "qty_known": 535,
@@ -12466,7 +12466,7 @@
       "name": "AMD RYZEN 5 5500X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-5500X3D",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500x3d/",
-      "price_lkr": 64000,
+      "price_lkr": 70000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
