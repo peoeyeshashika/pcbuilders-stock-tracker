@@ -3758,5 +3758,21 @@
     "permalink": "https://pcbuilders.lk/msi-mon-new-msi-pro-mp273-e14a-27-inch-144hz-1ms-fhd/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T160029.959.png",
     "categories": "Monitors, Monitors &amp;amp; Display"
+  },
+  {
+    "at": "2026-12-06T08:41:05.165Z",
+    "date": "2026-12-06",
+    "direction": "decrease",
+    "id": 42281,
+    "name": "casing fans – 4 pro white – pwm",
+    "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-WHITE&amp;#8212;PWM",
+    "from": 6,
+    "to": 4,
+    "delta": -2,
+    "price_lkr": 1800,
+    "value": 3600,
+    "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-white-pwm-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T155611.810.png",
+    "categories": "Case Fans, PC Components"
   }
 ]
