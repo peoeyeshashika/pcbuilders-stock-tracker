@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:41:05.669Z",
+  "scraped_at": "2026-12-06T10:42:59.412Z",
   "counts": {
     "products": 1129,
     "qty_known": 540,
@@ -8,7 +8,7 @@
     "backorder": 548,
     "out_of_stock": 0,
     "sum_qty": 1251,
-    "total_value": 35207940
+    "total_value": 35180940
   },
   "products": [
     {
@@ -7081,7 +7081,7 @@
       "name": "MSI H610M – E PRO DDR5 MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-MSI-H610M-E-PRO-DDR5",
       "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-h610m-e-pro-ddr5/",
-      "price_lkr": 25000,
+      "price_lkr": 16000,
       "is_in_stock": true,
       "stock_text": "3 in stock",
       "qty": 3,
