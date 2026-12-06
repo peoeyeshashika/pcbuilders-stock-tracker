@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T09:09:05.513Z",
+  "scraped_at": "2026-12-06T09:11:04.581Z",
   "counts": {
-    "products": 1124,
+    "products": 1125,
     "qty_known": 535,
     "qty_hidden": 41,
-    "backorder": 548,
+    "backorder": 549,
     "out_of_stock": 0,
     "sum_qty": 1246,
     "total_value": 35064940
@@ -8650,6 +8650,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-50-90x90.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 66958,
+      "name": "AMD RYZEN 5 5500X3D PROCESSOR (TRAY) (use item)",
+      "sku": "CPU-NEW-AMD-RYZEN-5-5500X3D-PROCESSOR-TRAY-USE-ITEM",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500x3d-processor-tray-copy/",
+      "price_lkr": 70000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 66591,
