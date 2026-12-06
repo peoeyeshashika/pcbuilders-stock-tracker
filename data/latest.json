@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T11:20:58.528Z",
+  "scraped_at": "2026-12-06T11:22:58.437Z",
   "counts": {
-    "products": 1132,
-    "qty_known": 543,
+    "products": 1128,
+    "qty_known": 539,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1255,
-    "total_value": 35222940
+    "sum_qty": 1247,
+    "total_value": 34783540
   },
   "products": [
     {
@@ -138,8 +138,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
       "price_lkr": 89000,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -1617,21 +1617,6 @@
       "categories": "Liquid Coolers"
     },
     {
-      "id": 65173,
-      "name": "Lexar THOR PRO 1TB PCIe Gen4X4 NVMe SSD (3 years warranty)",
-      "sku": "SSD-NEW-LEXAR-THOR-PRO-1TB-PCIE-GEN4X4-NVME-SSD",
-      "permalink": "https://pcbuilders.lk/auto-27/",
-      "price_lkr": 60000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-05T112117.190.png",
-      "categories": "NVMe SSD"
-    },
-    {
       "id": 65136,
       "name": "ASUS Vivobook Go 15 E1504FA Ryzen 3 | 8GB DDR4 | 256GB NVMe | 15.6” FHD | Windows 11| COOL Silver LAPTOP (2 YEARS WARRANTY)",
       "sku": "LAP-NEW-ASUS-VIVOBOOK-GO-15-E1504FA-RYZEN-3-8GB-DDR4",
@@ -1825,21 +1810,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png",
       "categories": "PC Cases"
-    },
-    {
-      "id": 64729,
-      "name": "G-SKILL TRIDENT Z5 32GB 16X2GB) DDR5 5600MHZ RGB DESKTOP MEMORY KIT (USED ITEM)",
-      "sku": "RAM-NEW-G-SKILL-TRIDENT-Z5-32GB-16X2GB-DDR5-5600MHZ-R",
-      "permalink": "https://pcbuilders.lk/g-ram-new-g-skill-trident-z5-rgb-32gb-16x2gb-ddr5-5600m-32gb/",
-      "price_lkr": 145000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-22T163227.398.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 64615,
@@ -3027,21 +2997,6 @@
       "categories": "PC Components, Power Supplies"
     },
     {
-      "id": 62147,
-      "name": "THERMALTAKE Smart BX3 Pro 850W POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-850W-80-PLUS-BRONZE",
-      "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-850w-80-plus-bronze/",
-      "price_lkr": 29500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T153258.496.png",
-      "categories": "PC Components, Power Supplies"
-    },
-    {
       "id": 61637,
       "name": "THERMALRIGHT PEERLESS VISION 240 ARGB WHITE COOLER (3 YEARS WARRANTY)",
       "sku": "COOL-TR-PV-240-WH",
@@ -3114,21 +3069,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0006-official-transparent-500x625.png",
-      "categories": "UPS, PC Components"
-    },
-    {
-      "id": 61564,
-      "name": "AWP AID2000 2000VA LINE INTERACTIVE UPS (2 YEARS WARRANTY)",
-      "sku": "GEN-NEW-AWP-AID2000-2000VA-LINE-INTERACTIVE-UPS",
-      "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid2000-2000va-line-interactive-ups/",
-      "price_lkr": 39900,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-8.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -4248,8 +4188,8 @@
       "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-astria-600-black-argb-lighti-black/",
       "price_lkr": 24000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -5283,8 +5223,8 @@
       "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
       "price_lkr": 35000,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7833,8 +7773,8 @@
       "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
       "price_lkr": 17000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16995,5 +16935,5 @@
   "baseline": false,
   "previous_date": "2026-12-06 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 4
 }
