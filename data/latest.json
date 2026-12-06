@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:21:04.545Z",
+  "scraped_at": "2026-12-06T10:23:03.028Z",
   "counts": {
     "products": 1125,
     "qty_known": 535,
@@ -8652,21 +8652,6 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
-      "id": 66958,
-      "name": "AMD RYZEN 5 5500X3D PROCESSOR (TRAY) (used item)",
-      "sku": "CPU-USED-AMD-RYZEN-5-5500X3D-PROCESSOR-TRAY-USE-ITEM",
-      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-5500x3d-processor-tray-use-item/",
-      "price_lkr": 70000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
       "id": 66591,
       "name": "MSI PRO B760M P DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-USED-MSI-PRO-B760M-P-DDR5-3",
@@ -9010,6 +8995,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T115830.157.png",
       "categories": "Capture Cards"
+    },
+    {
+      "id": 65083,
+      "name": "THERMALTAKE TOUGHPOWER GT Snow 750W POWER SUPPLY (5 YEARS WARRANTY)",
+      "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-SNOW-750W",
+      "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-snow-750w/",
+      "price_lkr": 36000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-01T124305.904.png",
+      "categories": "Power Supplies"
     },
     {
       "id": 65083,
