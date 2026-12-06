@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T04:29:00.762Z",
+  "scraped_at": "2026-12-06T04:31:09.272Z",
   "counts": {
-    "products": 1131,
+    "products": 1129,
     "qty_known": 543,
     "qty_hidden": 41,
-    "backorder": 547,
+    "backorder": 545,
     "out_of_stock": 0,
     "sum_qty": 1264,
     "total_value": 35737840
@@ -10512,21 +10512,6 @@
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
-      "id": 61155,
-      "name": "MEETION C4120 2.4GHz Wireless Keyboard and Mouse Combo (1 YEAR WARRANTY)",
-      "sku": "COM-NEW-MEETION-C4120-WIRELESS-COMBO",
-      "permalink": "https://pcbuilders.lk/meetion-c4120-2-4ghz-wireless-keyboard-and-mouse-combo-1-year-warranty/",
-      "price_lkr": 5000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c4120-meetion-official.png",
-      "categories": "Combo Kits, Gaming Peripherals"
-    },
-    {
       "id": 61151,
       "name": "MEETION BTK001 Foldable Wireless Bluetooth Keyboard (1 YEAR WARRANTY)",
       "sku": "KB-NEW-MEETION-BTK001-FOLDABLE-BLUETOOTH",
@@ -15024,21 +15009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-17T135052.100.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 32738,
-      "name": "THERMALTAKE MAGFLOE 360 ARGB SYNC LIQUID COOLER (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-THERMALTAKE-MAGFLOE-360-ARGB-SYNC",
-      "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-magfloe-360-argb-sync/",
-      "price_lkr": 72000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-17T134206.071.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
