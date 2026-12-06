@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T04:49:01.003Z",
+  "scraped_at": "2026-12-06T04:51:00.105Z",
   "counts": {
-    "products": 1129,
-    "qty_known": 541,
+    "products": 1128,
+    "qty_known": 540,
     "qty_hidden": 41,
     "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1262,
-    "total_value": 35698340
+    "sum_qty": 1261,
+    "total_value": 35443340
   },
   "products": [
     {
@@ -505,21 +505,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T144256.936-500x477.png",
       "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 66516,
-      "name": "MSI CYBORG 15 A13UCX LAPTOP | INTEL I7-13620H |RTX2050, 4GB GDDR6 | 16GB DDR5 5200MHZ | 512GB GEN4 NVME SSD | 15.6 INCH FHD 144HZ DISPLAY",
-      "sku": "LAP-USED-MSI-CYBORG-15-A13UCX-LAPTOP-INTEL-I7-13620H-R",
-      "permalink": "https://pcbuilders.lk/msi-lap-used-msi-cyborg-15-a13ucx-laptop-intel-i7-13620h-r-512gb/",
-      "price_lkr": 255000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-65.png",
-      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 66489,
