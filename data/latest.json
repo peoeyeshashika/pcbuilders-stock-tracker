@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T08:53:04.945Z",
+  "scraped_at": "2026-12-06T08:55:18.245Z",
   "counts": {
-    "products": 1126,
-    "qty_known": 537,
+    "products": 1124,
+    "qty_known": 535,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1248,
-    "total_value": 35092940
+    "sum_qty": 1246,
+    "total_value": 35064940
   },
   "products": [
     {
@@ -4377,21 +4377,6 @@
       "categories": "PC Cases, PC Components"
     },
     {
-      "id": 53729,
-      "name": "MSI H410M-B Pro Motherboard (USED ITEM)",
-      "sku": "MB-USED-MSI-H410M-B-PRO",
-      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-h410m-b-pro/",
-      "price_lkr": 18000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-21T142455.083.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 53622,
       "name": "DDR4 8GB 2666MHZ LAPTOP RAM (USED ITEM)",
       "sku": "RAM-USED-DDR4-8GB-2666MHZ-LAPTOP",
@@ -7960,21 +7945,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
       "categories": "Graphics Cards, PC Components"
-    },
-    {
-      "id": 20894,
-      "name": "INTEL I3 10105F PROCESSOR TRAY (USED ITEM)",
-      "sku": "CPU-USED-INTEL-I3-10105F",
-      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-i3-10105f/",
-      "price_lkr": 10000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-08T102900.292.png",
-      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 20891,
