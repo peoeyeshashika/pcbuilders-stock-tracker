@@ -3726,5 +3726,37 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-06T07:07:00.590Z",
+    "date": "2026-12-06",
+    "direction": "decrease",
+    "id": 62649,
+    "name": "RAE Heavy Duty Gas Spring Single Monitor Arm (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-RAE-HEAVY-DUTY-GAS-SPRING-SINGLE-MONITOR-ARM",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 26500,
+    "value": 26500,
+    "permalink": "https://pcbuilders.lk/auto-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-25T142858.828.png",
+    "categories": "Monitor Arms"
+  },
+  {
+    "at": "2026-12-06T07:07:00.590Z",
+    "date": "2026-12-06",
+    "direction": "decrease",
+    "id": 48443,
+    "name": "MSI Pro MP273 E14A 27 Inch 144Hz 1ms FHD IPS Productivity Monitors Monitor (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-MSI-PRO-MP273-E14A-27-INCH-144HZ-1MS-FHD",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 47500,
+    "value": 47500,
+    "permalink": "https://pcbuilders.lk/msi-mon-new-msi-pro-mp273-e14a-27-inch-144hz-1ms-fhd/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T160029.959.png",
+    "categories": "Monitors, Monitors &amp;amp; Display"
   }
 ]
