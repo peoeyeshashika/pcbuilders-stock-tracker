@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T06:52:59.803Z",
+  "scraped_at": "2026-12-06T06:55:00.470Z",
   "counts": {
     "products": 1124,
-    "qty_known": 536,
+    "qty_known": 535,
     "qty_hidden": 41,
-    "backorder": 547,
+    "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1251,
-    "total_value": 35162840
+    "sum_qty": 1250,
+    "total_value": 35155540
   },
   "products": [
     {
@@ -1419,21 +1419,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T121357.045.png",
-      "categories": "Capture Cards"
-    },
-    {
-      "id": 65304,
-      "name": "UGREEN HD USB/Type-C 1080p 60Hz Video Capture Card – CM716 – 25854 (18 MONTHS Warranty)",
-      "sku": "CAPTURE-NEW-UGREEN-HD-USB-TYPE-C-1080P-60HZ-VIDEO-CAPTURE",
-      "permalink": "https://pcbuilders.lk/ugreen-capture-new-ugreen-hd-usb-type-c-1080p-60hz-video-capture/",
-      "price_lkr": 7300,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T115830.157.png",
       "categories": "Capture Cards"
     },
     {
@@ -8995,6 +8980,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T143423.048-500x496.png",
       "categories": "Monitors"
+    },
+    {
+      "id": 65304,
+      "name": "UGREEN HD USB/Type-C 1080p 60Hz Video Capture Card – CM716 – 25854 (18 MONTHS Warranty)",
+      "sku": "CAPTURE-NEW-UGREEN-HD-USB-TYPE-C-1080P-60HZ-VIDEO-CAPTURE",
+      "permalink": "https://pcbuilders.lk/ugreen-capture-new-ugreen-hd-usb-type-c-1080p-60hz-video-capture/",
+      "price_lkr": 7300,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T115830.157.png",
+      "categories": "Capture Cards"
     },
     {
       "id": 65083,
