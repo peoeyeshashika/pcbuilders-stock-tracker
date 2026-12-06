@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T05:01:11.458Z",
+  "scraped_at": "2026-12-06T05:02:59.883Z",
   "counts": {
     "products": 1127,
     "qty_known": 539,
     "qty_hidden": 41,
     "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1258,
-    "total_value": 35281340
+    "sum_qty": 1260,
+    "total_value": 35439340
   },
   "products": [
     {
@@ -1585,21 +1585,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-05T112117.190.png",
       "categories": "NVMe SSD"
-    },
-    {
-      "id": 65146,
-      "name": "FANTECH WG9 KANATA WIRELESS MOUSE (6 MONTHS WARRANTY)",
-      "sku": "MOU-NEW-FANTECH-WG9-KANATA-WIRELESS-MOUSE",
-      "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-wg9-kanata-wireless-mouse/",
-      "price_lkr": 4000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-04T141337.280.png",
-      "categories": "Mouse"
     },
     {
       "id": 65136,
@@ -6010,6 +5995,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview.png",
       "categories": "Case Fans, PC Components"
+    },
+    {
+      "id": 42977,
+      "name": "Corsair RMx RM850X CYBERNETICS 850 WATT 80 Plus Gold Certified Fully Modular Power Supply (10 YEARS WARRANTY)",
+      "sku": "PSU-NEW-CORSAIR-RMX-RM850X-CYBERNETICS-850-WATT-",
+      "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rmx-rm850x-cybernetics-850-watt-gold/",
+      "price_lkr": 54000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/7561.gif",
+      "categories": "Power Supplies, PC Components"
     },
     {
       "id": 42972,
