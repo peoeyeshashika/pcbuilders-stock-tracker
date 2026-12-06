@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T04:32:58.223Z",
+  "scraped_at": "2026-12-06T04:34:58.877Z",
   "counts": {
     "products": 1129,
     "qty_known": 541,
@@ -508,7 +508,7 @@
     },
     {
       "id": 66516,
-      "name": "MSI CYBORG 15 A13UCX LAPTOP | INTEL I7-13620H |RTX2050, 4GB GDDR6 | 16GB DDR5 5200MHZ | 512GB GEN4 NVME SSD | 15.6 INCH FHD 144HZ DISPLAY (USED ITEM)",
+      "name": "MSI CYBORG 15 A13UCX LAPTOP | INTEL I7-13620H |RTX2050, 4GB GDDR6 | 16GB DDR5 5200MHZ | 512GB GEN4 NVME SSD | 15.6 INCH FHD 144HZ DISPLAY",
       "sku": "LAP-USED-MSI-CYBORG-15-A13UCX-LAPTOP-INTEL-I7-13620H-R",
       "permalink": "https://pcbuilders.lk/used-msi-lap-used-msi-cyborg-15-a13ucx-laptop-intel-i7-13620h-r-512gb/",
       "price_lkr": 255000,
