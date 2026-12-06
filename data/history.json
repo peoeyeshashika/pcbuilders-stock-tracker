@@ -2847,18 +2847,84 @@
   {
     "date": "2026-12-06",
     "compared_to": "2026-12-06 open",
-    "generated_at": "2026-12-06T05:07:01.007Z",
-    "decreases": [],
+    "generated_at": "2026-12-06T05:08:59.859Z",
+    "decreases": [
+      {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 34000,
+        "value": 34000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 19871,
+        "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-MSI-A520M-A-PRO",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
+        "id": 28030,
+        "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-CX650-CERTIFIED",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png"
+      },
+      {
+        "id": 23738,
+        "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
+        "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 17000,
+        "value": 17000,
+        "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
+      },
+      {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 113000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -5,
+      "net_value": -113000
     }
   }
 ]
