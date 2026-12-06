@@ -1,16 +1,31 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T06:32:59.775Z",
+  "scraped_at": "2026-12-06T06:34:58.334Z",
   "counts": {
-    "products": 1124,
-    "qty_known": 536,
+    "products": 1125,
+    "qty_known": 537,
     "qty_hidden": 41,
     "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1252,
-    "total_value": 35200840
+    "sum_qty": 1253,
+    "total_value": 35250840
   },
   "products": [
+    {
+      "id": 66939,
+      "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (used item)",
+      "sku": "CPU-USED-AMD-RYZEN-5-5600GT-PROCESSOR-TARY",
+      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-5600gt-processor-tary/",
+      "price_lkr": 50000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+      "categories": "AMD, PC Components, Processors"
+    },
     {
       "id": 66909,
       "name": "ASROCK H610M COMBO II DDR4 &#038; DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
