@@ -1,14 +1,14 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T04:31:09.272Z",
+  "scraped_at": "2026-12-06T04:32:58.223Z",
   "counts": {
     "products": 1129,
-    "qty_known": 543,
+    "qty_known": 541,
     "qty_hidden": 41,
-    "backorder": 545,
+    "backorder": 547,
     "out_of_stock": 0,
-    "sum_qty": 1264,
-    "total_value": 35737840
+    "sum_qty": 1262,
+    "total_value": 35698340
   },
   "products": [
     {
@@ -2125,21 +2125,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-03T093041.437.png",
       "categories": "Converters"
-    },
-    {
-      "id": 62936,
-      "name": "ASROCK A520M-HDV MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-ASROCK-A520M-HDV",
-      "permalink": "https://pcbuilders.lk/used-asrock-mb-used-asrock-a520m-hdv/",
-      "price_lkr": 19500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/final_a520m_hdv.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 62934,
@@ -4899,21 +4884,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-23T140126.042.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 49953,
-      "name": "MSI A520M PRO MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-MSI-A520M-PRO",
-      "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-pro/",
-      "price_lkr": 20000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/image-removebg-preview-2024-08-09T110254.054-500x456.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -10512,6 +10482,21 @@
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
+      "id": 61155,
+      "name": "MEETION C4120 2.4GHz Wireless Keyboard and Mouse Combo (1 YEAR WARRANTY)",
+      "sku": "COM-NEW-MEETION-C4120-WIRELESS-COMBO",
+      "permalink": "https://pcbuilders.lk/meetion-c4120-2-4ghz-wireless-keyboard-and-mouse-combo-1-year-warranty/",
+      "price_lkr": 5000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c4120-meetion-official.png",
+      "categories": "Combo Kits, Gaming Peripherals"
+    },
+    {
       "id": 61151,
       "name": "MEETION BTK001 Foldable Wireless Bluetooth Keyboard (1 YEAR WARRANTY)",
       "sku": "KB-NEW-MEETION-BTK001-FOLDABLE-BLUETOOTH",
@@ -15009,6 +14994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-17T135052.100.png",
+      "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 32738,
+      "name": "THERMALTAKE MAGFLOE 360 ARGB SYNC LIQUID COOLER (3 YEARS WARRANTY)",
+      "sku": "COOL-NEW-THERMALTAKE-MAGFLOE-360-ARGB-SYNC",
+      "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-magfloe-360-argb-sync/",
+      "price_lkr": 72000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-17T134206.071.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
