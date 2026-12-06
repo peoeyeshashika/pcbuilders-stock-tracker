@@ -1,16 +1,61 @@
 {
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T10:31:03.482Z",
+  "scraped_at": "2026-12-06T10:32:58.641Z",
   "counts": {
     "products": 1128,
     "qty_known": 539,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1254,
-    "total_value": 35134440
+    "sum_qty": 1250,
+    "total_value": 35172940
   },
   "products": [
+    {
+      "id": 66958,
+      "name": "AMD RYZEN 5 5500X3D PROCESSOR (TRAY) (used item)",
+      "sku": "CPU-USED-AMD-RYZEN-5-5500X3D-PROCESSOR-TRAY-USE-ITEM",
+      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-5500x3d-processor-tray-use-item/",
+      "price_lkr": 70000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
+      "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 66955,
+      "name": "GAMDIAS AURA GL360 RGB 360MM CPU LIQUID COOLER (used item)",
+      "sku": "COOL-NEW-GAMDIAS-AURA-GL360-RGB-360MM-CPU",
+      "permalink": "https://pcbuilders.lk/used-gamdias-cool-new-gamdias-aura-gl360-rgb-360mm-cpu/",
+      "price_lkr": 16000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T175816.729.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 66947,
+      "name": "WALRAM 256GB M.2 2280 SSD (used item)",
+      "sku": "SSD-USED-WALRAM-256GB-M-2-2280-SSD",
+      "permalink": "https://pcbuilders.lk/used-walram-ssd-used-walram-256gb-m-2-2280-ssd-256gb/",
+      "price_lkr": 7000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/256gb_m.2_sata_walram_-_Copy__1_-removebg-preview.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
     {
       "id": 66939,
       "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (used item)",
@@ -4512,36 +4557,6 @@
       "categories": "Graphics Cards, PC Components"
     },
     {
-      "id": 53295,
-      "name": "Arctic MX-7 (4g) (CN) Ultimate Performance Thermal Paste",
-      "sku": "GEN-NEW-ARCTIC-MX-7-4G-CN-ULTIMATE-PERFORMANCE-T",
-      "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
-      "price_lkr": 3500,
-      "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png",
-      "categories": "Thermal Paste, CPU Cooling, PC Components"
-    },
-    {
-      "id": 53252,
-      "name": "GALAX GTX 960 2GB GRAPHIC CARD (USED ITEM)",
-      "sku": "GPU-USED-GALAX-GTX-960-2GB",
-      "permalink": "https://pcbuilders.lk/used-galax-gtx-960-2gb/",
-      "price_lkr": 22000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T180705.960.png",
-      "categories": "Graphics Cards, PC Components"
-    },
-    {
       "id": 53236,
       "name": "Ethernet Patch Internet White Cable Cat 6 – 30M",
       "sku": "ACC-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT&amp;#8211;6",
@@ -5995,21 +6010,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T164534.122.png",
       "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 42915,
-      "name": "ECS H310CH5-M7 MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-ECS-H310CH5-M7",
-      "permalink": "https://pcbuilders.lk/used-ecs-mb-used-ecs-h310ch5-m7/",
-      "price_lkr": 15000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-02T180459.065-500x417.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 42915,
