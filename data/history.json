@@ -3009,18 +3009,32 @@
   {
     "date": "2026-12-07",
     "compared_to": "2026-12-07 open",
-    "generated_at": "2026-12-07T03:33:15.706Z",
-    "decreases": [],
+    "generated_at": "2026-12-07T03:35:11.864Z",
+    "decreases": [
+      {
+        "id": 66831,
+        "name": "Fantech Atom87S MK877S YORU Edition Wired Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM87S-MK877S-YORU-EDITION-WIRED-MEC",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 7300,
+        "value": 7300,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom87s-mk877s-yoru-edition-wired-mec/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_Atom87S_MK877S_Wired_Mechanical_Gaming_Keyboard-500x625.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 7300,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -7300
     }
   }
 ]
