@@ -3009,7 +3009,7 @@
   {
     "date": "2026-12-07",
     "compared_to": "2026-12-07 open",
-    "generated_at": "2026-12-07T09:49:24.175Z",
+    "generated_at": "2026-12-07T09:51:11.213Z",
     "decreases": [
       {
         "id": 66831,
@@ -3023,18 +3023,31 @@
         "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom87s-mk877s-yoru-edition-wired-mec/",
         "categories": "Keyboards, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_Atom87S_MK877S_Wired_Mechanical_Gaming_Keyboard-500x625.png"
+      },
+      {
+        "id": 66835,
+        "name": "FANTECH ATOM63 MK874V2 YORU Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM63-MK874V2-YORU-EDITION-MECHANICA",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 6500,
+        "value": 6500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x625.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 7300,
+      "decrease_value": 13800,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -7300
+      "net_units": -2,
+      "net_value": -13800
     }
   }
 ]
