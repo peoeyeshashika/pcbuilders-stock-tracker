@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T15:03:21.950Z",
+    "generated_at": "2026-12-08T15:05:25.596Z",
     "decreases": [
       {
         "id": 34807,
@@ -3210,6 +3210,19 @@
         "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
         "categories": "NVMe SSD, PC Components, Storage",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      },
+      {
+        "id": 26401,
+        "name": "FANTECH ATOM96 MK890V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM96-MK890V2-MECHANICAL",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png"
       },
       {
         "id": 19456,
@@ -3397,14 +3410,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 23,
+      "decrease_items": 24,
       "increase_items": 3,
-      "decrease_units": 23,
+      "decrease_units": 24,
       "increase_units": 3,
-      "decrease_value": 571100,
+      "decrease_value": 579600,
       "increase_value": 120000,
-      "net_units": -20,
-      "net_value": -451100
+      "net_units": -21,
+      "net_value": -459600
     }
   }
 ]
