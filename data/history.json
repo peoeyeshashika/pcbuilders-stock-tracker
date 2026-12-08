@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T09:27:03.981Z",
+    "generated_at": "2026-12-08T09:29:14.979Z",
     "decreases": [
       {
         "id": 34807,
@@ -3067,6 +3067,19 @@
         "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png"
+      },
+      {
+        "id": 18890,
+        "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 98000,
+        "value": 98000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp"
       },
       {
         "id": 47907,
@@ -3093,6 +3106,19 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png"
+      },
+      {
+        "id": 48231,
+        "name": "Raidmax Infinita i800 ARGB Mid-Tower Gaming Case White",
+        "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB-WHITE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb-white-white/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-24T165855.139.png"
       },
       {
         "id": 61120,
@@ -3173,17 +3199,43 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7700/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png"
+      },
+      {
+        "id": 54941,
+        "name": "Thermaltake Astria 600 Black ARGB Lighting CPU COOLER (6 YEARS WARRANTY)",
+        "sku": "COOL-NEW-THERMALTAKE-ASTRIA-600-BLACK-ARGB-LIGHTI",
+        "from": 3,
+        "to": 4,
+        "delta": 1,
+        "price_lkr": 24000,
+        "value": 24000,
+        "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-astria-600-black-argb-lighti-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-06T122001.142.png"
+      },
+      {
+        "id": 23738,
+        "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
+        "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
+        "from": 2,
+        "to": 3,
+        "delta": 1,
+        "price_lkr": 17000,
+        "value": 17000,
+        "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
       }
     ],
     "totals": {
-      "decrease_items": 8,
-      "increase_items": 1,
-      "decrease_units": 8,
-      "increase_units": 1,
-      "decrease_value": 310700,
-      "increase_value": 79000,
+      "decrease_items": 10,
+      "increase_items": 3,
+      "decrease_units": 10,
+      "increase_units": 3,
+      "decrease_value": 426700,
+      "increase_value": 120000,
       "net_units": -7,
-      "net_value": -231700
+      "net_value": -306700
     }
   }
 ]
