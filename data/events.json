@@ -4254,5 +4254,37 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-08T12:53:07.571Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 66414,
+    "name": "MARVEL CAPTAIN AMERICA (20CM)",
+    "sku": "FIGURE-NEW-MARVEL-CAPTAIN-AMERICA-20CM",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-captain-america-20cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-27T161152.443.png",
+    "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-08T12:53:07.571Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 65751,
+    "name": "MARVEL FALCON (20cm)",
+    "sku": "FIGURE-NEW-FALCON-20CM",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-falcon-20cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png",
+    "categories": "Action Figures"
   }
 ]

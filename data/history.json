@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T12:51:10.155Z",
+    "generated_at": "2026-12-08T12:53:07.599Z",
     "decreases": [
       {
         "id": 34807,
@@ -3238,6 +3238,32 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image_1024__2_-removebg-preview.png"
       },
       {
+        "id": 66414,
+        "name": "MARVEL CAPTAIN AMERICA (20CM)",
+        "sku": "FIGURE-NEW-MARVEL-CAPTAIN-AMERICA-20CM",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-captain-america-20cm/",
+        "categories": "Action Figures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-27T161152.443.png"
+      },
+      {
+        "id": 65751,
+        "name": "MARVEL FALCON (20cm)",
+        "sku": "FIGURE-NEW-FALCON-20CM",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/marvel-figure-new-falcon-20cm/",
+        "categories": "Action Figures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png"
+      },
+      {
         "id": 35412,
         "name": "FANTECH HQ53 FLASH Light Weight Gaming Headset (6 MONTHS WARRANTY)",
         "sku": "HS-NEW-FANTECH-HQ53-FLASH-LIGHT-WEIGHT-GAMING-H",
@@ -3319,14 +3345,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 19,
       "increase_items": 3,
-      "decrease_units": 17,
+      "decrease_units": 19,
       "increase_units": 3,
-      "decrease_value": 526100,
+      "decrease_value": 536100,
       "increase_value": 120000,
-      "net_units": -14,
-      "net_value": -406100
+      "net_units": -16,
+      "net_value": -416100
     }
   }
 ]
