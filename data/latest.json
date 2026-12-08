@@ -1,14 +1,14 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T03:33:06.114Z",
+  "scraped_at": "2026-12-08T03:35:05.353Z",
   "counts": {
-    "products": 1128,
-    "qty_known": 539,
+    "products": 1125,
+    "qty_known": 536,
     "qty_hidden": 41,
     "backorder": 548,
     "out_of_stock": 0,
-    "sum_qty": 1244,
-    "total_value": 34762440
+    "sum_qty": 1241,
+    "total_value": 34698440
   },
   "products": [
     {
@@ -955,21 +955,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-17T102243.904.png",
       "categories": "PC Cases"
-    },
-    {
-      "id": 65893,
-      "name": "16GB DDR4 PC4-2400MHZ DESKTOP RAM MEMORY (USED ITEM)",
-      "sku": "RAM-USED-16GB-DDR4-PC4-2400MHZ-MEMORY",
-      "permalink": "https://pcbuilders.lk/used-16gb-ram-used-8gb-ddr4-pc4-2400mhz-memory-copy-16gb/",
-      "price_lkr": 24000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-96-500x433.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 65819,
@@ -7017,21 +7002,6 @@
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
-      "id": 33246,
-      "name": "INTEL CORE I7 – 7700 PROCESSOR (USED ITEM)",
-      "sku": "CPU-USED-INTEL-CORE-I7-7700",
-      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i7-7700/",
-      "price_lkr": 20000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-06T170018.075.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 32870,
       "name": "MSI H610M – E PRO DDR5 MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-MSI-H610M-E-PRO-DDR5",
@@ -7810,21 +7780,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-2026-08-04T155417.626.png",
       "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 23085,
-      "name": "ASUS PRIME H510M – A MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-ASUS-PRIME-H510M-A",
-      "permalink": "https://pcbuilders.lk/used-asus-mb-used-asus-prime-h510m-a/",
-      "price_lkr": 20000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/p1.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 22723,
