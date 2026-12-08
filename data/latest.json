@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T04:29:19.324Z",
+  "scraped_at": "2026-12-08T04:31:39.836Z",
   "counts": {
     "products": 1127,
     "qty_known": 536,
@@ -8667,6 +8667,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67003,
+      "name": "R8 GWK2000 RGB 4 IN 1 GAMING COMBO (6 months warranty)",
+      "sku": "KB-NEW-R8-GW102-COPY",
+      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-gw102-copy/",
+      "price_lkr": 7000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/47dabf86-150a-4758-a200-e3003d9d29f8-640-500x625.png",
+      "categories": "Combo Kits"
+    },
+    {
       "id": 67000,
       "name": "R8 GW102 Gaming Keyboard (6 months warranty)",
       "sku": "KB-NEW-R8-GW102",
@@ -13495,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-27T131935.354.png",
       "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 41164,
-      "name": "Acer Nitro ED320QR 32&#8243; 1080P VA Curved 165Hz HDR 10 (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-ACER-NITRO-ED320QR-32-1080P-VA-CURVED-16",
-      "permalink": "https://pcbuilders.lk/acer-nitro-ed320qr/",
-      "price_lkr": 65900,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VNpYjyePjUru01UJ9dHL1X401yerf16iv2E4W1wq-500x600.webp",
-      "categories": "Monitors, Monitors &amp;amp; Display"
     },
     {
       "id": 41164,
