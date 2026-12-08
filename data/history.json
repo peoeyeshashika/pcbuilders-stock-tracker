@@ -3053,8 +3053,21 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T06:17:12.256Z",
+    "generated_at": "2026-12-08T06:19:19.752Z",
     "decreases": [
+      {
+        "id": 34807,
+        "name": "MSI GEFORCE RTX 5050 SHADOW 2X OC 8GB GDDR6X GRAPHICS CARD (3 YEARS WARRANTY)",
+        "sku": "GPU-NEW-MSI-RTX-5050-SHADOW-2X-OC-8GB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 157500,
+        "value": 157500,
+        "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png"
+      },
       {
         "id": 61120,
         "name": "ASUS P523 ROG GLADIUS III CORE ERGONOMIC GAMING MOUSE (3 YEARS WARRANTY)",
@@ -3110,14 +3123,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 46700,
+      "decrease_value": 204200,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -46700
+      "net_units": -5,
+      "net_value": -204200
     }
   }
 ]

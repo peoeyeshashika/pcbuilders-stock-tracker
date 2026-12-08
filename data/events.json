@@ -3966,5 +3966,21 @@
     "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-mh91-gaming-headset/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png",
     "categories": "Gaming Peripherals, Headsets"
+  },
+  {
+    "at": "2026-12-08T06:19:19.717Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 34807,
+    "name": "MSI GEFORCE RTX 5050 SHADOW 2X OC 8GB GDDR6X GRAPHICS CARD (3 YEARS WARRANTY)",
+    "sku": "GPU-NEW-MSI-RTX-5050-SHADOW-2X-OC-8GB",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 157500,
+    "value": 157500,
+    "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png",
+    "categories": "Graphics Cards, PC Components"
   }
 ]
