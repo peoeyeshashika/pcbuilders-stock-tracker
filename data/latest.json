@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T13:57:11.368Z",
+  "scraped_at": "2026-12-08T13:59:09.680Z",
   "counts": {
     "products": 1130,
     "qty_known": 531,
@@ -8,7 +8,7 @@
     "backorder": 558,
     "out_of_stock": 0,
     "sum_qty": 1241,
-    "total_value": 34318640
+    "total_value": 34311640
   },
   "products": [
     {
@@ -1323,8 +1323,8 @@
       "permalink": "https://pcbuilders.lk/auto-25/",
       "price_lkr": 65000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4104,21 +4104,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-14T143946.973.png",
-      "categories": "Action Figures"
-    },
-    {
-      "id": 55292,
-      "name": "NAMI ACTION FIGURE – 18cm",
-      "sku": "ACC-NEW-NAMI-ACTION-FIGURE&amp;#8212;18CM",
-      "permalink": "https://pcbuilders.lk/nami-action-figure-18cm/",
-      "price_lkr": 2000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-14T135024.110.png",
       "categories": "Action Figures"
     },
     {
@@ -7510,6 +7495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 25502,
+      "name": "GIGABYTE B560 ULTRA DURABLE MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-B560-ULTRA-DURABLE",
+      "permalink": "https://pcbuilders.lk/used-gigabyte-mb-used-b560-ultra-durable/",
+      "price_lkr": 30000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-18.png",
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 25495,
@@ -16965,5 +16965,5 @@
   "baseline": false,
   "previous_date": "2026-12-08 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

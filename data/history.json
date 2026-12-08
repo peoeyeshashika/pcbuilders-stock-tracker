@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T13:57:11.406Z",
+    "generated_at": "2026-12-08T13:59:09.717Z",
     "decreases": [
       {
         "id": 34807,
@@ -3067,6 +3067,19 @@
         "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png"
+      },
+      {
+        "id": 65527,
+        "name": "Corsair EX300U 1TB Type-C Portable Solid-State Storage Drive (Read/Write Up To 1,100MB/S) ( 3 YEARS WARRANTY )",
+        "sku": "ACC-NEW-CORSAIR-EX300U-1TB-TYPE-C-PORTABLE-SOLID-STAT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 65000,
+        "value": 65000,
+        "permalink": "https://pcbuilders.lk/auto-25/",
+        "categories": "Storage Enclosures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-12T114458.741.png"
       },
       {
         "id": 39176,
@@ -3384,14 +3397,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 22,
+      "decrease_items": 23,
       "increase_items": 3,
-      "decrease_units": 22,
+      "decrease_units": 23,
       "increase_units": 3,
-      "decrease_value": 506100,
+      "decrease_value": 571100,
       "increase_value": 120000,
-      "net_units": -19,
-      "net_value": -386100
+      "net_units": -20,
+      "net_value": -451100
     }
   }
 ]
