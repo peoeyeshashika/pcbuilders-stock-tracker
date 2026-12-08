@@ -3053,18 +3053,32 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T04:49:19.016Z",
-    "decreases": [],
+    "generated_at": "2026-12-08T04:53:25.351Z",
+    "decreases": [
+      {
+        "id": 26417,
+        "name": "FANTECH HG25 7.1 RGB GAMING HEADPHONE (6 MONTHS WARRANTY)",
+        "sku": "HS-NEW-FANTECH-HG25-7-1-RGB-GAMING-HEADPHONE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5500,
+        "value": 5500,
+        "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hg25-7-1-rgb-gaming-headphone/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image_1024__2_-removebg-preview.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 5500,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -5500
     }
   }
 ]
