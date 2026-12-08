@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T05:57:09.394Z",
+  "scraped_at": "2026-12-08T05:59:11.385Z",
   "counts": {
     "products": 1135,
     "qty_known": 536,
@@ -8667,6 +8667,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67039,
+      "name": "R8 keyboard – GT207 Keyboard White (6 months warranty)",
+      "sku": "KB-NEW-R8-KEYBOARD-GT207-KEYBOARD-WHITE",
+      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gt207-keyboard-copy/",
+      "price_lkr": 7500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-white-usb-wired-keyboard-500x625.png",
+      "categories": "Keyboards"
+    },
+    {
       "id": 67035,
       "name": "R8 keyboard – GT207 Keyboard (6 months warranty)",
       "sku": "KB-NEW-R8-KEYBOARD-GT207-KEYBOARD",
@@ -16495,21 +16510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19171,
-      "name": "CORSAIR HS65 SURROUND WIRED GAMING HEADSET-CARBON (1 YEAR WARRANTY)",
-      "sku": "HS-NEW-CORSAIR-HS65-SURROUND-WIRED-GAMING-HEADS",
-      "permalink": "https://pcbuilders.lk/corsair-hs65/",
-      "price_lkr": 30000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-21T232702.332.png",
-      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 19171,
