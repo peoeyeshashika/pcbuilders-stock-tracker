@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T15:31:22.424Z",
+    "generated_at": "2026-12-08T15:33:12.257Z",
     "decreases": [
       {
         "id": 34807,
@@ -3106,6 +3106,19 @@
         "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27-10-ips-1080p-240hz-9/",
         "categories": "Monitors, Monitors &amp;amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-68.png"
+      },
+      {
+        "id": 48443,
+        "name": "MSI Pro MP273 E14A 27 Inch 144Hz 1ms FHD IPS Productivity Monitors Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-PRO-MP273-E14A-27-INCH-144HZ-1MS-FHD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 47500,
+        "value": 47500,
+        "permalink": "https://pcbuilders.lk/msi-mon-new-msi-pro-mp273-e14a-27-inch-144hz-1ms-fhd/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T160029.959.png"
       },
       {
         "id": 18881,
@@ -3410,14 +3423,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 24,
+      "decrease_items": 25,
       "increase_items": 3,
-      "decrease_units": 24,
+      "decrease_units": 25,
       "increase_units": 3,
-      "decrease_value": 579600,
+      "decrease_value": 627100,
       "increase_value": 120000,
-      "net_units": -21,
-      "net_value": -459600
+      "net_units": -22,
+      "net_value": -507100
     }
   }
 ]
