@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T11:37:14.508Z",
+    "generated_at": "2026-12-08T11:39:19.337Z",
     "decreases": [
       {
         "id": 34807,
@@ -3184,6 +3184,19 @@
         "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hg25-7-1-rgb-gaming-headphone/",
         "categories": "Gaming Peripherals, Headsets",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image_1024__2_-removebg-preview.png"
+      },
+      {
+        "id": 35412,
+        "name": "FANTECH HQ53 FLASH Light Weight Gaming Headset (6 MONTHS WARRANTY)",
+        "sku": "HS-NEW-FANTECH-HQ53-FLASH-LIGHT-WEIGHT-GAMING-H",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-hq53-flash-light-weight-gaming-h/",
+        "categories": "Headsets, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-12.png"
       }
     ],
     "increases": [
@@ -3228,14 +3241,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 3,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 3,
-      "decrease_value": 426700,
+      "decrease_value": 430700,
       "increase_value": 120000,
-      "net_units": -7,
-      "net_value": -306700
+      "net_units": -8,
+      "net_value": -310700
     }
   }
 ]
