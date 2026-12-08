@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T08:31:25.450Z",
+    "generated_at": "2026-12-08T08:33:16.144Z",
     "decreases": [
       {
         "id": 34807,
@@ -3160,16 +3160,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image_1024__2_-removebg-preview.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 18888,
+        "name": "AMD RYZEN 7 7700 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-7700",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 79000,
+        "value": 79000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7700/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png"
+      }
+    ],
     "totals": {
       "decrease_items": 8,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 8,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 310700,
-      "increase_value": 0,
-      "net_units": -8,
-      "net_value": -310700
+      "increase_value": 79000,
+      "net_units": -7,
+      "net_value": -231700
     }
   }
 ]

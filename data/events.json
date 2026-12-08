@@ -4030,5 +4030,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-08T08:33:16.105Z",
+    "date": "2026-12-08",
+    "direction": "increase",
+    "id": 18888,
+    "name": "AMD RYZEN 7 7700 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-7-7700",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 79000,
+    "value": 79000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7700/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
