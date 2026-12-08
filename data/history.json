@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T12:49:10.720Z",
+    "generated_at": "2026-12-08T12:51:10.155Z",
     "decreases": [
       {
         "id": 34807,
@@ -3108,6 +3108,32 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png"
       },
       {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 34000,
+        "value": 34000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 20596,
+        "name": "SEAGATE BARRACUDA 1TB ST1000DM010 (3 YEARS WARRANTY)",
+        "sku": "GEN-NEW-SEAGATE-BARRACUDA-1TB-ST1000DM010",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 31000,
+        "value": 31000,
+        "permalink": "https://pcbuilders.lk/seagate-gen-new-seagate-barracuda-1tb-st1000dm010-1tb/",
+        "categories": "Hard Drives, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-09T022657.674.png"
+      },
+      {
         "id": 48231,
         "name": "Raidmax Infinita i800 ARGB Mid-Tower Gaming Case White",
         "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB-WHITE",
@@ -3145,6 +3171,32 @@
         "permalink": "https://pcbuilders.lk/asus-kb-new-asus-ra04-tuf-gaming-k1-rgb/",
         "categories": "Gaming Peripherals, Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png"
+      },
+      {
+        "id": 47687,
+        "name": "Gamdias Aura GP650 – 650 WATT Efficient Power Supply (2 YEARS WARRANTY)",
+        "sku": "PSU-NEW-GAMDIAS-AURA-GP650&amp;#8212;650-WATT-EFFICIENT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-aura-gp650-650-watt-efficient/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T113746.739.png"
+      },
+      {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
       },
       {
         "id": 19456,
@@ -3267,14 +3319,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 17,
       "increase_items": 3,
-      "decrease_units": 13,
+      "decrease_units": 17,
       "increase_units": 3,
-      "decrease_value": 435100,
+      "decrease_value": 526100,
       "increase_value": 120000,
-      "net_units": -10,
-      "net_value": -315100
+      "net_units": -14,
+      "net_value": -406100
     }
   }
 ]
