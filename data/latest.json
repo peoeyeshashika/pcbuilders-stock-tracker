@@ -1,14 +1,14 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T07:39:09.561Z",
+  "scraped_at": "2026-12-08T07:41:06.035Z",
   "counts": {
     "products": 1129,
-    "qty_known": 530,
+    "qty_known": 529,
     "qty_hidden": 41,
-    "backorder": 558,
+    "backorder": 559,
     "out_of_stock": 0,
-    "sum_qty": 1228,
-    "total_value": 33823840
+    "sum_qty": 1227,
+    "total_value": 33800340
   },
   "products": [
     {
@@ -7585,21 +7585,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/intel-core-i7-6700-processor-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 24333,
-      "name": "ANTEC C3 ARGB BLACK CASING ( 1YEARS WARRANTY)",
-      "sku": "CASE-NEW-ANTEC-C3-ARGB-BLACK",
-      "permalink": "https://pcbuilders.lk/antec-case-new-antec-c3-argb-black-black/",
-      "price_lkr": 23500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-04T125812.785.png",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 24294,
@@ -16510,6 +16495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-22T043346.658.png",
       "categories": "Case Fans, PC Components"
+    },
+    {
+      "id": 18898,
+      "name": "ANTEC ATOM B550 550W 80+ BRONZEPOWER SUPPLY (3 YEARS WARRANTY)",
+      "sku": "PSU-NEW-ANTEC-ATOM-B550-550W-80-BRONZEPOWER-SUPP",
+      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-atom-b550-550w-80-bronzepower-supp/",
+      "price_lkr": 16500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-11-18T123137.067.png",
+      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 18847,
