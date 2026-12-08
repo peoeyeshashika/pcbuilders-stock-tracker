@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T12:33:11.403Z",
+    "generated_at": "2026-12-08T12:35:08.046Z",
     "decreases": [
       {
         "id": 34807,
@@ -3199,6 +3199,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-12.png"
       },
       {
+        "id": 53295,
+        "name": "Arctic MX-7 (4g) (CN) Ultimate Performance Thermal Paste",
+        "sku": "GEN-NEW-ARCTIC-MX-7-4G-CN-ULTIMATE-PERFORMANCE-T",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 3500,
+        "value": 3500,
+        "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
+        "categories": "Thermal Paste, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png"
+      },
+      {
         "id": 19409,
         "name": "COMPUTER CABLE – DISPLAYPORT TO DISPLAYPORT 1.8M CABLE (6 MONTHS WARRANTY)",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;DISPLAYPORT-TO-DISPLAYP",
@@ -3254,14 +3267,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 3,
-      "decrease_value": 431600,
+      "decrease_value": 435100,
       "increase_value": 120000,
-      "net_units": -9,
-      "net_value": -311600
+      "net_units": -10,
+      "net_value": -315100
     }
   }
 ]
