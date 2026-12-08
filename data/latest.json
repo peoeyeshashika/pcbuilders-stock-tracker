@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T05:39:21.529Z",
+  "scraped_at": "2026-12-08T05:41:16.035Z",
   "counts": {
     "products": 1134,
     "qty_known": 536,
@@ -8667,6 +8667,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67035,
+      "name": "R8 keyboard – GT207 Keyboard (6 months warranty)",
+      "sku": "KB-NEW-R8-KEYBOARD-GT207-KEYBOARD",
+      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gt200-keyboard-copy/",
+      "price_lkr": 7500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/r8-gt200-full-size-wired-office-keyboard-with-wrist-rest-1-500x625.png",
+      "categories": "Keyboards"
+    },
+    {
       "id": 67030,
       "name": "R8 keyboard – GT200 Keyboard (6 months warranty)",
       "sku": "KB-NEW-R8-KEYBOARD-GT200-KEYBOARD",
@@ -13495,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 41833,
-      "name": "MSI MAG 274QPF X30MV 27&#8221; inch WQHD (2560 x 1440) Rapid VA with Mini-LED 300Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-MAG-274QPF-X30MV-27-INCH-WQHD-2560-X",
-      "permalink": "https://pcbuilders.lk/msi-mag-274qpf-2/",
-      "price_lkr": 170500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/8828.jpg",
-      "categories": "Monitors, Monitors &amp;amp; Display"
     },
     {
       "id": 41833,
