@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T09:09:12.823Z",
+  "scraped_at": "2026-12-08T09:11:23.083Z",
   "counts": {
     "products": 1135,
     "qty_known": 537,
@@ -15,7 +15,7 @@
       "id": 67075,
       "name": "R8 MOUSE – 1611 MOUSE (6 MONTHS WARRANTY)",
       "sku": "HS-NEW-R8-MOUSE-1611-MOUSE",
-      "permalink": "https://pcbuilders.lk/r8-hs-new-r8-headset-h06-wired-gaming-headset-copy/",
+      "permalink": "https://pcbuilders.lk/r8-hs-new-r8-mouse-1611-mouse/",
       "price_lkr": 800,
       "is_in_stock": true,
       "stock_text": "3 in stock",
@@ -24,7 +24,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x625.png",
-      "categories": "Headsets"
+      "categories": "Mouse"
     },
     {
       "id": 67071,
