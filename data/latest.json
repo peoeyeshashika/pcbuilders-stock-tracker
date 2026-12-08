@@ -1,14 +1,14 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T07:31:17.835Z",
+  "scraped_at": "2026-12-08T07:33:11.085Z",
   "counts": {
     "products": 1130,
-    "qty_known": 532,
+    "qty_known": 530,
     "qty_hidden": 41,
-    "backorder": 557,
+    "backorder": 559,
     "out_of_stock": 0,
-    "sum_qty": 1230,
-    "total_value": 33838240
+    "sum_qty": 1228,
+    "total_value": 33823840
   },
   "products": [
     {
@@ -2140,21 +2140,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T131750.577.png",
       "categories": "Power Banks"
-    },
-    {
-      "id": 62769,
-      "name": "UGREEN 2.5 Inch SATA HDD / SSD 5GBPS Hard Drive Enclosure – US221 – 30847 (1 Year Warranty)",
-      "sku": "ACC-NEW-UGREEN-2-5-INCH-SATA-HDD-SSD-5GBPS-HARD-DRIVE",
-      "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-2-5-inch-sata-hdd-ssd-5gbps-hard-drive/",
-      "price_lkr": 4400,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T110729.416.png",
-      "categories": "Storage Enclosures"
     },
     {
       "id": 62760,
@@ -7857,21 +7842,6 @@
       "categories": "CPU Contact Frames, CPU Cooling, PC Components"
     },
     {
-      "id": 21012,
-      "name": "256GB SATA SSD (USED ITEM)",
-      "sku": "SSD-USED-256GB",
-      "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
-      "price_lkr": 10000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
-      "categories": "PC Components, SATA SSD, Storage"
-    },
-    {
       "id": 20926,
       "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
       "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
@@ -13510,6 +13480,36 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/8732.jpg",
       "categories": "Monitor Arms, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 41581,
+      "name": "ANTEC VORTEX LUM 240 ARGB (3 YEARS WARRANTY)",
+      "sku": "COOL-NEW-ANTEC-VORTEX-LUM-240-ARGB",
+      "permalink": "https://pcbuilders.lk/antec-cool-new-antec-vortex-lum-240-argb/",
+      "price_lkr": 26500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/3C4TE5xgzTjprJJJl5LupBu6ucCAjQ6U0dv3SLJU-500x600.webp",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 41458,
+      "name": "AMD RYZEN 9 9950X3D PROCESSOR WITH BOX (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-AMD-RYZEN-9-9950X3D-BOX",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9950x3d-box/",
+      "price_lkr": 226000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2025-04-01T102800.049.png",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 41303,
