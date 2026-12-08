@@ -4014,5 +4014,21 @@
     "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
     "categories": "UPS, PC Components"
+  },
+  {
+    "at": "2026-12-08T08:25:24.894Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 18881,
+    "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-5600X",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 45000,
+    "value": 45000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
