@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T09:19:19.114Z",
+  "scraped_at": "2026-12-08T09:21:15.960Z",
   "counts": {
     "products": 1135,
     "qty_known": 537,
@@ -15012,6 +15012,21 @@
       "categories": "Hard Drives, Storage"
     },
     {
+      "id": 33075,
+      "name": "SEAGATE 6TB NAS IRONWOLF HARD DISK (3 YEARS WARRANTY)",
+      "sku": "GEN-NEW-SEAGATE-6TB-NAS-IRONWOLF-HARD-DISK",
+      "permalink": "https://pcbuilders.lk/seagate-gen-new-seagate-6tb-nas-ironwolf-hard-disk-6-tb/",
+      "price_lkr": 115000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-01T093000.433.png",
+      "categories": "Hard Drives, Storage"
+    },
+    {
       "id": 32929,
       "name": "MSI PRO Z790-P (WIFI) DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-NEW-MSI-PRO-Z790-P-WIFI-DDR5",
@@ -15325,21 +15340,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2025-04-01T102800.049.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 30433,
-      "name": "128GB SATA SSD (USED ITEM)",
-      "sku": "SSD-USED-128GB-2",
-      "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
-      "price_lkr": 7000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
-      "categories": "PC Components, SATA SSD, Storage"
     },
     {
       "id": 30407,
