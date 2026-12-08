@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T17:39:12.906Z",
+    "generated_at": "2026-12-08T17:41:14.113Z",
     "decreases": [
       {
         "id": 34807,
@@ -3223,6 +3223,19 @@
         "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
         "categories": "NVMe SSD, PC Components, Storage",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      },
+      {
+        "id": 61050,
+        "name": "FANTECH ATOM X83 MK612 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM-X83-MK612-MECHANICAL-GAMIN",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom-x83-mk612-mechanical-gamin/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mk612-official-500x625.png"
       },
       {
         "id": 26401,
@@ -3423,14 +3436,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 25,
+      "decrease_items": 26,
       "increase_items": 3,
-      "decrease_units": 25,
+      "decrease_units": 26,
       "increase_units": 3,
-      "decrease_value": 627100,
+      "decrease_value": 635600,
       "increase_value": 120000,
-      "net_units": -22,
-      "net_value": -507100
+      "net_units": -23,
+      "net_value": -515600
     }
   }
 ]
