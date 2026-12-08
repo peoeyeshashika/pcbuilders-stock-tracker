@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T13:47:11.562Z",
+    "generated_at": "2026-12-08T13:49:19.247Z",
     "decreases": [
       {
         "id": 34807,
@@ -3069,17 +3069,17 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png"
       },
       {
-        "id": 18890,
-        "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-        "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+        "id": 39176,
+        "name": "MSI MAG 255XF 24.5&#8242; Inch FHD 300Hz Rapid IPS 0.5ms AMD FreeSync Premium Gaming Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-MAG-255XF-24-5-INCH-FHD-300HZ-RAPID-",
         "from": 2,
         "to": 1,
         "delta": -1,
-        "price_lkr": 98000,
-        "value": 98000,
-        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
-        "categories": "AMD, PC Components, Processors",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp"
+        "price_lkr": 60500,
+        "value": 60500,
+        "permalink": "https://pcbuilders.lk/msi-mon-new-msi-mag-255xf-24-5-inch-fhd-300hz-rapid/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-24T160359.270.png"
       },
       {
         "id": 47907,
@@ -3388,10 +3388,10 @@
       "increase_items": 3,
       "decrease_units": 22,
       "increase_units": 3,
-      "decrease_value": 543600,
+      "decrease_value": 506100,
       "increase_value": 120000,
       "net_units": -19,
-      "net_value": -423600
+      "net_value": -386100
     }
   }
 ]
