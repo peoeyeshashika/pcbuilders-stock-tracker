@@ -3053,7 +3053,7 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T06:43:14.619Z",
+    "generated_at": "2026-12-08T06:45:23.648Z",
     "decreases": [
       {
         "id": 34807,
@@ -3067,6 +3067,19 @@
         "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T122652.278.png"
+      },
+      {
+        "id": 47907,
+        "name": "Lenovo Legion 27&#8243; 27-10 IPS 1080P 240Hz 99% SRGB – 68C5GAC4MY (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-LENOVO-LEGION-27-27-10-IPS-1080P-240HZ-9",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 55500,
+        "value": 55500,
+        "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27-10-ips-1080p-240hz-9/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-68.png"
       },
       {
         "id": 61120,
@@ -3108,6 +3121,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png"
       },
       {
+        "id": 39286,
+        "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 6000,
+        "value": 6000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
+        "categories": "UPS, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png"
+      },
+      {
         "id": 26417,
         "name": "FANTECH HG25 7.1 RGB GAMING HEADPHONE (6 MONTHS WARRANTY)",
         "sku": "HS-NEW-FANTECH-HG25-7-1-RGB-GAMING-HEADPHONE",
@@ -3123,14 +3149,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 204200,
+      "decrease_value": 265700,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -204200
+      "net_units": -7,
+      "net_value": -265700
     }
   }
 ]
