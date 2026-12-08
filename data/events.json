@@ -4286,5 +4286,53 @@
     "permalink": "https://pcbuilders.lk/marvel-figure-new-falcon-20cm/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png",
     "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-08T13:47:11.522Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 65781,
+    "name": "MARVEL THOR ODINSON (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-THOR-ODINSON-12-2CM",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-thor-odinson-12-2cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T131537.097.png",
+    "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-08T13:47:11.522Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 65778,
+    "name": "MARVEL IRON SPIDERMAN (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-IRON-SPIDERMAN-12-2CM",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-iron-spiderman-12-2cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T131202.069.png",
+    "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-08T13:47:11.522Z",
+    "date": "2026-12-08",
+    "direction": "decrease",
+    "id": 65775,
+    "name": "MARVEL THANOS (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-THANOS-12-2CM",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-thanos-12-2cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T130815.715.png",
+    "categories": "Action Figures"
   }
 ]
