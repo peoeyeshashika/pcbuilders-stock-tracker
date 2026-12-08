@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T07:29:07.270Z",
+  "scraped_at": "2026-12-08T07:31:17.835Z",
   "counts": {
-    "products": 1132,
+    "products": 1130,
     "qty_known": 532,
     "qty_hidden": 41,
-    "backorder": 559,
+    "backorder": 557,
     "out_of_stock": 0,
     "sum_qty": 1230,
     "total_value": 33838240
@@ -13510,36 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/8732.jpg",
       "categories": "Monitor Arms, Monitors &amp;amp; Display"
-    },
-    {
-      "id": 41581,
-      "name": "ANTEC VORTEX LUM 240 ARGB (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-ANTEC-VORTEX-LUM-240-ARGB",
-      "permalink": "https://pcbuilders.lk/antec-cool-new-antec-vortex-lum-240-argb/",
-      "price_lkr": 26500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/3C4TE5xgzTjprJJJl5LupBu6ucCAjQ6U0dv3SLJU-500x600.webp",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 41458,
-      "name": "AMD RYZEN 9 9950X3D PROCESSOR WITH BOX (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-9-9950X3D-BOX",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9950x3d-box/",
-      "price_lkr": 226000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2025-04-01T102800.049.png",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 41303,
