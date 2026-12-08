@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T04:17:23.118Z",
+  "scraped_at": "2026-12-08T04:19:22.127Z",
   "counts": {
-    "products": 1125,
+    "products": 1126,
     "qty_known": 536,
     "qty_hidden": 41,
-    "backorder": 548,
+    "backorder": 549,
     "out_of_stock": 0,
     "sum_qty": 1241,
     "total_value": 34698440
@@ -14994,6 +14994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2026-10-07T175953.194-500x472.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 32563,
+      "name": "GIGABYTE GEFORCE RTX 5090 WINDFORCE OC 32G GRAPHICS CARD (3 YEARS WARRANTY)",
+      "sku": "GPU-NEW-GIGABYTE-RTX-5090-WINDFORCE-OC-32G",
+      "permalink": "https://pcbuilders.lk/gigabyte-rtx-5090/",
+      "price_lkr": 2175000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-98.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
