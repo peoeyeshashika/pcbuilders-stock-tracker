@@ -3053,8 +3053,47 @@
   {
     "date": "2026-12-08",
     "compared_to": "2026-12-08 open",
-    "generated_at": "2026-12-08T06:11:18.171Z",
+    "generated_at": "2026-12-08T06:13:31.880Z",
     "decreases": [
+      {
+        "id": 61120,
+        "name": "ASUS P523 ROG GLADIUS III CORE ERGONOMIC GAMING MOUSE (3 YEARS WARRANTY)",
+        "sku": "MOU-NEW-ASUS-P523-ROG-GLADIUS-III-CORE-ERGONOMIC",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 17500,
+        "value": 17500,
+        "permalink": "https://pcbuilders.lk/asus-mou-new-asus-p523-rog-gladius-iii-core/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-17T172641.796.png"
+      },
+      {
+        "id": 61107,
+        "name": "ASUS RA04 TUF GAMING K1 RGB GAMING KEYBOARD (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-ASUS-RA04-TUF-GAMING-K1-RGB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 15500,
+        "value": 15500,
+        "permalink": "https://pcbuilders.lk/asus-kb-new-asus-ra04-tuf-gaming-k1-rgb/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png"
+      },
+      {
+        "id": 19456,
+        "name": "FANTECH ALTO MH91 GAMING HEADSET (6 MONTHS WARRNTY)",
+        "sku": "HS-NEW-FANTECH-ALTO-MH91-GAMING-HEADSET",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 8200,
+        "value": 8200,
+        "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-mh91-gaming-headset/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png"
+      },
       {
         "id": 26417,
         "name": "FANTECH HG25 7.1 RGB GAMING HEADPHONE (6 MONTHS WARRANTY)",
@@ -3071,14 +3110,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 5500,
+      "decrease_value": 46700,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -5500
+      "net_units": -4,
+      "net_value": -46700
     }
   }
 ]
