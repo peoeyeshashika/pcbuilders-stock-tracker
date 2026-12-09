@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T10:05:07.486Z",
+  "scraped_at": "2026-12-09T10:07:10.504Z",
   "counts": {
     "products": 1138,
-    "qty_known": 540,
-    "qty_hidden": 41,
+    "qty_known": 539,
+    "qty_hidden": 42,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1287,
-    "total_value": 34458190
+    "sum_qty": 1286,
+    "total_value": 34431690
   },
   "products": [
     {
@@ -5148,10 +5148,10 @@
       "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
       "price_lkr": 26500,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "in_stock_hidden",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp",
       "categories": "Motherboards, PC Components"
