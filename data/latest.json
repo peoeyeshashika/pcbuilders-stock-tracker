@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T12:21:13.329Z",
+  "scraped_at": "2026-12-09T12:23:09.440Z",
   "counts": {
     "products": 1144,
     "qty_known": 549,
@@ -8,7 +8,7 @@
     "backorder": 554,
     "out_of_stock": 0,
     "sum_qty": 1322,
-    "total_value": 35833190
+    "total_value": 35839190
   },
   "products": [
     {
@@ -7021,7 +7021,7 @@
       "name": "THERMALTAKE THE TOWER 600 MID-TOWER BLACK CASE",
       "sku": "CASE-NEW-THERMALTAKE-TOWER-600-MID-TOWER-BLACK-CA",
       "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-tower-600-mid-tower-black-ca-black/",
-      "price_lkr": 54000,
+      "price_lkr": 60000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
