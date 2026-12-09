@@ -3449,8 +3449,21 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T07:05:14.248Z",
+    "generated_at": "2026-12-09T07:07:11.766Z",
     "decreases": [
+      {
+        "id": 19001,
+        "name": "ASUS PROART PA278QV 27&#8242; INCH WQHD (2560X1440) IPS 75HZ 100% SRGB CALMAN VERIFIED PROFESSIONAL MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-ASUS-PROART-PA278QV-27-INCH-WQHD-2560X14",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 124000,
+        "value": 124000,
+        "permalink": "https://pcbuilders.lk/asus-mon-new-asus-proart-pa278qv-27-inch-wqhd-2560x14/",
+        "categories": "Monitors, Monitors &amp;amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-2023-07-28T004237.110.png"
+      },
       {
         "id": 52332,
         "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
@@ -3506,14 +3519,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 31900,
+      "decrease_value": 155900,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -31900
+      "net_units": -6,
+      "net_value": -155900
     }
   }
 ]
