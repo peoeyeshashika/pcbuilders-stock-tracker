@@ -4430,5 +4430,37 @@
     "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png",
     "categories": "Game Controllers, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-09T04:47:16.152Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 65775,
+    "name": "MARVEL THANOS (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-THANOS-12-2CM",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-thanos-12-2cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T130815.715.png",
+    "categories": "Action Figures"
+  },
+  {
+    "at": "2026-12-09T04:47:16.152Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 65756,
+    "name": "MARVEL WAR MACHINE (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-WAR-MACHINE-12-2CM",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-war-machine-12-2cm/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T123625.595.png",
+    "categories": "Action Figures"
   }
 ]
