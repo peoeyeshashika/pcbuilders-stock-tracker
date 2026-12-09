@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T07:41:09.374Z",
+    "generated_at": "2026-12-09T07:43:11.128Z",
     "decreases": [
       {
         "id": 19001,
@@ -3489,6 +3489,19 @@
         "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k200-black-black/",
         "categories": "Air Coolers, CPU Cooling, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x495.png"
+      },
+      {
+        "id": 62753,
+        "name": "UGREEN 1.5 Meter 8K 60hz HDMI Cable Male to Male HD175 45431 (1 Year Warranty)",
+        "sku": "CABLE-NEW-UGREEN-1-5-METER-8K-60HZ-HDMI-CABLE-MALE-TO-M",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 3550,
+        "value": 3550,
+        "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-1-5-meter-8k-60hz-hdmi-cable-male-to-m/",
+        "categories": "HDMI Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T100024.036.png"
       },
       {
         "id": 65775,
@@ -3532,14 +3545,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 160400,
+      "decrease_value": 163950,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -160400
+      "net_units": -8,
+      "net_value": -163950
     }
   }
 ]
