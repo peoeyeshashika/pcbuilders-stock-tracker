@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T08:11:13.665Z",
+  "scraped_at": "2026-12-09T08:13:09.272Z",
   "counts": {
     "products": 1127,
     "qty_known": 529,
     "qty_hidden": 41,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1226,
-    "total_value": 33971190
+    "sum_qty": 1227,
+    "total_value": 34060190
   },
   "products": [
     {
@@ -228,8 +228,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
       "price_lkr": 89000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,

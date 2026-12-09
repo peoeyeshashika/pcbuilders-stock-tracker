@@ -4574,5 +4574,21 @@
     "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-5-250k/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151739.124.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-09T08:13:09.272Z",
+    "date": "2026-12-09",
+    "direction": "increase",
+    "id": 66885,
+    "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
+    "from": 4,
+    "to": 5,
+    "delta": 1,
+    "price_lkr": 89000,
+    "value": 89000,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png",
+    "categories": "Motherboards"
   }
 ]
