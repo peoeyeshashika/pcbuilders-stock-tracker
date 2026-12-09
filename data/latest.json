@@ -1,11 +1,11 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T12:31:20.947Z",
+  "scraped_at": "2026-12-09T12:33:11.372Z",
   "counts": {
-    "products": 1144,
+    "products": 1143,
     "qty_known": 549,
     "qty_hidden": 41,
-    "backorder": 554,
+    "backorder": 553,
     "out_of_stock": 0,
     "sum_qty": 1322,
     "total_value": 35839190
@@ -9010,21 +9010,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-08-26T103532.378.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 66259,
-      "name": "FURGLE F-048A GAMING CHAIR – BLACK (6 MONTHS WARRANTY)",
-      "sku": "CHAIR-NEW-FURGLE-F048A-BLK",
-      "permalink": "https://pcbuilders.lk/furgle-f-048a-black/",
-      "price_lkr": 65000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/furgle-f048a-black.png",
-      "categories": "Gaming Chairs, Gaming &amp;amp; Desk Setup"
     },
     {
       "id": 66257,
