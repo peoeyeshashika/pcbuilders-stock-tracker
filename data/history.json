@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T08:09:13.480Z",
+    "generated_at": "2026-12-09T08:11:13.704Z",
     "decreases": [
       {
         "id": 19001,
@@ -3463,6 +3463,19 @@
         "permalink": "https://pcbuilders.lk/asus-mon-new-asus-proart-pa278qv-27-inch-wqhd-2560x14/",
         "categories": "Monitors, Monitors &amp;amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-2023-07-28T004237.110.png"
+      },
+      {
+        "id": 55847,
+        "name": "INTEL CORE ULTRA 5 250k PROCESSOR (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-INTEL-ULTRA-5-250K",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 80000,
+        "value": 80000,
+        "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-5-250k/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151739.124.png"
       },
       {
         "id": 52332,
@@ -3558,14 +3571,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 0,
-      "decrease_value": 172450,
+      "decrease_value": 252450,
       "increase_value": 0,
-      "net_units": -9,
-      "net_value": -172450
+      "net_units": -10,
+      "net_value": -252450
     }
   }
 ]

@@ -4558,5 +4558,21 @@
     "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
     "categories": "Keyboards, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-09T08:11:13.665Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 55847,
+    "name": "INTEL CORE ULTRA 5 250k PROCESSOR (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-INTEL-ULTRA-5-250K",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 80000,
+    "value": 80000,
+    "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-5-250k/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151739.124.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
