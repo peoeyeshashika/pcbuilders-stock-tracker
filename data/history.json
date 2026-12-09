@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T11:41:17.246Z",
+    "generated_at": "2026-12-09T11:43:12.706Z",
     "decreases": [
       {
         "id": 19001,
@@ -3634,17 +3634,30 @@
         "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png"
+      },
+      {
+        "id": 53295,
+        "name": "Arctic MX-7 (4g) (CN) Ultimate Performance Thermal Paste",
+        "sku": "GEN-NEW-ARCTIC-MX-7-4G-CN-ULTIMATE-PERFORMANCE-T",
+        "from": 4,
+        "to": 5,
+        "delta": 1,
+        "price_lkr": 3500,
+        "value": 3500,
+        "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
+        "categories": "Thermal Paste, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png"
       }
     ],
     "totals": {
       "decrease_items": 11,
-      "increase_items": 3,
+      "increase_items": 4,
       "decrease_units": 12,
-      "increase_units": 16,
+      "increase_units": 17,
       "decrease_value": 277950,
-      "increase_value": 517500,
-      "net_units": 4,
-      "net_value": 239550
+      "increase_value": 521000,
+      "net_units": 5,
+      "net_value": 243050
     }
   }
 ]
