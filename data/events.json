@@ -4670,5 +4670,37 @@
     "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png",
     "categories": "Gaming Peripherals, Mouse Mats"
+  },
+  {
+    "at": "2026-12-09T12:37:19.317Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 41453,
+    "name": "casing fans – 4 pro black – pwm ( REVERSE )",
+    "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-BLACK&amp;#8212;PWM-REVERSE",
+    "from": 16,
+    "to": 15,
+    "delta": -1,
+    "price_lkr": 1800,
+    "value": 1800,
+    "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png",
+    "categories": "Case Fans, PC Components"
+  },
+  {
+    "at": "2026-12-09T12:37:19.317Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 39733,
+    "name": "ANTEC VX310 ARGB GAMING CASE (1 YEARS WARRANTY)",
+    "sku": "CASE-NEW-ANTEC-VX310-ARGB-GAMING-CASE",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 12500,
+    "value": 12500,
+    "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png",
+    "categories": "PC Cases, PC Components"
   }
 ]

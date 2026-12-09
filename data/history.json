@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T12:35:15.624Z",
+    "generated_at": "2026-12-09T12:37:19.357Z",
     "decreases": [
       {
         "id": 19001,
@@ -3502,6 +3502,19 @@
         "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
         "categories": "PC Cases, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
+      },
+      {
+        "id": 39733,
+        "name": "ANTEC VX310 ARGB GAMING CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-ANTEC-VX310-ARGB-GAMING-CASE",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
       },
       {
         "id": 51651,
@@ -3595,6 +3608,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       },
       {
+        "id": 41453,
+        "name": "casing fans – 4 pro black – pwm ( REVERSE )",
+        "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-BLACK&amp;#8212;PWM-REVERSE",
+        "from": 16,
+        "to": 15,
+        "delta": -1,
+        "price_lkr": 1800,
+        "value": 1800,
+        "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
+        "categories": "Case Fans, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png"
+      },
+      {
         "id": 19409,
         "name": "COMPUTER CABLE – DISPLAYPORT TO DISPLAYPORT 1.8M CABLE (6 MONTHS WARRANTY)",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;DISPLAYPORT-TO-DISPLAYP",
@@ -3663,14 +3689,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 14,
       "increase_items": 4,
-      "decrease_units": 13,
+      "decrease_units": 15,
       "increase_units": 17,
-      "decrease_value": 280450,
+      "decrease_value": 294750,
       "increase_value": 521000,
-      "net_units": 4,
-      "net_value": 240550
+      "net_units": 2,
+      "net_value": 226250
     }
   }
 ]
