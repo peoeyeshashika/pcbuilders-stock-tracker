@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T10:01:18.453Z",
+    "generated_at": "2026-12-09T10:03:11.030Z",
     "decreases": [
       {
         "id": 19001,
@@ -3502,6 +3502,19 @@
         "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
         "categories": "Keyboards, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      },
+      {
+        "id": 31283,
+        "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+        "categories": "Laptop Coolers, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       },
       {
         "id": 48636,
@@ -3585,14 +3598,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 10,
       "increase_items": 1,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 1,
-      "decrease_value": 252450,
+      "decrease_value": 260950,
       "increase_value": 89000,
-      "net_units": -9,
-      "net_value": -163450
+      "net_units": -10,
+      "net_value": -171950
     }
   }
 ]

@@ -4590,5 +4590,21 @@
     "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png",
     "categories": "Motherboards"
+  },
+  {
+    "at": "2026-12-09T10:03:10.990Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 31283,
+    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+    "from": 10,
+    "to": 9,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
+    "categories": "Laptop Coolers, Laptops"
   }
 ]
