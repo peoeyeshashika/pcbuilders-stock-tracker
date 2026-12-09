@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T07:43:11.091Z",
+  "scraped_at": "2026-12-09T07:45:12.007Z",
   "counts": {
     "products": 1127,
     "qty_known": 529,
@@ -11971,9 +11971,9 @@
       "name": "ASUS ROG STRIX Z890-A GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-NEW-ASUS-ROG-STRIX-Z890-A-GAMING-WIFI",
       "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-z890-a-gaming-wifi/",
-      "price_lkr": 174000,
+      "price_lkr": 169000,
       "is_in_stock": true,
-      "stock_text": "",
+      "stock_text": "Available on backorder",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
@@ -16920,5 +16920,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
