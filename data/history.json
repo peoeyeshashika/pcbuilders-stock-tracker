@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T12:45:12.336Z",
+    "generated_at": "2026-12-09T12:47:10.217Z",
     "decreases": [
       {
         "id": 19001,
@@ -3517,6 +3517,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
       },
       {
+        "id": 66654,
+        "name": "ARCTIC P12 PRO REVERSE ARGB 120MM – 3 PACK (6 YEARS WARRANTY)",
+        "sku": "COOL-NEW-ARCTIC-P12-PRO-REVERSE-ARGB-120MM-3-PACK",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-reverse-argb-120mm-3-pack/",
+        "categories": "Case Fans",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-15-500x600.png"
+      },
+      {
         "id": 51651,
         "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
         "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
@@ -3541,6 +3554,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
         "categories": "Laptop Coolers, Laptops",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
+      },
+      {
+        "id": 66657,
+        "name": "ARCTIC P12 PRO REVERSE ARGB 120MM CASE FAN (6 YEARS WARRANTY)",
+        "sku": "COOL-NEW-ARCTIC-P12-PRO-REVERSE-ARGB-120MM-CASE-FAN",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-reverse-argb-120mm-case-fan/",
+        "categories": "Case Fans",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-16-500x600.png"
       },
       {
         "id": 48636,
@@ -3621,6 +3647,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png"
       },
       {
+        "id": 19116,
+        "name": "COOLMOON ARGB SPLITTER 5V 3 PIN 1 TO 4",
+        "sku": "ACC-NEW-COOLMOON-ARGB-SPLITTER-5V-3-PIN-1-TO-4",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 1600,
+        "value": 1600,
+        "permalink": "https://pcbuilders.lk/coolmoon-argb-splitter-5v/",
+        "categories": "Other Cables, Cables &amp;amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-34.png"
+      },
+      {
         "id": 19409,
         "name": "COMPUTER CABLE – DISPLAYPORT TO DISPLAYPORT 1.8M CABLE (6 MONTHS WARRANTY)",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;DISPLAYPORT-TO-DISPLAYP",
@@ -3632,6 +3671,19 @@
         "permalink": "https://pcbuilders.lk/computer-to-displayport-1/",
         "categories": "DisplayPort Cables, Cables &amp;amp; Adapters",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-28T051048.649.png"
+      },
+      {
+        "id": 27930,
+        "name": "C MOS BATTERY – COMPUTER",
+        "sku": "ACC-NEW-C-MOS-BATTERY&amp;#8212;COMPUTER",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 150,
+        "value": 150,
+        "permalink": "https://pcbuilders.lk/c/",
+        "categories": "",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-29-1.png"
       }
     ],
     "increases": [
@@ -3689,14 +3741,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 18,
       "increase_items": 4,
-      "decrease_units": 15,
+      "decrease_units": 19,
       "increase_units": 17,
-      "decrease_value": 294750,
+      "decrease_value": 313000,
       "increase_value": 521000,
-      "net_units": 2,
-      "net_value": 226250
+      "net_units": -2,
+      "net_value": 208000
     }
   }
 ]
