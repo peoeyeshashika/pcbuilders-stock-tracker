@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T15:57:05.805Z",
+    "generated_at": "2026-12-09T15:59:07.764Z",
     "decreases": [
       {
         "id": 19001,
@@ -3489,6 +3489,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png"
+      },
+      {
+        "id": 20826,
+        "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png"
       },
       {
         "id": 23738,
@@ -3741,14 +3754,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 19,
       "increase_items": 4,
-      "decrease_units": 19,
+      "decrease_units": 20,
       "increase_units": 17,
-      "decrease_value": 313000,
+      "decrease_value": 331000,
       "increase_value": 521000,
-      "net_units": -2,
-      "net_value": 208000
+      "net_units": -3,
+      "net_value": 190000
     }
   }
 ]
