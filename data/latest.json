@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T10:07:10.504Z",
+  "scraped_at": "2026-12-09T10:09:16.337Z",
   "counts": {
     "products": 1138,
-    "qty_known": 539,
-    "qty_hidden": 42,
-    "backorder": 557,
+    "qty_known": 541,
+    "qty_hidden": 41,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1286,
-    "total_value": 34431690
+    "sum_qty": 1302,
+    "total_value": 34996690
   },
   "products": [
     {
@@ -5148,10 +5148,10 @@
       "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
       "price_lkr": 26500,
       "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "in_stock_hidden",
+      "stock_text": "15 in stock",
+      "qty": 15,
+      "qty_known": true,
+      "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp",
       "categories": "Motherboards, PC Components"
@@ -6357,6 +6357,21 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
+      "id": 40150,
+      "name": "ASUS ROG STRIX B860-A GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASUS-ROG-STRIX-B860-A-GAMING-WIFI",
+      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-b860-a-gaming-wifi/",
+      "price_lkr": 127000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-b860-a-gaming-wifi-box-500.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 39918,
       "name": "Raidmax Infinita i803 ARGB Mid-Tower Gaming Case",
       "sku": "CASE-NEW-RAIDMAX-INFINITA-I803-ARGB",
@@ -6933,8 +6948,8 @@
       "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
       "price_lkr": 57500,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7818,8 +7833,8 @@
       "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
       "price_lkr": 17000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -13797,21 +13812,6 @@
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
-      "id": 40150,
-      "name": "ASUS ROG STRIX B860-A GAMING WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-ROG-STRIX-B860-A-GAMING-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-rog-strix-b860-a-gaming-wifi/",
-      "price_lkr": 127000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-b860-a-gaming-wifi-box-500.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 39913,
       "name": "Raidmax HURRIKAN H200 ARGB Mid-Tower Case",
       "sku": "CASE-NEW-RAIDMAX-HURRIKAN-H200-ARGB-MID-TOWER-CAS",
@@ -17085,5 +17085,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 2
 }

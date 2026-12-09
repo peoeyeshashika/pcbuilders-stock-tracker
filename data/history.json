@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T10:07:10.537Z",
+    "generated_at": "2026-12-09T10:09:16.379Z",
     "decreases": [
       {
         "id": 19001,
@@ -3489,6 +3489,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png"
+      },
+      {
+        "id": 23738,
+        "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
+        "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 17000,
+        "value": 17000,
+        "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
       },
       {
         "id": 51651,
@@ -3584,6 +3597,19 @@
     ],
     "increases": [
       {
+        "id": 48755,
+        "name": "ASUS PRIME A520M-K MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASUS-PRIME-A520M-K",
+        "from": 1,
+        "to": 15,
+        "delta": 14,
+        "price_lkr": 26500,
+        "value": 371000,
+        "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp"
+      },
+      {
         "id": 66885,
         "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
         "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
@@ -3595,17 +3621,30 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
         "categories": "Motherboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png"
+      },
+      {
+        "id": 34909,
+        "name": "ASUS B650M-AYW WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASUS-B650M-AYW-WIFI",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 57500,
+        "value": 57500,
+        "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png"
       }
     ],
     "totals": {
-      "decrease_items": 10,
-      "increase_items": 1,
-      "decrease_units": 11,
-      "increase_units": 1,
-      "decrease_value": 260950,
-      "increase_value": 89000,
-      "net_units": -10,
-      "net_value": -171950
+      "decrease_items": 11,
+      "increase_items": 3,
+      "decrease_units": 12,
+      "increase_units": 16,
+      "decrease_value": 277950,
+      "increase_value": 517500,
+      "net_units": 4,
+      "net_value": 239550
     }
   }
 ]

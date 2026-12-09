@@ -4606,5 +4606,37 @@
     "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
     "categories": "Laptop Coolers, Laptops"
+  },
+  {
+    "at": "2026-12-09T10:09:16.337Z",
+    "date": "2026-12-09",
+    "direction": "increase",
+    "id": 34909,
+    "name": "ASUS B650M-AYW WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASUS-B650M-AYW-WIFI",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 57500,
+    "value": 57500,
+    "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png",
+    "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-09T10:09:16.337Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 23738,
+    "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
+    "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 17000,
+    "value": 17000,
+    "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png",
+    "categories": "PC Cases, PC Components"
   }
 ]
