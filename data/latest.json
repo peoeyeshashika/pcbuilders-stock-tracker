@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T12:47:10.178Z",
+  "scraped_at": "2026-12-09T12:49:23.829Z",
   "counts": {
     "products": 1144,
     "qty_known": 548,
@@ -13512,6 +13512,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 44510,
+      "name": "Corsair ICUE 4000D RGB Airflow Mid-Tower ATX Case (2 Years Warranty)",
+      "sku": "CASE-NEW-CORSAIR-ICUE-4000D-RGB-AIRFLOW-MID-TOWER",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-4000d-rgb-airflow-mid-tower/",
+      "price_lkr": 48500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/5793.jpg",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 43680,
       "name": "CORSAIR PC DIY Precision Toolkit",
       "sku": "GEN-NEW-CORSAIR-PC-DIY-PRECISION-TOOLKIT",
@@ -14620,21 +14635,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-53.png",
       "categories": "Laptops, New Laptops"
-    },
-    {
-      "id": 35101,
-      "name": "THERMALTAKE THE TOWER 600 MID-TOWER BLACK CASE",
-      "sku": "CASE-NEW-THERMALTAKE-TOWER-600-MID-TOWER-BLACK-CA",
-      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-tower-600-mid-tower-black-ca-black/",
-      "price_lkr": 60000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/The_Tower_600_Hero_Black-removebg-preview-1.png",
-      "categories": "PC Components, PC Cases"
     },
     {
       "id": 35072,
@@ -17175,5 +17175,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 4
+  "live_changes_this_poll": 0
 }
