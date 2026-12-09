@@ -3449,17 +3449,17 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T06:51:16.049Z",
+    "generated_at": "2026-12-09T06:53:13.315Z",
     "decreases": [
       {
         "id": 52332,
         "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
         "sku": "GEN-NEW-FANTECH-ZENITH-PRO-WGP18-WIRELESS-GAME",
         "from": 5,
-        "to": 4,
-        "delta": -1,
+        "to": 3,
+        "delta": -2,
         "price_lkr": 13000,
-        "value": 13000,
+        "value": 26000,
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png"
@@ -3508,12 +3508,12 @@
     "totals": {
       "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 18900,
+      "decrease_value": 31900,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -18900
+      "net_units": -5,
+      "net_value": -31900
     }
   }
 ]
