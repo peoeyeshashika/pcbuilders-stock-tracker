@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T13:17:14.175Z",
+  "scraped_at": "2026-12-09T13:19:16.699Z",
   "counts": {
     "products": 1144,
-    "qty_known": 549,
+    "qty_known": 548,
     "qty_hidden": 41,
-    "backorder": 554,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1319,
-    "total_value": 35822390
+    "sum_qty": 1314,
+    "total_value": 35744140
   },
   "products": [
     {
@@ -678,8 +678,8 @@
       "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-reverse-argb-120mm-case-fan/",
       "price_lkr": 4500,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -693,8 +693,8 @@
       "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-reverse-argb-120mm-3-pack/",
       "price_lkr": 12000,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7017,21 +7017,6 @@
       "categories": "Chargers, Mobile, Mobile Accessories"
     },
     {
-      "id": 35101,
-      "name": "THERMALTAKE THE TOWER 600 MID-TOWER BLACK CASE",
-      "sku": "CASE-NEW-THERMALTAKE-TOWER-600-MID-TOWER-BLACK-CA",
-      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-tower-600-mid-tower-black-ca-black/",
-      "price_lkr": 60000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/The_Tower_600_Hero_Black-removebg-preview-1.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
       "id": 35069,
       "name": "AMD RYZEN 7 5700G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-7-5700G-2",
@@ -7533,8 +7518,8 @@
       "permalink": "https://pcbuilders.lk/c/",
       "price_lkr": 150,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8838,8 +8823,8 @@
       "permalink": "https://pcbuilders.lk/coolmoon-argb-splitter-5v/",
       "price_lkr": 1600,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -14637,6 +14622,21 @@
       "categories": "Laptops, New Laptops"
     },
     {
+      "id": 35101,
+      "name": "THERMALTAKE THE TOWER 600 MID-TOWER BLACK CASE",
+      "sku": "CASE-NEW-THERMALTAKE-TOWER-600-MID-TOWER-BLACK-CA",
+      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-tower-600-mid-tower-black-ca-black/",
+      "price_lkr": 60000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/The_Tower_600_Hero_Black-removebg-preview-1.png",
+      "categories": "PC Components, PC Cases"
+    },
+    {
       "id": 35072,
       "name": "AMD RYZEN 7 7700X (TRAY) PROCESSOR (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-7-7700X-2",
@@ -17175,5 +17175,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 4
 }
