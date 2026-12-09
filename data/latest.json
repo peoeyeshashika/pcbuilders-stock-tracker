@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T10:09:16.337Z",
+  "scraped_at": "2026-12-09T10:11:16.585Z",
   "counts": {
     "products": 1138,
     "qty_known": 541,
@@ -9327,21 +9327,6 @@
       "categories": "Gaming &amp;amp; Entertainment, Gaming Consoles"
     },
     {
-      "id": 64535,
-      "name": "ASUS TUF GAMING B850-PLUS WIFI DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-ASUS-TUF-B850-PLUS-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-asus-tuf-b850-plus-wifi/",
-      "price_lkr": 115000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x600.webp",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 64388,
       "name": "ASUS PROART PA248QFV 24.1&#8243; WUXGA IPS 100HZ PROFESSIONAL MONITOR (3 YEARS WARRANTY)",
       "sku": "MON-NEW-ASUS-PROART-PA248QFV-24-1-WUXGA",
@@ -12010,6 +11995,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T154550.111-Copy.png",
       "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 54120,
+      "name": "Corsair Vengeance RGB 64GB (2X32) DDR5 DRAM 6000MT/S Amd Expo Memory ( 10 YEARS WARRANTY )",
+      "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-64GB-2X32-DDR5-DRA-3",
+      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-64gb-2x32-ddr5-dra-3-64gb/",
+      "price_lkr": 375500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-07T142902.301.png",
+      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 54120,
@@ -17085,5 +17085,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 2
+  "live_changes_this_poll": 0
 }
