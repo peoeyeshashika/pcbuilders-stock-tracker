@@ -4542,5 +4542,21 @@
     "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-1-5-meter-8k-60hz-hdmi-cable-male-to-m/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T100024.036.png",
     "categories": "HDMI Cables"
+  },
+  {
+    "at": "2026-12-09T07:55:11.924Z",
+    "date": "2026-12-09",
+    "direction": "decrease",
+    "id": 51651,
+    "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+    "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+    "from": 7,
+    "to": 6,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
+    "categories": "Keyboards, Gaming Peripherals"
   }
 ]

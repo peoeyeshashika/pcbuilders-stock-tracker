@@ -1,14 +1,14 @@
 {
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T07:53:08.053Z",
+  "scraped_at": "2026-12-09T07:55:11.924Z",
   "counts": {
     "products": 1127,
     "qty_known": 529,
     "qty_hidden": 41,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1228,
-    "total_value": 34020690
+    "sum_qty": 1227,
+    "total_value": 34012190
   },
   "products": [
     {
@@ -4683,8 +4683,8 @@
       "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
       "price_lkr": 8500,
       "is_in_stock": true,
-      "stock_text": "7 in stock",
-      "qty": 7,
+      "stock_text": "6 in stock",
+      "qty": 6,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16920,5 +16920,5 @@
   "baseline": false,
   "previous_date": "2026-12-09 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

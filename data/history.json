@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T07:53:08.096Z",
+    "generated_at": "2026-12-09T07:55:11.969Z",
     "decreases": [
       {
         "id": 19001,
@@ -3476,6 +3476,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png"
+      },
+      {
+        "id": 51651,
+        "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
       },
       {
         "id": 48636,
@@ -3545,14 +3558,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 163950,
+      "decrease_value": 172450,
       "increase_value": 0,
-      "net_units": -8,
-      "net_value": -163950
+      "net_units": -9,
+      "net_value": -172450
     }
   }
 ]
