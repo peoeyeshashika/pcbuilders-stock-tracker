@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T16:07:08.052Z",
+    "generated_at": "2026-12-09T16:09:12.528Z",
     "decreases": [
       {
         "id": 19001,
@@ -3528,6 +3528,19 @@
         "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
         "categories": "PC Cases, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
+      },
+      {
+        "id": 21929,
+        "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
+        "categories": "Gaming Peripherals, Microphones",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png"
       },
       {
         "id": 66654,
@@ -3754,14 +3767,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 19,
+      "decrease_items": 20,
       "increase_items": 4,
-      "decrease_units": 20,
+      "decrease_units": 21,
       "increase_units": 17,
-      "decrease_value": 331000,
+      "decrease_value": 343500,
       "increase_value": 521000,
-      "net_units": -3,
-      "net_value": 190000
+      "net_units": -4,
+      "net_value": 177500
     }
   }
 ]
