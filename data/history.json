@@ -3449,7 +3449,7 @@
   {
     "date": "2026-12-09",
     "compared_to": "2026-12-09 open",
-    "generated_at": "2026-12-09T07:31:44.203Z",
+    "generated_at": "2026-12-09T07:33:14.059Z",
     "decreases": [
       {
         "id": 19001,
@@ -3476,6 +3476,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png"
+      },
+      {
+        "id": 48636,
+        "name": "Jungle Leopard K200 CPU Cooler BLACK (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-JUNGLE-LEOPARD-K200-BLACK",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k200-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x495.png"
       },
       {
         "id": 65775,
@@ -3519,14 +3532,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 155900,
+      "decrease_value": 160400,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -155900
+      "net_units": -7,
+      "net_value": -160400
     }
   }
 ]
