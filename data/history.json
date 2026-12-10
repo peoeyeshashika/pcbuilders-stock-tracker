@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T07:47:12.873Z",
+    "generated_at": "2026-12-10T08:01:49.088Z",
     "decreases": [
       {
         "id": 67047,
@@ -3810,7 +3810,7 @@
       },
       {
         "id": 47020,
-        "name": "KOORUI 25&#8243; G2511E 320Hz IPS FHD HDR400 GAMING MONITOR (3 YEARS WARRANTY)",
+        "name": "KOORUI 25″ G2511E 320Hz IPS FHD HDR400 GAMING MONITOR (3 YEARS WARRANTY)",
         "sku": "MON-NEW-KOORUI-25-G2511E-320HZ-IPS-FHD-HDR400",
         "from": 3,
         "to": 2,
@@ -3818,7 +3818,7 @@
         "price_lkr": 49000,
         "value": 49000,
         "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-25-g2511e-320hz-ips-fhd-hdr400/",
-        "categories": "Monitors, Monitors &amp;amp; Display",
+        "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T123200.431-500x466.png"
       },
       {
@@ -3833,6 +3833,19 @@
         "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-750w-gold/",
         "categories": "PC Components, Power Supplies",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
+      },
+      {
+        "id": 67054,
+        "name": "Jungle Leopard Pro Flow 360 SE LIQUID COOLER – BLACK (3 YEARS WARRANTY)",
+        "sku": "COOL-NEW-JUNGLE-LEOPARD-PRO-FLOW-360-SE-BLACK",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 32000,
+        "value": 32000,
+        "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-pro-flow-360-se-black-black/",
+        "categories": "Liquid Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71UyXAmp28L._SX522_-500x522.png"
       },
       {
         "id": 53364,
@@ -3966,7 +3979,7 @@
       },
       {
         "id": 55503,
-        "name": "VERBATIM 66630 Wired Keyboard &#038; Mouse Combo (3 years warranty)",
+        "name": "VERBATIM 66630 Wired Keyboard & Mouse Combo (3 years warranty)",
         "sku": "GEN-NEW-VERBATIM-66630-WIRED-COMBO",
         "from": 5,
         "to": 4,
@@ -3993,14 +4006,14 @@
       {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
-        "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
         "from": 4,
         "to": 3,
         "delta": -1,
         "price_lkr": 500,
         "value": 500,
         "permalink": "https://pcbuilders.lk/computer-4/",
-        "categories": "Power Cables, Cables &amp;amp; Adapters",
+        "categories": "Power Cables, Cables &amp; Adapters",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
@@ -4033,14 +4046,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 18,
       "increase_items": 2,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 2,
-      "decrease_value": 309100,
+      "decrease_value": 341100,
       "increase_value": 30500,
-      "net_units": -15,
-      "net_value": -278600
+      "net_units": -16,
+      "net_value": -310600
     }
   }
 ]
