@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T08:55:43.229Z",
+  "scraped_at": "2026-12-10T08:57:40.063Z",
   "counts": {
     "products": 1142,
-    "qty_known": 543,
+    "qty_known": 542,
     "qty_hidden": 41,
-    "backorder": 558,
+    "backorder": 559,
     "out_of_stock": 0,
-    "sum_qty": 1289,
-    "total_value": 35003140
+    "sum_qty": 1288,
+    "total_value": 34958140
   },
   "products": [
     {
@@ -8472,21 +8472,6 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
-      "id": 18881,
-      "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-5600X",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
-      "price_lkr": 45000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
       "id": 20688,
       "name": "THERMALTAKE PACIFIC C360 DDC HARD TUBE WATER COOLING (2 YEARS WARRANTY)",
       "sku": "COOL-NEW-THERMALTAKE-PACIFIC-C360-DDC-HARD-TUBE-W",
@@ -13509,6 +13494,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-24T110909.369.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 42380,
+      "name": "Gigabyte X870E AORUS MASTER Motherboard (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-GIGABYTE-X870E-AORUS-MASTER",
+      "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-x870e-aorus-master/",
+      "price_lkr": 255000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-23T124834.468.png",
       "categories": "Motherboards, PC Components"
     },
     {
