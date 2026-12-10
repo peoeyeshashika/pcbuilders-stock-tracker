@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T09:21:40.743Z",
+    "generated_at": "2026-12-10T09:23:39.676Z",
     "decreases": [
       {
         "id": 67047,
@@ -3822,6 +3822,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T123200.431-500x466.png"
       },
       {
+        "id": 48427,
+        "name": "MSI Pro MP243L E14 24.5″ Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-PRO-MP243L-E14-24-5-INCH-144HZ-1MS-F",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 35000,
+        "value": 35000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png"
+      },
+      {
         "id": 41811,
         "name": "Thermaltake Toughpower GT 750w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
         "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-750W",
@@ -3849,7 +3862,7 @@
       },
       {
         "id": 53364,
-        "name": "ASROCK A520M/ac D4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
         "sku": "MB-NEW-ASROCK-A520M-AC-D4",
         "from": 10,
         "to": 9,
@@ -4072,14 +4085,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 19,
+      "decrease_items": 20,
       "increase_items": 3,
-      "decrease_units": 19,
+      "decrease_units": 20,
       "increase_units": 3,
-      "decrease_value": 342000,
+      "decrease_value": 377000,
       "increase_value": 128500,
-      "net_units": -16,
-      "net_value": -213500
+      "net_units": -17,
+      "net_value": -248500
     }
   }
 ]
