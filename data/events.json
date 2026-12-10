@@ -5278,5 +5278,21 @@
     "permalink": "https://pcbuilders.lk/computer-to-displayport-1/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-28T051048.649.png",
     "categories": "DisplayPort Cables, Cables &amp; Adapters"
+  },
+  {
+    "at": "2026-12-10T08:59:40.598Z",
+    "date": "2026-12-10",
+    "direction": "increase",
+    "id": 18890,
+    "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 98000,
+    "value": 98000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
