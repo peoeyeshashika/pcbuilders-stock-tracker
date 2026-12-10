@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T04:37:11.877Z",
+  "scraped_at": "2026-12-10T04:39:13.417Z",
   "counts": {
     "products": 1145,
     "qty_known": 549,
@@ -12012,6 +12012,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 54843,
+      "name": "THERMALTAKE TR100 Mini Tower CASE",
+      "sku": "CASE-NEW-THERMALTAKE-TR100-MINI-TOWER-CASE",
+      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-tr100-mini-tower-case/",
+      "price_lkr": 34000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-02T164914.721.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 54826,
       "name": "Thermaltake The Tower 600 Mid-Tower Future Dusk Case",
       "sku": "CASE-NEW-THERMALTAKE-TOWER-600-MID-TOWER-FUTURE-D",
@@ -13495,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T112727.392.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
-    },
-    {
-      "id": 44520,
-      "name": "Corsair RS120 ARGB 120mm PWM Tripple Fan KIT (2 Years Warranty)",
-      "sku": "COOL-NEW-CORSAIR-RS120-ARGB-120MM-PWM-TRIPPLE-FAN",
-      "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-rs120-argb-120mm-pwm-tripple-fan/",
-      "price_lkr": 13000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/7152.jpg",
-      "categories": "Case Fans, PC Components"
     },
     {
       "id": 44510,
