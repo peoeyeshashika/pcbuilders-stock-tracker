@@ -4958,5 +4958,37 @@
     "permalink": "https://pcbuilders.lk/computer-4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
     "categories": "Power Cables, Cables &amp;amp; Adapters"
+  },
+  {
+    "at": "2026-12-10T05:55:16.790Z",
+    "date": "2026-12-10",
+    "direction": "increase",
+    "id": 21929,
+    "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 12500,
+    "value": 12500,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png",
+    "categories": "Gaming Peripherals, Microphones"
+  },
+  {
+    "at": "2026-12-10T05:55:16.790Z",
+    "date": "2026-12-10",
+    "direction": "increase",
+    "id": 20826,
+    "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
+    "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 18000,
+    "value": 18000,
+    "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png",
+    "categories": "Desktop RAM, Memory, PC Components"
   }
 ]
