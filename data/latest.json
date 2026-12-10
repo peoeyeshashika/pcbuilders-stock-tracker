@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:37:41.468Z",
+  "scraped_at": "2026-12-10T11:39:42.184Z",
   "counts": {
     "products": 1148,
     "qty_known": 549,
@@ -10512,6 +10512,36 @@
       "categories": "Gaming Peripherals, Headsets"
     },
     {
+      "id": 61204,
+      "name": "MEETION HP099 Premium RGB Backlit Gaming Headset (1 YEAR WARRANTY)",
+      "sku": "HS-NEW-MEETION-HP099-RGB-PREMIUM-HEADSET",
+      "permalink": "https://pcbuilders.lk/meetion-hp099-premium-rgb-backlit-gaming-headset-1-year-warranty/",
+      "price_lkr": 9950,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp099-genuine-transparent-500x625.png",
+      "categories": "Gaming Peripherals, Headsets"
+    },
+    {
+      "id": 61198,
+      "name": "MEETION HP020 RGB Backlit Stereo Gaming Headset (1 YEAR WARRANTY)",
+      "sku": "HS-NEW-MEETION-HP020-BACKLIT-GAMING-HEADSET",
+      "permalink": "https://pcbuilders.lk/meetion-hs-new-meetion-hp020-backlit-gaming-headset/",
+      "price_lkr": 4500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-3-500x625.webp",
+      "categories": "Gaming Peripherals, Headsets"
+    },
+    {
       "id": 61196,
       "name": "MEETION HP022 Noise-Cancelling RGB Wired Gaming Headset (1 YEAR WARRANTY)",
       "sku": "HS-NEW-MEETION-HP022-RGB-GAMING-HEADSET",
@@ -11470,21 +11500,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T112210.367.png",
       "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 55561,
-      "name": "ADDLINKA Spider S5 DDR5 6000MHZ Gaming Memory (5 YEARS WARRANTY)",
-      "sku": "RAM-NEW-ADDLINKA-SPIDER-S5-DDR5-6000MHZ-GAMING",
-      "permalink": "https://pcbuilders.lk/addlinka-ram-new-addlinka-spider-s5-ddr5-6000mhz-gaming/",
-      "price_lkr": 91000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T105744.425.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 55558,
@@ -13885,21 +13900,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-15T142608.219.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 40161,
-      "name": "Arctic Liquid Freezer III PRO 360 A-RGB white Cooler (6 YEARS WARRANTY)",
-      "sku": "COOL-NEW-ARCTIC-LIQUID-FREEZER-III-PRO-360-A-RGB&#8211;2",
-      "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-2-white/",
-      "price_lkr": 47000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-14T125137.143.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 39913,
