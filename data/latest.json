@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T13:19:37.947Z",
+  "scraped_at": "2026-12-10T13:21:40.023Z",
   "counts": {
     "products": 1146,
     "qty_known": 547,
@@ -11454,7 +11454,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T105744.425.png",
-      "categories": "Desktop RAM, PC Components, Memory"
+      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 55558,
@@ -13869,7 +13869,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-14T125137.143.png",
-      "categories": "Liquid Coolers, PC Components, CPU Cooling"
+      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 39913,
@@ -16764,7 +16764,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
-      "categories": "PC Components, Processors, AMD"
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 18847,
