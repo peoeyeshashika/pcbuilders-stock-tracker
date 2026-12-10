@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T12:39:36.370Z",
+  "scraped_at": "2026-12-10T12:41:40.552Z",
   "counts": {
-    "products": 1147,
-    "qty_known": 548,
+    "products": 1146,
+    "qty_known": 547,
     "qty_hidden": 41,
     "backorder": 558,
     "out_of_stock": 0,
-    "sum_qty": 1293,
-    "total_value": 36464640
+    "sum_qty": 1292,
+    "total_value": 36414640
   },
   "products": [
     {
@@ -385,21 +385,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/256gb_m.2_sata_walram_-_Copy__1_-removebg-preview.png",
       "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 66939,
-      "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (used item)",
-      "sku": "CPU-USED-AMD-RYZEN-5-5600GT-PROCESSOR-TARY",
-      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-5600gt-processor-tary/",
-      "price_lkr": 50000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 66909,
