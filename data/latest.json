@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:11:43.304Z",
+  "scraped_at": "2026-12-10T11:13:42.330Z",
   "counts": {
     "products": 1147,
     "qty_known": 548,
@@ -14,7 +14,7 @@
     {
       "id": 67243,
       "name": "ASUS PRIME H410M-A Motherboard (USED ITEM)",
-      "sku": "MB-USED-MSI-H410M-A-PRO-COPY",
+      "sku": "MB-USED-ASUS-PRIME-H410M-A",
       "permalink": "https://pcbuilders.lk/used-asus-mb-used-msi-h410m-a-pro-copy/",
       "price_lkr": 18000,
       "is_in_stock": true,
