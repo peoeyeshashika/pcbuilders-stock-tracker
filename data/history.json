@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T07:17:13.130Z",
+    "generated_at": "2026-12-10T07:23:23.455Z",
     "decreases": [
       {
         "id": 67047,
@@ -3822,6 +3822,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
       },
       {
+        "id": 53364,
+        "name": "ASROCK A520M/ac D4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
+      },
+      {
         "id": 52643,
         "name": "MSI PRO H610M-E DDR4 MOTHERBOARD (USED ITEM)",
         "sku": "MB-USED-MSI-PRO-H610M-E-DDR4",
@@ -3833,6 +3846,32 @@
         "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-pro-h610m-e-ddr4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40-1.png"
+      },
+      {
+        "id": 42972,
+        "name": "CORSAIR CX550 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-CX550-CERTIFIED",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 19500,
+        "value": 19500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx550-certified/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T164534.122.png"
+      },
+      {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
       },
       {
         "id": 39733,
@@ -3885,6 +3924,19 @@
         "permalink": "https://pcbuilders.lk/marvel-figure-new-black-panther-20cm-black/",
         "categories": "Action Figures",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png"
+      },
+      {
+        "id": 48636,
+        "name": "Jungle Leopard K200 CPU Cooler BLACK (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-JUNGLE-LEOPARD-K200-BLACK",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k200-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x495.png"
       },
       {
         "id": 55503,
@@ -3955,14 +4007,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 15,
       "increase_items": 2,
-      "decrease_units": 11,
+      "decrease_units": 15,
       "increase_units": 2,
-      "decrease_value": 207500,
+      "decrease_value": 271000,
       "increase_value": 30500,
-      "net_units": -9,
-      "net_value": -177000
+      "net_units": -13,
+      "net_value": -240500
     }
   }
 ]
