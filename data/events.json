@@ -5086,5 +5086,21 @@
     "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-mh91-gaming-headset/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png",
     "categories": "Gaming Peripherals, Headsets"
+  },
+  {
+    "at": "2026-12-10T06:19:34.021Z",
+    "date": "2026-12-10",
+    "direction": "decrease",
+    "id": 67047,
+    "name": "WD GREEN SN3000 NVME 1TB (3 YEARS WARRANTY)",
+    "sku": "SSD-NEW-WD-GREEN-SN3000-NVME-1TB",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 60000,
+    "value": 60000,
+    "permalink": "https://pcbuilders.lk/wd-ssd-new-wd-green-sn3000-nvme-1tb-1tb-green/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-3-500x625.png",
+    "categories": "NVMe SSD"
   }
 ]

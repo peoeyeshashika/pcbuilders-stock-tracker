@@ -3780,8 +3780,21 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T06:17:22.609Z",
+    "generated_at": "2026-12-10T06:19:34.090Z",
     "decreases": [
+      {
+        "id": 67047,
+        "name": "WD GREEN SN3000 NVME 1TB (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-WD-GREEN-SN3000-NVME-1TB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 60000,
+        "value": 60000,
+        "permalink": "https://pcbuilders.lk/wd-ssd-new-wd-green-sn3000-nvme-1tb-1tb-green/",
+        "categories": "NVMe SSD",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-3-500x625.png"
+      },
       {
         "id": 47020,
         "name": "KOORUI 25&#8243; G2511E 320Hz IPS FHD HDR400 GAMING MONITOR (3 YEARS WARRANTY)",
@@ -3916,14 +3929,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 2,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 2,
-      "decrease_value": 139500,
+      "decrease_value": 199500,
       "increase_value": 30500,
-      "net_units": -6,
-      "net_value": -109000
+      "net_units": -7,
+      "net_value": -169000
     }
   }
 ]
