@@ -1,31 +1,16 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:43:40.787Z",
+  "scraped_at": "2026-12-10T11:45:46.100Z",
   "counts": {
     "products": 1147,
-    "qty_known": 551,
+    "qty_known": 549,
     "qty_hidden": 41,
-    "backorder": 555,
+    "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1297,
-    "total_value": 36652640
+    "sum_qty": 1294,
+    "total_value": 36585640
   },
   "products": [
-    {
-      "id": 67260,
-      "name": "ARCTIC P12 PRO ARGB 140MM WHITE – 3 PACK  (6 YEARS WARRANTY)",
-      "sku": "COOL-NEW-ARCTIC-P12-PRO-ARGB-140MM-WHITE-3-PACK",
-      "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-argb-140mm-white-3-pack-white/",
-      "price_lkr": 10000,
-      "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-17-500x600.png",
-      "categories": "Case Fans"
-    },
     {
       "id": 67248,
       "name": "MSI RX 6600 XT MECH 2X 8GB OC GRAPHIC CARD (USED ITEM)",
@@ -6475,21 +6460,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4128-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 40161,
-      "name": "Arctic Liquid Freezer III PRO 360 A-RGB white Cooler (6 YEARS WARRANTY)",
-      "sku": "COOL-NEW-ARCTIC-LIQUID-FREEZER-III-PRO-360-A-RGB&#8211;2",
-      "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-2-white/",
-      "price_lkr": 47000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-14T125137.143.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 40150,
@@ -13512,6 +13482,36 @@
       "categories": "Case Fans, PC Components"
     },
     {
+      "id": 44510,
+      "name": "Corsair ICUE 4000D RGB Airflow Mid-Tower ATX Case (2 Years Warranty)",
+      "sku": "CASE-NEW-CORSAIR-ICUE-4000D-RGB-AIRFLOW-MID-TOWER",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-4000d-rgb-airflow-mid-tower/",
+      "price_lkr": 48500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/5793.jpg",
+      "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 43680,
+      "name": "CORSAIR PC DIY Precision Toolkit",
+      "sku": "GEN-NEW-CORSAIR-PC-DIY-PRECISION-TOOLKIT",
+      "permalink": "https://pcbuilders.lk/corsair/",
+      "price_lkr": 14500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/7098.jpg",
+      "categories": "Desk Accessories, Gaming &amp; Desk Setup"
+    },
+    {
       "id": 43575,
       "name": "PXN V10 PRO Racing Steering Wheel (1 YEAR WARRANTY)",
       "sku": "GEN-NEW-PXN-V10-PRO-DIRECT-DRIVE-RACING-WHEEL",
@@ -17220,5 +17220,5 @@
   "baseline": false,
   "previous_date": "2026-12-10 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
