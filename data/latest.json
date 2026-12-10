@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:23:41.338Z",
+  "scraped_at": "2026-12-10T11:25:41.959Z",
   "counts": {
     "products": 1147,
     "qty_known": 548,
@@ -13878,7 +13878,7 @@
       "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-2-white/",
       "price_lkr": 50000,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
