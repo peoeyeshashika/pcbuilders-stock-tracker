@@ -3780,18 +3780,32 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T03:19:11.011Z",
-    "decreases": [],
+    "generated_at": "2026-12-10T03:21:12.100Z",
+    "decreases": [
+      {
+        "id": 65749,
+        "name": "MARVEL black panther (20cm)",
+        "sku": "FIGURE-NEW-BLACK-PANTHER-20CM",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/marvel-figure-new-black-panther-20cm-black/",
+        "categories": "Action Figures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 5000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -5000
     }
   }
 ]
