@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T06:53:23.812Z",
+  "scraped_at": "2026-12-10T06:55:24.876Z",
   "counts": {
     "products": 1142,
     "qty_known": 546,
@@ -14604,7 +14604,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/The_Tower_600_Hero_Black-removebg-preview-1.png",
-      "categories": "PC Components, PC Cases"
+      "categories": "PC Cases, PC Components"
     },
     {
       "id": 35072,
