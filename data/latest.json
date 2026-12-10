@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T07:41:12.171Z",
+  "scraped_at": "2026-12-10T07:43:11.710Z",
   "counts": {
-    "products": 1142,
+    "products": 1143,
     "qty_known": 544,
     "qty_hidden": 41,
-    "backorder": 557,
+    "backorder": 558,
     "out_of_stock": 0,
     "sum_qty": 1293,
     "total_value": 35110040
@@ -15925,6 +15925,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-8-1.png",
       "categories": "Monitors, Monitors &amp;amp; Display"
+    },
+    {
+      "id": 22399,
+      "name": "MSI GEFORCE RTX 3050 VENTUS 2X E 6GB OC GRAPHICS CARD (3 YEARS WARRANTY)",
+      "sku": "GPU-NEW-MSI-RTX-3050-VENTUS-2X-E-6GB-OC",
+      "permalink": "https://pcbuilders.lk/msi-rtx-3050-6gb/",
+      "price_lkr": 126000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview123123.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 22392,
