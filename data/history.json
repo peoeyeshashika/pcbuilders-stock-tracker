@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T07:43:11.752Z",
+    "generated_at": "2026-12-10T07:45:15.005Z",
     "decreases": [
       {
         "id": 67047,
@@ -3794,6 +3794,19 @@
         "permalink": "https://pcbuilders.lk/wd-ssd-new-wd-green-sn3000-nvme-1tb-1tb-green/",
         "categories": "NVMe SSD",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-3-500x625.png"
+      },
+      {
+        "id": 66864,
+        "name": "INTEL CORE I5-13400 TRAY PROCESSOR (used item)",
+        "sku": "CPU-USED-INTEL-CORE-I5-13400-TRAY-PROCESSOR",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 50000,
+        "value": 50000,
+        "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-13400-tray-processor/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4712-removebg-preview.png"
       },
       {
         "id": 47020,
@@ -3833,19 +3846,6 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
-      },
-      {
-        "id": 52643,
-        "name": "MSI PRO H610M-E DDR4 MOTHERBOARD (USED ITEM)",
-        "sku": "MB-USED-MSI-PRO-H610M-E-DDR4",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 24000,
-        "value": 24000,
-        "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-pro-h610m-e-ddr4/",
-        "categories": "Motherboards, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40-1.png"
       },
       {
         "id": 42972,
@@ -4037,10 +4037,10 @@
       "increase_items": 2,
       "decrease_units": 17,
       "increase_units": 2,
-      "decrease_value": 283100,
+      "decrease_value": 309100,
       "increase_value": 30500,
       "net_units": -15,
-      "net_value": -252600
+      "net_value": -278600
     }
   }
 ]

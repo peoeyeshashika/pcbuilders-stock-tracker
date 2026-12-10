@@ -5230,5 +5230,21 @@
     "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x625.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2026-12-10T07:45:14.971Z",
+    "date": "2026-12-10",
+    "direction": "decrease",
+    "id": 66864,
+    "name": "INTEL CORE I5-13400 TRAY PROCESSOR (used item)",
+    "sku": "CPU-USED-INTEL-CORE-I5-13400-TRAY-PROCESSOR",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 50000,
+    "value": 50000,
+    "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-13400-tray-processor/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4712-removebg-preview.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
