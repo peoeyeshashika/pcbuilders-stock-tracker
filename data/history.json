@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T07:03:14.750Z",
+    "generated_at": "2026-12-10T07:05:21.811Z",
     "decreases": [
       {
         "id": 67047,
@@ -3900,6 +3900,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-16T121110.002.png"
       },
       {
+        "id": 19534,
+        "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+        "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -3942,14 +3955,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 2,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 2,
-      "decrease_value": 203500,
+      "decrease_value": 207500,
       "increase_value": 30500,
-      "net_units": -8,
-      "net_value": -173000
+      "net_units": -9,
+      "net_value": -177000
     }
   }
 ]

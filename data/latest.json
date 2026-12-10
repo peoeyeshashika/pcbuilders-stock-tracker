@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T07:03:14.709Z",
+  "scraped_at": "2026-12-10T07:05:21.774Z",
   "counts": {
-    "products": 1142,
+    "products": 1143,
     "qty_known": 546,
     "qty_hidden": 41,
-    "backorder": 555,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1302,
-    "total_value": 35349640
+    "sum_qty": 1301,
+    "total_value": 35345640
   },
   "products": [
     {
@@ -8298,8 +8298,8 @@
       "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
       "price_lkr": 4000,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -10495,6 +10495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp022-genuine-transparent-500x625.png",
       "categories": "Gaming Peripherals, Headsets"
+    },
+    {
+      "id": 61195,
+      "name": "MEETION C490 4-in-1 PC Gaming Kit Combo (1 YEAR WARRANTY)",
+      "sku": "COM-NEW-MEETION-C490-4-IN-1-GAMING-KIT",
+      "permalink": "https://pcbuilders.lk/meetion-c490-4-in-1-pc-gaming-kit-combo-1-year-warranty/",
+      "price_lkr": 7500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c490-meetion-official-500x625.png",
+      "categories": "Combo Kits, Gaming Peripherals"
     },
     {
       "id": 61195,
@@ -17145,5 +17160,5 @@
   "baseline": false,
   "previous_date": "2026-12-10 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
