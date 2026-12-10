@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T03:47:17.764Z",
+  "scraped_at": "2026-12-10T03:49:20.338Z",
   "counts": {
-    "products": 1144,
+    "products": 1145,
     "qty_known": 548,
     "qty_hidden": 41,
-    "backorder": 555,
+    "backorder": 556,
     "out_of_stock": 0,
     "sum_qty": 1310,
     "total_value": 35708140
@@ -14994,6 +14994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-25T124053.711.png",
+      "categories": "Chargers, Mobile, Mobile Accessories"
+    },
+    {
+      "id": 33979,
+      "name": "BASEUS PALM FAST CHARGER 1C 20W UK MOON WHITE (6 MONTHS WARRANTY)",
+      "sku": "GEN-NEW-BASEUS-PALM-FAST-CHARGER-1C-20W-UK-MOON-",
+      "permalink": "https://pcbuilders.lk/baseus-fast-charger-1c-white/",
+      "price_lkr": 4833,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-25T121401.394.png",
       "categories": "Chargers, Mobile, Mobile Accessories"
     },
     {
