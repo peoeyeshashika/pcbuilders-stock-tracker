@@ -1,16 +1,31 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:09:42.462Z",
+  "scraped_at": "2026-12-10T11:11:43.304Z",
   "counts": {
-    "products": 1144,
-    "qty_known": 545,
+    "products": 1147,
+    "qty_known": 548,
     "qty_hidden": 41,
     "backorder": 558,
     "out_of_stock": 0,
-    "sum_qty": 1290,
-    "total_value": 36363640
+    "sum_qty": 1293,
+    "total_value": 36457640
   },
   "products": [
+    {
+      "id": 67243,
+      "name": "ASUS PRIME H410M-A Motherboard (USED ITEM)",
+      "sku": "MB-USED-MSI-H410M-A-PRO-COPY",
+      "permalink": "https://pcbuilders.lk/used-asus-mb-used-msi-h410m-a-pro-copy/",
+      "price_lkr": 18000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/fdwqqrqbudbtutbt_setting_xxx_0_90_end_800-1-500x625.png",
+      "categories": "Motherboards, PC Components"
+    },
     {
       "id": 67230,
       "name": "ASUS Dual GeForce RTX 5060 TI 16GB GDDR7 OC Graphics Card (3 YEARS WARRANTY)",
@@ -40,6 +55,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x625.png",
       "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 67193,
+      "name": "EVGA GTX 1070 GAMING 8GB GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-EVGA-GTX-1070-GAMING-8GB",
+      "permalink": "https://pcbuilders.lk/used-evga-gtx-1070-8gb/",
+      "price_lkr": 48000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1470247240_IMG_664681.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 67167,
@@ -7975,6 +8005,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/1878-20210401065634-156284046110-500x600.png",
       "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 22442,
+      "name": "INTEL CORE I5 – 10400F PROCESSOR TRAY (USED ITEM)",
+      "sku": "CPU-USED-INTEL-CORE-I5-10400F",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-10400f/",
+      "price_lkr": 28000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-24T094718.318-300x300.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 22199,
