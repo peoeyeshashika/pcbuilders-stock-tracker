@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T08:15:39.966Z",
+    "generated_at": "2026-12-10T08:17:41.917Z",
     "decreases": [
       {
         "id": 67047,
@@ -4004,6 +4004,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
       },
       {
+        "id": 19409,
+        "name": "COMPUTER CABLE – DISPLAYPORT TO DISPLAYPORT 1.8M CABLE (6 MONTHS WARRANTY)",
+        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;DISPLAYPORT-TO-DISPLAYP",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 900,
+        "value": 900,
+        "permalink": "https://pcbuilders.lk/computer-to-displayport-1/",
+        "categories": "DisplayPort Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-28T051048.649.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
@@ -4046,14 +4059,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 19,
       "increase_items": 2,
-      "decrease_units": 18,
+      "decrease_units": 19,
       "increase_units": 2,
-      "decrease_value": 341100,
+      "decrease_value": 342000,
       "increase_value": 30500,
-      "net_units": -16,
-      "net_value": -310600
+      "net_units": -17,
+      "net_value": -311500
     }
   }
 ]
