@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T07:35:23.441Z",
+  "scraped_at": "2026-12-10T07:37:21.066Z",
   "counts": {
     "products": 1142,
     "qty_known": 544,
     "qty_hidden": 41,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1294,
-    "total_value": 35116540
+    "sum_qty": 1293,
+    "total_value": 35110040
   },
   "products": [
     {
@@ -453,8 +453,8 @@
       "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
       "price_lkr": 6500,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -17145,5 +17145,5 @@
   "baseline": false,
   "previous_date": "2026-12-10 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

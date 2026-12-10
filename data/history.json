@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T07:35:23.483Z",
+    "generated_at": "2026-12-10T07:37:21.132Z",
     "decreases": [
       {
         "id": 67047,
@@ -3913,6 +3913,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png"
       },
       {
+        "id": 66835,
+        "name": "FANTECH ATOM63 MK874V2 YORU Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM63-MK874V2-YORU-EDITION-MECHANICA",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 6500,
+        "value": 6500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x625.png"
+      },
+      {
         "id": 66285,
         "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
         "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
@@ -4020,14 +4033,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 16,
+      "decrease_items": 17,
       "increase_items": 2,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 2,
-      "decrease_value": 276600,
+      "decrease_value": 283100,
       "increase_value": 30500,
-      "net_units": -14,
-      "net_value": -246100
+      "net_units": -15,
+      "net_value": -252600
     }
   }
 ]
