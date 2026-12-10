@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T03:39:17.006Z",
+    "generated_at": "2026-12-10T03:41:15.008Z",
     "decreases": [
       {
         "id": 65749,
@@ -3794,18 +3794,31 @@
         "permalink": "https://pcbuilders.lk/marvel-figure-new-black-panther-20cm-black/",
         "categories": "Action Figures",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png"
+      },
+      {
+        "id": 24694,
+        "name": "COMPUTER CABLE – POWER CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/computer-4/",
+        "categories": "Power Cables, Cables &amp;amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 5000,
+      "decrease_value": 5500,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -5000
+      "net_units": -2,
+      "net_value": -5500
     }
   }
 ]
