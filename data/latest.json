@@ -1,16 +1,31 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T04:47:13.634Z",
+  "scraped_at": "2026-12-10T04:49:17.800Z",
   "counts": {
     "products": 1145,
-    "qty_known": 548,
+    "qty_known": 549,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1306,
-    "total_value": 35401140
+    "sum_qty": 1311,
+    "total_value": 35796140
   },
   "products": [
+    {
+      "id": 67197,
+      "name": "ASROCK B850 PRO-A WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASROCK-B850-PRO-A-WIFI",
+      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b850-pro-a-wifi/",
+      "price_lkr": 79000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x625.png",
+      "categories": "Motherboards, PC Components"
+    },
     {
       "id": 67167,
       "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – WHITE",
@@ -13495,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/7152.jpg",
       "categories": "Case Fans, PC Components"
-    },
-    {
-      "id": 44510,
-      "name": "Corsair ICUE 4000D RGB Airflow Mid-Tower ATX Case (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-ICUE-4000D-RGB-AIRFLOW-MID-TOWER",
-      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-4000d-rgb-airflow-mid-tower/",
-      "price_lkr": 48500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/5793.jpg",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 44510,
