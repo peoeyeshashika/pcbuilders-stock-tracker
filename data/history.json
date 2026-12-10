@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T06:31:32.154Z",
+    "generated_at": "2026-12-10T06:33:20.734Z",
     "decreases": [
       {
         "id": 67047,
@@ -3887,6 +3887,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png"
       },
       {
+        "id": 55503,
+        "name": "VERBATIM 66630 Wired Keyboard &#038; Mouse Combo (3 years warranty)",
+        "sku": "GEN-NEW-VERBATIM-66630-WIRED-COMBO",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/verbatim-66630/",
+        "categories": "Combo Kits, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-16T121110.002.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
@@ -3929,14 +3942,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 10,
       "increase_items": 2,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 2,
-      "decrease_value": 199500,
+      "decrease_value": 203500,
       "increase_value": 30500,
-      "net_units": -7,
-      "net_value": -169000
+      "net_units": -8,
+      "net_value": -173000
     }
   }
 ]

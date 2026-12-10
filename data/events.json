@@ -5102,5 +5102,21 @@
     "permalink": "https://pcbuilders.lk/wd-ssd-new-wd-green-sn3000-nvme-1tb-1tb-green/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-3-500x625.png",
     "categories": "NVMe SSD"
+  },
+  {
+    "at": "2026-12-10T06:33:20.669Z",
+    "date": "2026-12-10",
+    "direction": "decrease",
+    "id": 55503,
+    "name": "VERBATIM 66630 Wired Keyboard &#038; Mouse Combo (3 years warranty)",
+    "sku": "GEN-NEW-VERBATIM-66630-WIRED-COMBO",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/verbatim-66630/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-16T121110.002.png",
+    "categories": "Combo Kits, Gaming Peripherals"
   }
 ]
