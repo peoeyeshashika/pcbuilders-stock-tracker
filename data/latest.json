@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:45:46.100Z",
+  "scraped_at": "2026-12-10T11:47:37.833Z",
   "counts": {
     "products": 1147,
-    "qty_known": 549,
+    "qty_known": 548,
     "qty_hidden": 41,
-    "backorder": 557,
+    "backorder": 558,
     "out_of_stock": 0,
-    "sum_qty": 1294,
-    "total_value": 36585640
+    "sum_qty": 1293,
+    "total_value": 36464640
   },
   "products": [
     {
@@ -46,7 +46,7 @@
       "name": "ASUS Dual GeForce RTX 5060 TI 16GB GDDR7 OC Graphics Card (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-ASUS-DUAL-GEFORCE-RTX-5060-TI-16GB-GDDR7-OC",
       "permalink": "https://pcbuilders.lk/asus-rtx-5060-ti-16gb/",
-      "price_lkr": 390000,
+      "price_lkr": 380000,
       "is_in_stock": true,
       "stock_text": "3 in stock",
       "qty": 3,
@@ -3685,21 +3685,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-20T131326.716.png",
       "categories": "Case Fans, PC Components"
-    },
-    {
-      "id": 55561,
-      "name": "ADDLINKA Spider S5 DDR5 6000MHZ Gaming Memory (5 YEARS WARRANTY)",
-      "sku": "RAM-NEW-ADDLINKA-SPIDER-S5-DDR5-6000MHZ-GAMING",
-      "permalink": "https://pcbuilders.lk/addlinka-ram-new-addlinka-spider-s5-ddr5-6000mhz-gaming/",
-      "price_lkr": 91000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T105744.425.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 55508,
@@ -11470,6 +11455,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T112210.367.png",
       "categories": "NVMe SSD, PC Components, Storage"
+    },
+    {
+      "id": 55561,
+      "name": "ADDLINKA Spider S5 DDR5 6000MHZ Gaming Memory (5 YEARS WARRANTY)",
+      "sku": "RAM-NEW-ADDLINKA-SPIDER-S5-DDR5-6000MHZ-GAMING",
+      "permalink": "https://pcbuilders.lk/addlinka-ram-new-addlinka-spider-s5-ddr5-6000mhz-gaming/",
+      "price_lkr": 91000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T105744.425.png",
+      "categories": "Desktop RAM, PC Components, Memory"
     },
     {
       "id": 55558,
