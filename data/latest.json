@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:35:44.475Z",
+  "scraped_at": "2026-12-10T11:37:41.468Z",
   "counts": {
     "products": 1148,
     "qty_known": 549,
@@ -11478,7 +11478,7 @@
       "permalink": "https://pcbuilders.lk/addlinka-ram-new-addlinka-spider-s5-ddr5-6000mhz-gaming/",
       "price_lkr": 91000,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
