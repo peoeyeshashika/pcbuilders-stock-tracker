@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T08:53:38.279Z",
+  "scraped_at": "2026-12-10T08:55:43.229Z",
   "counts": {
     "products": 1142,
     "qty_known": 543,
@@ -13512,21 +13512,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 42380,
-      "name": "Gigabyte X870E AORUS MASTER Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-GIGABYTE-X870E-AORUS-MASTER",
-      "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-x870e-aorus-master/",
-      "price_lkr": 255000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-23T124834.468.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 42334,
       "name": "MSI H810M B DDR5 Motherboard (3 YEARS WARRANTY)",
       "sku": "MB-NEW-MSI-H810M-B-DDR5",
@@ -16690,6 +16675,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-11-18T123137.067.png",
       "categories": "PC Components, Power Supplies"
+    },
+    {
+      "id": 18881,
+      "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-AMD-RYZEN-5-5600X",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
+      "price_lkr": 45000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 18880,
