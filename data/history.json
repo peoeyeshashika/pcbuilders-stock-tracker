@@ -3780,7 +3780,7 @@
   {
     "date": "2026-12-10",
     "compared_to": "2026-12-10 open",
-    "generated_at": "2026-12-10T10:03:45.765Z",
+    "generated_at": "2026-12-10T10:05:42.518Z",
     "decreases": [
       {
         "id": 67047,
@@ -3939,6 +3939,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png"
       },
       {
+        "id": 67167,
+        "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – WHITE",
+        "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-24-PIN-GPU-EXTENSION-ARGB-CA-2",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 7200,
+        "value": 7200,
+        "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-24-pin-gpu-extension-argb-ca-2-black/",
+        "categories": "Extension Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1-50-425x425-1.png"
+      },
+      {
         "id": 66835,
         "name": "FANTECH ATOM63 MK874V2 YORU Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
         "sku": "KB-NEW-FANTECH-ATOM63-MK874V2-YORU-EDITION-MECHANICA",
@@ -3963,6 +3976,19 @@
         "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
         "categories": "Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
+      },
+      {
+        "id": 67158,
+        "name": "Snowman A40 Dual 8-Pin (6+2) GPU Extension ARGB Cable – WHITE",
+        "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-8-PIN-6-2-GPU-EXTENSION-ARGB-2",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5300,
+        "value": 5300,
+        "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-8-pin-6-2-gpu-extension-argb-2-white/",
+        "categories": "Extension Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/a14e3968-b2a9-474d-94a4-8676396cc6ec-500x625.png"
       },
       {
         "id": 65749,
@@ -4085,14 +4111,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 20,
+      "decrease_items": 22,
       "increase_items": 3,
-      "decrease_units": 20,
+      "decrease_units": 22,
       "increase_units": 3,
-      "decrease_value": 377000,
+      "decrease_value": 389500,
       "increase_value": 128500,
-      "net_units": -17,
-      "net_value": -248500
+      "net_units": -19,
+      "net_value": -261000
     }
   }
 ]

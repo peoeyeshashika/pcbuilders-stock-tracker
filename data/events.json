@@ -5310,5 +5310,37 @@
     "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-10T10:05:42.491Z",
+    "date": "2026-12-10",
+    "direction": "decrease",
+    "id": 67167,
+    "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – WHITE",
+    "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-24-PIN-GPU-EXTENSION-ARGB-CA-2",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 7200,
+    "value": 7200,
+    "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-24-pin-gpu-extension-argb-ca-2-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1-50-425x425-1.png",
+    "categories": "Extension Cables"
+  },
+  {
+    "at": "2026-12-10T10:05:42.491Z",
+    "date": "2026-12-10",
+    "direction": "decrease",
+    "id": 67158,
+    "name": "Snowman A40 Dual 8-Pin (6+2) GPU Extension ARGB Cable – WHITE",
+    "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-8-PIN-6-2-GPU-EXTENSION-ARGB-2",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 5300,
+    "value": 5300,
+    "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-8-pin-6-2-gpu-extension-argb-2-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/a14e3968-b2a9-474d-94a4-8676396cc6ec-500x625.png",
+    "categories": "Extension Cables"
   }
 ]
