@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:25:41.959Z",
+  "scraped_at": "2026-12-10T11:27:40.459Z",
   "counts": {
     "products": 1147,
     "qty_known": 548,
@@ -13876,9 +13876,9 @@
       "name": "Arctic Liquid Freezer III PRO 360 A-RGB white Cooler (6 YEARS WARRANTY)",
       "sku": "COOL-NEW-ARCTIC-LIQUID-FREEZER-III-PRO-360-A-RGB&#8211;2",
       "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-2-white/",
-      "price_lkr": 50000,
+      "price_lkr": 47000,
       "is_in_stock": true,
-      "stock_text": "",
+      "stock_text": "Available on backorder",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
