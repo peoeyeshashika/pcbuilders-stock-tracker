@@ -1,14 +1,14 @@
 {
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T10:55:40.758Z",
+  "scraped_at": "2026-12-10T10:57:38.693Z",
   "counts": {
-    "products": 1143,
-    "qty_known": 544,
+    "products": 1144,
+    "qty_known": 545,
     "qty_hidden": 41,
     "backorder": 558,
     "out_of_stock": 0,
-    "sum_qty": 1289,
-    "total_value": 36320640
+    "sum_qty": 1290,
+    "total_value": 36363640
   },
   "products": [
     {
@@ -6009,6 +6009,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-05-26T115207.621.png",
+      "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 43111,
+      "name": "Jungle Leopard Pro Flow 360 LIQUID COOLER – BLACK (3 YEARS WARRANTY)",
+      "sku": "COOL-NEW-JUNGLE-LEOPARD-PRO-FLOW-360&#8212;BLACK",
+      "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-pro-flow-360-black-black/",
+      "price_lkr": 43000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-05-26T120524.854.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
