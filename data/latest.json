@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T04:57:42.220Z",
+  "scraped_at": "2026-12-11T04:59:39.232Z",
   "counts": {
     "products": 1146,
-    "qty_known": 548,
+    "qty_known": 549,
     "qty_hidden": 41,
-    "backorder": 557,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1290,
-    "total_value": 36626840
+    "sum_qty": 1291,
+    "total_value": 36682840
   },
   "products": [
     {
@@ -2155,6 +2155,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/rog_thor_1200w-500x500.png",
       "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 64380,
+      "name": "ASUS TUF GAMING GT502 BLACK DUAL CHAMBER MID-TOWER CASE (1 YEAR WARRANTY)",
+      "sku": "CASE-NEW-ASUS-TUF-GT502-BLACK-MID-TOWER",
+      "permalink": "https://pcbuilders.lk/asus-tuf-gaming-gt502-black-dual-chamber-mid-tower-case-1-year-warranty/",
+      "price_lkr": 56000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/gt502_black-500x500.png",
+      "categories": "PC Cases, PC Components"
     },
     {
       "id": 64265,
@@ -9445,21 +9460,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/tuf_h3-500x500.png",
       "categories": "Headsets, Gaming Peripherals"
-    },
-    {
-      "id": 64380,
-      "name": "ASUS TUF GAMING GT502 BLACK DUAL CHAMBER MID-TOWER CASE (1 YEAR WARRANTY)",
-      "sku": "CASE-NEW-ASUS-TUF-GT502-BLACK-MID-TOWER",
-      "permalink": "https://pcbuilders.lk/asus-tuf-gaming-gt502-black-dual-chamber-mid-tower-case-1-year-warranty/",
-      "price_lkr": 56000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/gt502_black-500x500.png",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 64366,
