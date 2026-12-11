@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T11:25:40.949Z",
+    "generated_at": "2026-12-11T11:27:42.973Z",
     "decreases": [
       {
         "id": 40588,
@@ -4320,6 +4320,19 @@
         "permalink": "https://pcbuilders.lk/r8-hs-new-r8-mouse-1611-mouse/",
         "categories": "Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x625.png"
+      },
+      {
+        "id": 19409,
+        "name": "COMPUTER CABLE – DISPLAYPORT TO DISPLAYPORT 1.8M CABLE (6 MONTHS WARRANTY)",
+        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;DISPLAYPORT-TO-DISPLAYP",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 900,
+        "value": 900,
+        "permalink": "https://pcbuilders.lk/computer-to-displayport-1/",
+        "categories": "DisplayPort Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-28T051048.649.png"
       }
     ],
     "increases": [
@@ -4364,14 +4377,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 3,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 13,
-      "decrease_value": 707700,
+      "decrease_value": 708600,
       "increase_value": 262500,
-      "net_units": -3,
-      "net_value": -445200
+      "net_units": -4,
+      "net_value": -446100
     }
   }
 ]
