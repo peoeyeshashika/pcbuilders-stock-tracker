@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T04:11:38.436Z",
+    "generated_at": "2026-12-11T04:13:36.973Z",
     "decreases": [
       {
         "id": 53364,
@@ -4164,6 +4164,19 @@
         "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
         "categories": "Desktop RAM, Memory, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png"
+      },
+      {
+        "id": 21929,
+        "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
+        "categories": "Gaming Peripherals, Microphones",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png"
       },
       {
         "id": 67141,
@@ -4208,14 +4221,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 1,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 1,
-      "decrease_value": 50800,
+      "decrease_value": 63300,
       "increase_value": 27000,
-      "net_units": -3,
-      "net_value": -23800
+      "net_units": -4,
+      "net_value": -36300
     }
   }
 ]
