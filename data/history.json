@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T04:43:40.442Z",
+    "generated_at": "2026-12-11T04:45:45.727Z",
     "decreases": [
       {
         "id": 53364,
@@ -4151,19 +4151,6 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
-      },
-      {
-        "id": 20826,
-        "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
-        "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 18000,
-        "value": 18000,
-        "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
-        "categories": "Desktop RAM, Memory, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png"
       },
       {
         "id": 21929,
@@ -4234,14 +4221,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 5,
       "increase_items": 1,
-      "decrease_units": 6,
+      "decrease_units": 5,
       "increase_units": 1,
-      "decrease_value": 72300,
+      "decrease_value": 54300,
       "increase_value": 27000,
-      "net_units": -5,
-      "net_value": -45300
+      "net_units": -4,
+      "net_value": -27300
     }
   }
 ]

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T04:43:40.396Z",
+  "scraped_at": "2026-12-11T04:45:45.652Z",
   "counts": {
-    "products": 1147,
-    "qty_known": 549,
+    "products": 1146,
+    "qty_known": 548,
     "qty_hidden": 41,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1289,
-    "total_value": 36410840
+    "sum_qty": 1288,
+    "total_value": 36392840
   },
   "products": [
     {
@@ -8170,21 +8170,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-09T123449.211.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 20826,
-      "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
-      "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
-      "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
-      "price_lkr": 18000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 20821,
