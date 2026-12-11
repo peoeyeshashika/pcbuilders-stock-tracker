@@ -4137,8 +4137,60 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T06:08:16.792Z",
+    "generated_at": "2026-12-11T06:10:00.365Z",
     "decreases": [
+      {
+        "id": 18890,
+        "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 98000,
+        "value": 98000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp"
+      },
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 94500,
+        "value": 94500,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 66885,
+        "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 89000,
+        "value": 89000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png"
+      },
+      {
+        "id": 39045,
+        "name": "Thermaltake Toughpower GT 850w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-850W",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 40000,
+        "value": 40000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png"
+      },
       {
         "id": 48427,
         "name": "MSI Pro MP243L E14 24.5″ Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
@@ -4260,14 +4312,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 11,
       "increase_items": 2,
-      "decrease_units": 7,
+      "decrease_units": 11,
       "increase_units": 3,
-      "decrease_value": 106800,
+      "decrease_value": 428300,
       "increase_value": 261000,
-      "net_units": -4,
-      "net_value": 154200
+      "net_units": -8,
+      "net_value": -167300
     }
   }
 ]
