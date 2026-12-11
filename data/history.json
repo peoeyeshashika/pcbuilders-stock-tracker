@@ -4137,8 +4137,21 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T07:31:47.418Z",
+    "generated_at": "2026-12-11T07:33:41.088Z",
     "decreases": [
+      {
+        "id": 40588,
+        "name": "KOORUI G3441XC 34″ 21:9 Curved UHD 240Hz 1ms Gaming Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-KOORUI-G3441XC-34-21-9-CURVED-UHD-240HZ-",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 99000,
+        "value": 99000,
+        "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-g3441xc-34-21-9-curved-uhd-240hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x433.png"
+      },
       {
         "id": 18890,
         "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
@@ -4338,14 +4351,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 13,
-      "decrease_value": 503300,
+      "decrease_value": 602300,
       "increase_value": 262500,
-      "net_units": 1,
-      "net_value": -240800
+      "net_units": 0,
+      "net_value": -339800
     }
   }
 ]
