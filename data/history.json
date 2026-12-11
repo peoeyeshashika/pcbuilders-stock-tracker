@@ -4137,8 +4137,21 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T05:59:42.740Z",
+    "generated_at": "2026-12-11T06:01:46.243Z",
     "decreases": [
+      {
+        "id": 48427,
+        "name": "MSI Pro MP243L E14 24.5″ Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-PRO-MP243L-E14-24-5-INCH-144HZ-1MS-F",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 35000,
+        "value": 35000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png"
+      },
       {
         "id": 53364,
         "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
@@ -4151,6 +4164,32 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
+      },
+      {
+        "id": 20826,
+        "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png"
+      },
+      {
+        "id": 27962,
+        "name": "LOGITECH G402 HYPERION FURY FPS GAMING MOUSE (2 YEARS WARRANTY)",
+        "sku": "MOU-NEW-LOGITECH-G402-HYPERION-FURY-FPS",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/logitech-mou-new-logitech-g402-hyperion-fury-fps/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-14.png"
       },
       {
         "id": 61208,
@@ -4166,19 +4205,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bth015-meetion-official.png"
       },
       {
-        "id": 66285,
-        "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
-        "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 5600,
-        "value": 5600,
-        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
-        "categories": "Keyboards",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
-      },
-      {
         "id": 67141,
         "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
@@ -4190,32 +4216,6 @@
         "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
         "categories": "Air Coolers, CPU Cooling, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png"
-      },
-      {
-        "id": 19534,
-        "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
-        "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
-        "from": 4,
-        "to": 3,
-        "delta": -1,
-        "price_lkr": 4000,
-        "value": 4000,
-        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
-        "categories": "Gaming Peripherals, Mouse",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
-      },
-      {
-        "id": 19533,
-        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
-        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
-        "from": 4,
-        "to": 3,
-        "delta": -1,
-        "price_lkr": 2500,
-        "value": 2500,
-        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
-        "categories": "Gaming Peripherals, Mouse Mats",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       },
       {
         "id": 67075,
@@ -4264,10 +4264,10 @@
       "increase_items": 2,
       "decrease_units": 7,
       "increase_units": 3,
-      "decrease_value": 53900,
+      "decrease_value": 106800,
       "increase_value": 261000,
       "net_units": -4,
-      "net_value": 207100
+      "net_value": 154200
     }
   }
 ]
