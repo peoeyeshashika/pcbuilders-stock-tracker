@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T04:59:39.232Z",
+  "scraped_at": "2026-12-11T05:01:50.585Z",
   "counts": {
     "products": 1146,
     "qty_known": 549,
@@ -8,7 +8,7 @@
     "backorder": 556,
     "out_of_stock": 0,
     "sum_qty": 1291,
-    "total_value": 36682840
+    "total_value": 36684840
   },
   "products": [
     {
@@ -2160,8 +2160,8 @@
       "id": 64380,
       "name": "ASUS TUF GAMING GT502 BLACK DUAL CHAMBER MID-TOWER CASE (1 YEAR WARRANTY)",
       "sku": "CASE-NEW-ASUS-TUF-GT502-BLACK-MID-TOWER",
-      "permalink": "https://pcbuilders.lk/asus-tuf-gaming-gt502-black-dual-chamber-mid-tower-case-1-year-warranty/",
-      "price_lkr": 56000,
+      "permalink": "https://pcbuilders.lk/asus-case-new-asus-tuf-gt502-black-mid-tower-black/",
+      "price_lkr": 58000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
