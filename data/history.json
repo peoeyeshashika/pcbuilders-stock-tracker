@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T06:47:42.104Z",
+    "generated_at": "2026-12-11T06:49:44.341Z",
     "decreases": [
       {
         "id": 18890,
@@ -4177,6 +4177,19 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
         "categories": "Motherboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png"
+      },
+      {
+        "id": 49612,
+        "name": "TUF VG27AQ5A Gaming Monitor 27inch, QHD(2560×1440), 200Hz, Fast IPS MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-TUF-VG27AQ5A-27INCH-QHD-2560X1440-200HZ-",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 75000,
+        "value": 75000,
+        "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png"
       },
       {
         "id": 39045,
@@ -4325,14 +4338,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 3,
-      "decrease_units": 11,
+      "decrease_units": 12,
       "increase_units": 13,
-      "decrease_value": 428300,
+      "decrease_value": 503300,
       "increase_value": 262500,
-      "net_units": 2,
-      "net_value": -165800
+      "net_units": 1,
+      "net_value": -240800
     }
   }
 ]
