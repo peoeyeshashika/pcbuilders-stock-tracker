@@ -5518,5 +5518,53 @@
     "permalink": "https://pcbuilders.lk/asus-mb-asus-tuf-b850-plus-wifi/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x600.webp",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-11T05:03:40.028Z",
+    "date": "2026-12-11",
+    "direction": "decrease",
+    "id": 66285,
+    "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
+    "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 5600,
+    "value": 5600,
+    "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png",
+    "categories": "Keyboards"
+  },
+  {
+    "at": "2026-12-11T05:03:40.028Z",
+    "date": "2026-12-11",
+    "direction": "decrease",
+    "id": 19534,
+    "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+    "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png",
+    "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-11T05:03:40.028Z",
+    "date": "2026-12-11",
+    "direction": "decrease",
+    "id": 19533,
+    "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+    "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png",
+    "categories": "Gaming Peripherals, Mouse Mats"
   }
 ]
