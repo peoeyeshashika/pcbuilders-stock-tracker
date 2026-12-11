@@ -5502,5 +5502,21 @@
     "permalink": "https://pcbuilders.lk/meetion-bth015-tri-mode-wireless-rgb-gaming-headset-1-year-warranty/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bth015-meetion-official.png",
     "categories": "Gaming Peripherals, Headsets"
+  },
+  {
+    "at": "2026-12-11T04:53:43.070Z",
+    "date": "2026-12-11",
+    "direction": "increase",
+    "id": 64535,
+    "name": "ASUS TUF GAMING B850-PLUS WIFI DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-ASUS-TUF-B850-PLUS-WIFI",
+    "from": 2,
+    "to": 4,
+    "delta": 2,
+    "price_lkr": 117000,
+    "value": 234000,
+    "permalink": "https://pcbuilders.lk/asus-mb-asus-tuf-b850-plus-wifi/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x600.webp",
+    "categories": "Motherboards, PC Components"
   }
 ]

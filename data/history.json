@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T04:51:44.441Z",
+    "generated_at": "2026-12-11T04:53:43.115Z",
     "decreases": [
       {
         "id": 53364,
@@ -4207,6 +4207,19 @@
     ],
     "increases": [
       {
+        "id": 64535,
+        "name": "ASUS TUF GAMING B850-PLUS WIFI DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-ASUS-TUF-B850-PLUS-WIFI",
+        "from": 2,
+        "to": 4,
+        "delta": 2,
+        "price_lkr": 117000,
+        "value": 234000,
+        "permalink": "https://pcbuilders.lk/asus-mb-asus-tuf-b850-plus-wifi/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x600.webp"
+      },
+      {
         "id": 19871,
         "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
         "sku": "MB-NEW-MSI-A520M-A-PRO",
@@ -4222,13 +4235,13 @@
     ],
     "totals": {
       "decrease_items": 5,
-      "increase_items": 1,
+      "increase_items": 2,
       "decrease_units": 5,
-      "increase_units": 1,
+      "increase_units": 3,
       "decrease_value": 54300,
-      "increase_value": 27000,
-      "net_units": -4,
-      "net_value": -27300
+      "increase_value": 261000,
+      "net_units": -2,
+      "net_value": 206700
     }
   }
 ]
