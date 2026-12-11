@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T05:17:45.469Z",
+    "generated_at": "2026-12-11T05:19:43.324Z",
     "decreases": [
       {
         "id": 53364,
@@ -4151,19 +4151,6 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
-      },
-      {
-        "id": 21929,
-        "name": "FANTECH LEVIOSA MCX01 PROFESSIONAL CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
-        "sku": "GEN-NEW-FANTECH-LEVIOSA-MCX01-PROFESSIONAL-CONDE",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 12500,
-        "value": 12500,
-        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
-        "categories": "Gaming Peripherals, Microphones",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png"
       },
       {
         "id": 61208,
@@ -4273,14 +4260,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 7,
       "increase_items": 2,
-      "decrease_units": 8,
+      "decrease_units": 7,
       "increase_units": 3,
-      "decrease_value": 66400,
+      "decrease_value": 53900,
       "increase_value": 261000,
-      "net_units": -5,
-      "net_value": 194600
+      "net_units": -4,
+      "net_value": 207100
     }
   }
 ]
