@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T12:07:41.785Z",
+    "generated_at": "2026-12-11T12:09:41.900Z",
     "decreases": [
       {
         "id": 40588,
@@ -4283,6 +4283,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bth015-meetion-official.png"
       },
       {
+        "id": 30433,
+        "name": "128GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-128GB-2",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 7000,
+        "value": 7000,
+        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
+      },
+      {
         "id": 66285,
         "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
         "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
@@ -4390,14 +4403,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 4,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 15,
-      "decrease_value": 708600,
+      "decrease_value": 715600,
       "increase_value": 274500,
-      "net_units": -2,
-      "net_value": -434100
+      "net_units": -3,
+      "net_value": -441100
     }
   }
 ]

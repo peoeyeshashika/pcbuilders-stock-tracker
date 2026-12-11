@@ -5838,5 +5838,21 @@
     "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
     "categories": "UPS, PC Components"
+  },
+  {
+    "at": "2026-12-11T12:09:41.829Z",
+    "date": "2026-12-11",
+    "direction": "decrease",
+    "id": 30433,
+    "name": "128GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-128GB-2",
+    "from": 10,
+    "to": 9,
+    "delta": -1,
+    "price_lkr": 7000,
+    "value": 7000,
+    "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
   }
 ]
