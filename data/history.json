@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T08:35:43.764Z",
+    "generated_at": "2026-12-11T08:37:42.511Z",
     "decreases": [
       {
         "id": 40588,
@@ -4300,10 +4300,10 @@
         "name": "R8 MOUSE – 1611 MOUSE (6 MONTHS WARRANTY)",
         "sku": "HS-NEW-R8-MOUSE-1611-MOUSE",
         "from": 3,
-        "to": 2,
-        "delta": -1,
+        "to": 1,
+        "delta": -2,
         "price_lkr": 800,
-        "value": 800,
+        "value": 1600,
         "permalink": "https://pcbuilders.lk/r8-hs-new-r8-mouse-1611-mouse/",
         "categories": "Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x625.png"
@@ -4353,12 +4353,12 @@
     "totals": {
       "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 13,
-      "decrease_value": 602300,
+      "decrease_value": 603100,
       "increase_value": 262500,
-      "net_units": 0,
-      "net_value": -339800
+      "net_units": -1,
+      "net_value": -340600
     }
   }
 ]
