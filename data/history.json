@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T06:10:00.365Z",
+    "generated_at": "2026-12-11T06:11:54.831Z",
     "decreases": [
       {
         "id": 18890,
@@ -4309,17 +4309,30 @@
         "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
+        "id": 27930,
+        "name": "C MOS BATTERY – COMPUTER",
+        "sku": "ACC-NEW-C-MOS-BATTERY&#8212;COMPUTER",
+        "from": 5,
+        "to": 15,
+        "delta": 10,
+        "price_lkr": 150,
+        "value": 1500,
+        "permalink": "https://pcbuilders.lk/c/",
+        "categories": "",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-29-1.png"
       }
     ],
     "totals": {
       "decrease_items": 11,
-      "increase_items": 2,
+      "increase_items": 3,
       "decrease_units": 11,
-      "increase_units": 3,
+      "increase_units": 13,
       "decrease_value": 428300,
-      "increase_value": 261000,
-      "net_units": -8,
-      "net_value": -167300
+      "increase_value": 262500,
+      "net_units": 2,
+      "net_value": -165800
     }
   }
 ]

@@ -5710,5 +5710,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-11T06:11:54.804Z",
+    "date": "2026-12-11",
+    "direction": "increase",
+    "id": 27930,
+    "name": "C MOS BATTERY – COMPUTER",
+    "sku": "ACC-NEW-C-MOS-BATTERY&#8212;COMPUTER",
+    "from": 5,
+    "to": 15,
+    "delta": 10,
+    "price_lkr": 150,
+    "value": 1500,
+    "permalink": "https://pcbuilders.lk/c/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-29-1.png",
+    "categories": ""
   }
 ]
