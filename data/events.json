@@ -5454,5 +5454,21 @@
     "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-11T04:03:40.117Z",
+    "date": "2026-12-11",
+    "direction": "decrease",
+    "id": 67075,
+    "name": "R8 MOUSE – 1611 MOUSE (6 MONTHS WARRANTY)",
+    "sku": "HS-NEW-R8-MOUSE-1611-MOUSE",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 800,
+    "value": 800,
+    "permalink": "https://pcbuilders.lk/r8-hs-new-r8-mouse-1611-mouse/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x625.png",
+    "categories": "Mouse"
   }
 ]
