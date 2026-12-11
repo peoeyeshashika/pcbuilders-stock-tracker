@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T10:05:43.564Z",
+  "scraped_at": "2026-12-11T10:07:40.595Z",
   "counts": {
-    "products": 1146,
-    "qty_known": 549,
+    "products": 1145,
+    "qty_known": 548,
     "qty_hidden": 41,
     "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1294,
-    "total_value": 36005440
+    "sum_qty": 1293,
+    "total_value": 35935940
   },
   "products": [
     {
@@ -8529,21 +8529,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 18887,
-      "name": "AMD RYZEN 7 5800X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-5800X",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5800x/",
-      "price_lkr": 69500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/2850__1_-removebg-preview.png",
       "categories": "AMD, PC Components, Processors"
     },
     {
