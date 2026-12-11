@@ -1,14 +1,14 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T03:59:41.123Z",
+  "scraped_at": "2026-12-11T04:01:39.440Z",
   "counts": {
     "products": 1147,
-    "qty_known": 547,
+    "qty_known": 549,
     "qty_hidden": 41,
-    "backorder": 559,
+    "backorder": 557,
     "out_of_stock": 0,
     "sum_qty": 1292,
-    "total_value": 36414640
+    "total_value": 36433140
   },
   "products": [
     {
@@ -168,8 +168,8 @@
       "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
       "price_lkr": 5000,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -1240,6 +1240,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-17T102243.904.png",
       "categories": "PC Cases"
+    },
+    {
+      "id": 65838,
+      "name": "RUIX GT620 AIR COOLER (6 MONTHS WARRANTY)",
+      "sku": "COOL-NEW-RUIX-GT620",
+      "permalink": "https://pcbuilders.lk/auto-23/",
+      "price_lkr": 9500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-15T094703.508.png",
+      "categories": "Air Coolers"
     },
     {
       "id": 65819,
@@ -4623,8 +4638,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
       "price_lkr": 27000,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7452,21 +7467,6 @@
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
-      "id": 28583,
-      "name": "AMD RYZEN 5 5600X PROCESSOR TRAY (USED ITEM)",
-      "sku": "CPU-USED-AMD-RYZEN-5-5600X",
-      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-5600x/",
-      "price_lkr": 40000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
       "id": 28375,
       "name": "HYPERX FURY 8GB DDR4 2666MHZ DRAM (DESKTOP MEMORY) (USED ITEM)",
       "sku": "RAM-USED-HYPERX-FURY-8GB-DDR4-2666MHZ-DRAM",
@@ -7962,6 +7962,21 @@
       "categories": "Gaming Peripherals, Headsets"
     },
     {
+      "id": 23023,
+      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (USED ITEM)",
+      "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR4-320",
+      "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
+      "price_lkr": 38000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
+      "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
       "id": 22723,
       "name": "ARCTIC LIQUID FREEZER II 240 A-RGB COOLER (INTEL 1200,1700/ AMD AM5,AM4) (USED ITEM)",
       "sku": "COOL-USED-ARCTIC-LIQUID-FREEZER-II-240-A-RGB-INTEL",
@@ -8163,8 +8178,8 @@
       "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
       "price_lkr": 18000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8298,8 +8313,8 @@
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
       "price_lkr": 27000,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8544,6 +8559,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png",
+      "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 18880,
+      "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+      "price_lkr": 34000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
       "categories": "AMD, PC Components, Processors"
     },
     {
@@ -16512,36 +16542,6 @@
       "categories": "Capture Cards, Gaming Peripherals"
     },
     {
-      "id": 19619,
-      "name": "GAMDIAS AURA GL360 RGB 360MM CPU LIQUID COOLER (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-AURA-GL360-RGB-360MM",
-      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aura-gl360-rgb-360mm/",
-      "price_lkr": 22000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T175816.729.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19420,
-      "name": "ELGATO STREAM DECK (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-ELGATO-STREAM-DECK",
-      "permalink": "https://pcbuilders.lk/elgato-stream-deck-1/",
-      "price_lkr": 54000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T141538.740.png",
-      "categories": "Capture Cards, Gaming Peripherals"
-    },
-    {
       "id": 19419,
       "name": "ELGATO HD60 S+ GAME CAPTURE CARD (2 YEARS WARRANTY)",
       "sku": "GEN-NEW-ELGATO-HD60-S-GAME-CAPTURE-CARD",
@@ -17220,5 +17220,5 @@
   "baseline": false,
   "previous_date": "2026-12-11 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 4
 }

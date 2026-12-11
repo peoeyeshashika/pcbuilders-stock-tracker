@@ -4137,18 +4137,72 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T03:59:41.195Z",
-    "decreases": [],
-    "increases": [],
+    "generated_at": "2026-12-11T04:01:39.476Z",
+    "decreases": [
+      {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png"
+      },
+      {
+        "id": 20826,
+        "name": "DDR4 8GB DESKTOP RAM 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-DDR4-8GB-DESKTOP-3200MHZ",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/used-ddr4-ram-used-ddr4-8gb-desktop-3200mhz-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/1596291155_1-47-removebg-preview-300x300.png"
+      },
+      {
+        "id": 67141,
+        "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png"
+      }
+    ],
+    "increases": [
+      {
+        "id": 19871,
+        "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-MSI-A520M-A-PRO",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      }
+    ],
     "totals": {
-      "decrease_items": 0,
-      "increase_items": 0,
-      "decrease_units": 0,
-      "increase_units": 0,
-      "decrease_value": 0,
-      "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "decrease_items": 3,
+      "increase_items": 1,
+      "decrease_units": 3,
+      "increase_units": 1,
+      "decrease_value": 50000,
+      "increase_value": 27000,
+      "net_units": -2,
+      "net_value": -23000
     }
   }
 ]
