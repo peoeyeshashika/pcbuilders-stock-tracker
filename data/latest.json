@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T11:15:43.295Z",
+  "scraped_at": "2026-12-11T11:17:43.454Z",
   "counts": {
-    "products": 1145,
+    "products": 1144,
     "qty_known": 548,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
     "sum_qty": 1293,
     "total_value": 35935940
@@ -13735,21 +13735,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-12-12T135605.054.png",
       "categories": "SIM RACING, Steering Wheels"
-    },
-    {
-      "id": 41243,
-      "name": "DeepCool MACUBE 110 black Temperd glass mid-tower Micro Atx Gaming Casing",
-      "sku": "CASE-NEW-DEEPCOOL-MACUBE-110-BLACK-TEMPERD-GLASS-",
-      "permalink": "https://pcbuilders.lk/deepcool-case-new-deepcool-macube-110-black-temperd-glass-black/",
-      "price_lkr": 15500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-27T131935.354.png",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 41164,
