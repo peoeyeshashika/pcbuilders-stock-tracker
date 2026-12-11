@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T04:17:43.388Z",
+    "generated_at": "2026-12-11T04:19:36.920Z",
     "decreases": [
       {
         "id": 53364,
@@ -4177,6 +4177,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-leviosa-mcx01-professional-conde/",
         "categories": "Gaming Peripherals, Microphones",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/Fantech_LEVIOSA_MCX01_Professional_Condenser_Microphone-1-500x625.png"
+      },
+      {
+        "id": 61208,
+        "name": "MEETION BTH015 Tri-Mode Wireless RGB Gaming Headset (1 YEAR WARRANTY)",
+        "sku": "HS-NEW-MEETION-BTH015-TRI-MODE-RGB-WIRELESS",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 9000,
+        "value": 9000,
+        "permalink": "https://pcbuilders.lk/meetion-bth015-tri-mode-wireless-rgb-gaming-headset-1-year-warranty/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bth015-meetion-official.png"
       },
       {
         "id": 67141,
@@ -4221,14 +4234,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 1,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 1,
-      "decrease_value": 63300,
+      "decrease_value": 72300,
       "increase_value": 27000,
-      "net_units": -4,
-      "net_value": -36300
+      "net_units": -5,
+      "net_value": -45300
     }
   }
 ]
