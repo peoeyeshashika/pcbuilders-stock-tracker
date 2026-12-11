@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "scraped_at": "2026-12-11T03:57:39.173Z",
+  "scraped_at": "2026-12-11T03:59:41.123Z",
   "counts": {
-    "products": 1146,
+    "products": 1147,
     "qty_known": 547,
     "qty_hidden": 41,
-    "backorder": 558,
+    "backorder": 559,
     "out_of_stock": 0,
     "sum_qty": 1292,
     "total_value": 36414640
@@ -16512,6 +16512,36 @@
       "categories": "Capture Cards, Gaming Peripherals"
     },
     {
+      "id": 19619,
+      "name": "GAMDIAS AURA GL360 RGB 360MM CPU LIQUID COOLER (1 YEAR WARRANTY)",
+      "sku": "COOL-NEW-GAMDIAS-AURA-GL360-RGB-360MM",
+      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aura-gl360-rgb-360mm/",
+      "price_lkr": 22000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T175816.729.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 19420,
+      "name": "ELGATO STREAM DECK (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-ELGATO-STREAM-DECK",
+      "permalink": "https://pcbuilders.lk/elgato-stream-deck-1/",
+      "price_lkr": 54000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T141538.740.png",
+      "categories": "Capture Cards, Gaming Peripherals"
+    },
+    {
       "id": 19419,
       "name": "ELGATO HD60 S+ GAME CAPTURE CARD (2 YEARS WARRANTY)",
       "sku": "GEN-NEW-ELGATO-HD60-S-GAME-CAPTURE-CARD",
@@ -16749,21 +16779,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 18880,
-      "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-5500",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
-      "price_lkr": 34000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
       "categories": "AMD, PC Components, Processors"
     },
     {
