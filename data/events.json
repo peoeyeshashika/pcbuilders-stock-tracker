@@ -5822,5 +5822,21 @@
     "permalink": "https://pcbuilders.lk/computer-to-displayport-1/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-28T051048.649.png",
     "categories": "DisplayPort Cables, Cables &amp; Adapters"
+  },
+  {
+    "at": "2026-12-11T11:49:42.713Z",
+    "date": "2026-12-11",
+    "direction": "increase",
+    "id": 39286,
+    "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
+    "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
+    "from": 2,
+    "to": 4,
+    "delta": 2,
+    "price_lkr": 6000,
+    "value": 12000,
+    "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
+    "categories": "UPS, PC Components"
   }
 ]

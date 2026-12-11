@@ -4137,7 +4137,7 @@
   {
     "date": "2026-12-11",
     "compared_to": "2026-12-11 open",
-    "generated_at": "2026-12-11T11:47:38.981Z",
+    "generated_at": "2026-12-11T11:49:42.739Z",
     "decreases": [
       {
         "id": 40588,
@@ -4363,6 +4363,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
       },
       {
+        "id": 39286,
+        "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
+        "from": 2,
+        "to": 4,
+        "delta": 2,
+        "price_lkr": 6000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
+        "categories": "UPS, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png"
+      },
+      {
         "id": 27930,
         "name": "C MOS BATTERY – COMPUTER",
         "sku": "ACC-NEW-C-MOS-BATTERY&#8212;COMPUTER",
@@ -4378,13 +4391,13 @@
     ],
     "totals": {
       "decrease_items": 15,
-      "increase_items": 3,
+      "increase_items": 4,
       "decrease_units": 17,
-      "increase_units": 13,
+      "increase_units": 15,
       "decrease_value": 708600,
-      "increase_value": 262500,
-      "net_units": -4,
-      "net_value": -446100
+      "increase_value": 274500,
+      "net_units": -2,
+      "net_value": -434100
     }
   }
 ]
