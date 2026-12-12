@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T09:07:43.336Z",
+  "scraped_at": "2026-12-12T09:09:44.104Z",
   "counts": {
-    "products": 1131,
-    "qty_known": 534,
+    "products": 1132,
+    "qty_known": 535,
     "qty_hidden": 41,
     "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1259,
-    "total_value": 34835640
+    "sum_qty": 1263,
+    "total_value": 35197390
   },
   "products": [
     {
@@ -393,8 +393,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
       "price_lkr": 89000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -2155,6 +2155,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/arctic_mx4_45g_500.png",
       "categories": "Thermal Paste, CPU Cooling, PC Components"
+    },
+    {
+      "id": 64238,
+      "name": "THERMALTAKE View 380 XL TG ARGB Snow Mid Tower Chassis",
+      "sku": "CASE-NEW-THERMALTAKE-VIEW-380-XL-TG-ARGB-SNOW-MID-TOWE",
+      "permalink": "https://pcbuilders.lk/auto-17/",
+      "price_lkr": 41000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-10T165439.209.png",
+      "categories": "PC Cases"
     },
     {
       "id": 64196,
@@ -5193,8 +5208,8 @@
       "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
       "price_lkr": 94500,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6573,8 +6588,8 @@
       "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
       "price_lkr": 40000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7698,8 +7713,8 @@
       "permalink": "https://pcbuilders.lk/computer-3/",
       "price_lkr": 750,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8313,8 +8328,8 @@
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
       "price_lkr": 98000,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16980,5 +16995,5 @@
   "baseline": false,
   "previous_date": "2026-12-12 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 5
 }
