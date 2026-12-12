@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T06:59:45.481Z",
+  "scraped_at": "2026-12-12T07:01:42.996Z",
   "counts": {
     "products": 1137,
-    "qty_known": 539,
+    "qty_known": 540,
     "qty_hidden": 41,
-    "backorder": 557,
+    "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1274,
-    "total_value": 35601840
+    "sum_qty": 1275,
+    "total_value": 35794340
   },
   "products": [
     {
@@ -7555,6 +7555,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-95.png",
       "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 26540,
+      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-INTEL-ULTRA-9-285K-24-THREADS-24-CORES",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
+      "price_lkr": 192500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26408,
@@ -15490,21 +15505,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-14.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 26540,
-      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-ULTRA-9-285K-24-THREADS-24-CORES",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
-      "price_lkr": 192500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
-      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26484,
