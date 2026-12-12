@@ -4416,8 +4416,34 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T06:33:44.642Z",
+    "generated_at": "2026-12-12T06:35:44.763Z",
     "decreases": [
+      {
+        "id": 66902,
+        "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B550M-WIFI-DDR4",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 49500,
+        "value": 49500,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x500.png"
+      },
+      {
+        "id": 20821,
+        "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+        "from": 10,
+        "to": 8,
+        "delta": -2,
+        "price_lkr": 20000,
+        "value": 40000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
+      },
       {
         "id": 54724,
         "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
@@ -4432,6 +4458,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
+        "id": 23738,
+        "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
+        "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 17000,
+        "value": 17000,
+        "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
+      },
+      {
         "id": 66270,
         "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
         "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
@@ -4443,18 +4482,57 @@
         "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
         "categories": "Monitor Arms",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png"
+      },
+      {
+        "id": 65380,
+        "name": "R8 KEYBOARD – GK108 MECHANICAL KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-R8-KEYBOARD-GK108-KEYBOARD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk108-keyboard/",
+        "categories": "Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T122808.921.png"
+      },
+      {
+        "id": 19534,
+        "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+        "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
+      },
+      {
+        "id": 19533,
+        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 2500,
+        "value": 2500,
+        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+        "categories": "Gaming Peripherals, Mouse Mats",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 33500,
+      "decrease_value": 155000,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -33500
+      "net_units": -9,
+      "net_value": -155000
     }
   }
 ]
