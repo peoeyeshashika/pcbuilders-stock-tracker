@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T04:59:45.843Z",
+  "scraped_at": "2026-12-12T05:01:44.278Z",
   "counts": {
-    "products": 1142,
-    "qty_known": 544,
+    "products": 1141,
+    "qty_known": 543,
     "qty_hidden": 41,
     "backorder": 557,
     "out_of_stock": 0,
-    "sum_qty": 1289,
-    "total_value": 35887140
+    "sum_qty": 1288,
+    "total_value": 35881340
   },
   "products": [
     {
@@ -3789,21 +3789,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T152816.579-500x497.png",
-      "categories": "Action Figures"
-    },
-    {
-      "id": 55469,
-      "name": "DEMON SLAYER KIMETSU NO YAIBA SET ACTION FIGURERS – 8cm",
-      "sku": "ACC-NEW-DEMON-SLAYER-KIMETSU-NO-YAIBA-SET-ACTION",
-      "permalink": "https://pcbuilders.lk/demon-action-figurers-8cm/",
-      "price_lkr": 5800,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T145907.228-500x433.png",
       "categories": "Action Figures"
     },
     {
