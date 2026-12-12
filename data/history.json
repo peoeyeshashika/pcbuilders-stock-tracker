@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T07:53:41.665Z",
+    "generated_at": "2026-12-12T07:55:43.421Z",
     "decreases": [
       {
         "id": 48600,
@@ -4588,6 +4588,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T122808.921.png"
       },
       {
+        "id": 19533,
+        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+        "from": 4,
+        "to": 2,
+        "delta": -2,
+        "price_lkr": 2500,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+        "categories": "Gaming Peripherals, Mouse Mats",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
+      },
+      {
         "id": 19534,
         "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
         "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
@@ -4599,31 +4612,18 @@
         "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
         "categories": "Gaming Peripherals, Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
-      },
-      {
-        "id": 19533,
-        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
-        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
-        "from": 4,
-        "to": 3,
-        "delta": -1,
-        "price_lkr": 2500,
-        "value": 2500,
-        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
-        "categories": "Gaming Peripherals, Mouse Mats",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       }
     ],
     "increases": [],
     "totals": {
       "decrease_items": 15,
       "increase_items": 0,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 0,
-      "decrease_value": 635000,
+      "decrease_value": 637500,
       "increase_value": 0,
-      "net_units": -17,
-      "net_value": -635000
+      "net_units": -18,
+      "net_value": -637500
     }
   }
 ]
