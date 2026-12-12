@@ -4416,8 +4416,21 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T09:33:44.069Z",
+    "generated_at": "2026-12-12T09:35:48.163Z",
     "decreases": [
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 6,
+        "to": 4,
+        "delta": -2,
+        "price_lkr": 94500,
+        "value": 189000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
       {
         "id": 19195,
         "name": "CORSAIR MP700 PRO 1TB PCIE GEN5 M.2 NVME SSD (5 YEARS WARRANTY)",
@@ -4430,19 +4443,6 @@
         "permalink": "https://pcbuilders.lk/corsair-ssd-new-corsair-mp700-pro-1tb-gen5-1tb/",
         "categories": "NVMe SSD, PC Components, Storage",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T013654.992.png"
-      },
-      {
-        "id": 48600,
-        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
-        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
-        "from": 6,
-        "to": 5,
-        "delta": -1,
-        "price_lkr": 94500,
-        "value": 94500,
-        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
-        "categories": "Desktop RAM, Memory, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
       },
       {
         "id": 19232,
@@ -4653,43 +4653,16 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-02T102220.224.png"
       }
     ],
-    "increases": [
-      {
-        "id": 66885,
-        "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
-        "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
-        "from": 4,
-        "to": 5,
-        "delta": 1,
-        "price_lkr": 89000,
-        "value": 89000,
-        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
-        "categories": "Motherboards",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png"
-      },
-      {
-        "id": 39045,
-        "name": "Thermaltake Toughpower GT 850w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
-        "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-850W",
-        "from": 3,
-        "to": 4,
-        "delta": 1,
-        "price_lkr": 40000,
-        "value": 40000,
-        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
-        "categories": "Power Supplies, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png"
-      }
-    ],
+    "increases": [],
     "totals": {
       "decrease_items": 18,
-      "increase_items": 2,
-      "decrease_units": 20,
-      "increase_units": 2,
-      "decrease_value": 605750,
-      "increase_value": 129000,
-      "net_units": -18,
-      "net_value": -476750
+      "increase_items": 0,
+      "decrease_units": 21,
+      "increase_units": 0,
+      "decrease_value": 700250,
+      "increase_value": 0,
+      "net_units": -21,
+      "net_value": -700250
     }
   }
 ]
