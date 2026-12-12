@@ -5854,5 +5854,21 @@
     "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
     "categories": "PC Components, SATA SSD, Storage"
+  },
+  {
+    "at": "2026-12-12T05:39:44.854Z",
+    "date": "2026-12-12",
+    "direction": "decrease",
+    "id": 54724,
+    "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
+    "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-750W",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 24000,
+    "value": 24000,
+    "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png",
+    "categories": "PC Components, Power Supplies"
   }
 ]
