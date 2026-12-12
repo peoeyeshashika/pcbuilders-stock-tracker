@@ -4416,8 +4416,47 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T07:39:42.574Z",
+    "generated_at": "2026-12-12T07:41:44.185Z",
     "decreases": [
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 6,
+        "to": 4,
+        "delta": -2,
+        "price_lkr": 94500,
+        "value": 189000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 19195,
+        "name": "CORSAIR MP700 PRO 1TB PCIE GEN5 M.2 NVME SSD (5 YEARS WARRANTY)",
+        "sku": "SSD-NEW-CORSAIR-MP700-PRO-1TB-GEN5",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 99000,
+        "value": 99000,
+        "permalink": "https://pcbuilders.lk/corsair-ssd-new-corsair-mp700-pro-1tb-gen5-1tb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T013654.992.png"
+      },
+      {
+        "id": 19232,
+        "name": "CORSAIR RM1000X 80 PLUS GOLD CERTIFIED POWER SUPPLY (10 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-RM1000X-CERTIFIED",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 74000,
+        "value": 74000,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rm1000x-certified-gold/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T175619.394.png"
+      },
       {
         "id": 66902,
         "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
@@ -4430,6 +4469,32 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
         "categories": "Motherboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x500.png"
+      },
+      {
+        "id": 64537,
+        "name": "ASUS PRIME LC 360 ARGB WHITE LIQUID CPU COOLER (3 YEARS WARRANTY)",
+        "sku": "COOL-ASUS-PRIME-LC360-ARGB-WHT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 47500,
+        "value": 47500,
+        "permalink": "https://pcbuilders.lk/asus-prime-lc-360-argb-white-liquid-cpu-cooler-3-years-warranty/",
+        "categories": "CPU Cooling, Liquid Coolers, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/asus-prime-lc-360-argb-white-500x500.png"
+      },
+      {
+        "id": 20381,
+        "name": "PROLINK UPS PRO2000SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
+        "sku": "GEN-NEW-PROLINK-UPS-PRO2000SFC-2-YEARS-BOARD-1-Y",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 47000,
+        "value": 47000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro2000sfc-2-years-board-1-y/",
+        "categories": "PC Components, UPS",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-17-500x433.png"
       },
       {
         "id": 20821,
@@ -4538,14 +4603,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 14,
       "increase_items": 0,
-      "decrease_units": 10,
+      "decrease_units": 16,
       "increase_units": 0,
-      "decrease_value": 166000,
+      "decrease_value": 622500,
       "increase_value": 0,
-      "net_units": -10,
-      "net_value": -166000
+      "net_units": -16,
+      "net_value": -622500
     }
   }
 ]
