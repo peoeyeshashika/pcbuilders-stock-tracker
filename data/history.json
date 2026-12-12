@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T09:09:44.126Z",
+    "generated_at": "2026-12-12T09:11:43.021Z",
     "decreases": [
       {
         "id": 19195,
@@ -4638,19 +4638,6 @@
         "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
         "categories": "Gaming Peripherals, Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png"
-      },
-      {
-        "id": 24279,
-        "name": "COMPUTER CABLE – HDMI CABLE",
-        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;HDMI-CABLE",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 750,
-        "value": 750,
-        "permalink": "https://pcbuilders.lk/computer-3/",
-        "categories": "HDMI Cables, Cables &amp; Adapters",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-02T102220.224.png"
       }
     ],
     "increases": [
@@ -4695,14 +4682,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 17,
       "increase_items": 3,
-      "decrease_units": 20,
+      "decrease_units": 19,
       "increase_units": 3,
-      "decrease_value": 605750,
+      "decrease_value": 605000,
       "increase_value": 227000,
-      "net_units": -17,
-      "net_value": -378750
+      "net_units": -16,
+      "net_value": -378000
     }
   }
 ]
