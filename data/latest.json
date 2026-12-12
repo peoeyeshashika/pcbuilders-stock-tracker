@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T07:25:52.071Z",
+  "scraped_at": "2026-12-12T07:27:43.301Z",
   "counts": {
     "products": 1137,
-    "qty_known": 540,
+    "qty_known": 541,
     "qty_hidden": 41,
-    "backorder": 556,
+    "backorder": 555,
     "out_of_stock": 0,
-    "sum_qty": 1275,
-    "total_value": 35794340
+    "sum_qty": 1276,
+    "total_value": 35830840
   },
   "products": [
     {
@@ -5604,6 +5604,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/8871.jpg",
+      "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 47100,
+      "name": "Corsair 3500X ARGB Mid-Tower Case – White (2 Years Warranty)",
+      "sku": "CASE-NEW-CORSAIR-3500X-ARGB-MID-TOWER-CASE&#8212;WHIT",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3500x-argb-mid-tower-case-whit-white/",
+      "price_lkr": 36500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-09-13T094541.272.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -13269,21 +13284,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/8862.jpg",
-      "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 47100,
-      "name": "Corsair 3500X ARGB Mid-Tower Case – White (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-3500X-ARGB-MID-TOWER-CASE&#8212;WHIT",
-      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3500x-argb-mid-tower-case-whit-white/",
-      "price_lkr": 36500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-09-13T094541.272.png",
       "categories": "PC Cases, PC Components"
     },
     {
