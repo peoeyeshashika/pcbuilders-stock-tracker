@@ -5870,5 +5870,21 @@
     "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png",
     "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-12T05:43:46.309Z",
+    "date": "2026-12-12",
+    "direction": "decrease",
+    "id": 66270,
+    "name": "NB-D2 ERGONOMIC MECHANICAL SPRING DESK MOUNT MONITOR ARM (1 YEARS WARRANTY)",
+    "sku": "MON-NEW-NB-D2-ERGONOMIC-MECHANICAL-SPRING-DESK-MOUNT",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 9500,
+    "value": 9500,
+    "permalink": "https://pcbuilders.lk/nb-mon-new-nb-d2-ergonomic-mechanical-spring-desk-mount/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T111953.726.png",
+    "categories": "Monitor Arms"
   }
 ]
