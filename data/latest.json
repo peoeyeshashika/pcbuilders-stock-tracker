@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T07:21:43.627Z",
+  "scraped_at": "2026-12-12T07:23:41.867Z",
   "counts": {
     "products": 1138,
     "qty_known": 541,
     "qty_hidden": 41,
     "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1280,
-    "total_value": 35889340
+    "sum_qty": 1276,
+    "total_value": 35831840
   },
   "products": [
     {
@@ -5607,6 +5607,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 47186,
+      "name": "Corsair 3500X RS-R ARGB Mid-Tower Case – White",
+      "sku": "CASE-NEW-CORSAIR-3500X-RS-R-ARGB-MID-TOWER-CASE&#8212;2",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3500x-rs-r-argb-mid-tower-case-2-white/",
+      "price_lkr": 37500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-08T110411.187.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 47020,
       "name": "KOORUI 25″ G2511E 320Hz IPS FHD HDR400 GAMING MONITOR (3 YEARS WARRANTY)",
       "sku": "MON-NEW-KOORUI-25-G2511E-320HZ-IPS-FHD-HDR400",
@@ -7495,21 +7510,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T101626.845.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 27606,
-      "name": "ANTEC CX300 RGB BLACK CASING (1 YEAR WARRANTY)",
-      "sku": "CASE-NEW-ANTEC-CX300-RGB-BLACK",
-      "permalink": "https://pcbuilders.lk/antec-case-new-antec-cx300-rgb-black-black/",
-      "price_lkr": 19000,
-      "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-34-1.png",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 27606,
