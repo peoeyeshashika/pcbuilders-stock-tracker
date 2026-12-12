@@ -1,14 +1,14 @@
 {
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T08:05:43.319Z",
+  "scraped_at": "2026-12-12T08:07:41.180Z",
   "counts": {
-    "products": 1132,
-    "qty_known": 535,
+    "products": 1131,
+    "qty_known": 534,
     "qty_hidden": 41,
     "backorder": 556,
     "out_of_stock": 0,
-    "sum_qty": 1262,
-    "total_value": 34904840
+    "sum_qty": 1260,
+    "total_value": 34880640
   },
   "products": [
     {
@@ -85,21 +85,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1470247240_IMG_664681.png",
       "categories": "Graphics Cards, PC Components"
-    },
-    {
-      "id": 67167,
-      "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – WHITE",
-      "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-24-PIN-GPU-EXTENSION-ARGB-CA-2",
-      "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-24-pin-gpu-extension-argb-ca-2-black/",
-      "price_lkr": 7200,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1-50-425x425-1.png",
-      "categories": "Extension Cables"
     },
     {
       "id": 67162,
@@ -4683,8 +4668,8 @@
       "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-maxfit6-mk920-wireless-mechanica/",
       "price_lkr": 17000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -16995,5 +16980,5 @@
   "baseline": false,
   "previous_date": "2026-12-12 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

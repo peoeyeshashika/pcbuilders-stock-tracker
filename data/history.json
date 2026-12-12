@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T08:05:43.382Z",
+    "generated_at": "2026-12-12T08:07:41.206Z",
     "decreases": [
       {
         "id": 48600,
@@ -4523,6 +4523,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
+        "id": 52474,
+        "name": "FANTECH MAXFIT6 MK920 WIRELESS MECHANICAL KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-MAXFIT6-MK920-WIRELESS-MECHANICA",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 17000,
+        "value": 17000,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-maxfit6-mk920-wireless-mechanica/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/e079dcab66f5e3269a1afe05d1b7d513.png"
+      },
+      {
         "id": 23738,
         "name": "RAIDMAX INFINITA I800 ARGB MID-TOWER GAMING CASE",
         "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB",
@@ -4616,14 +4629,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 0,
-      "decrease_units": 18,
+      "decrease_units": 19,
       "increase_units": 0,
-      "decrease_value": 637500,
+      "decrease_value": 654500,
       "increase_value": 0,
-      "net_units": -18,
-      "net_value": -637500
+      "net_units": -19,
+      "net_value": -654500
     }
   }
 ]
