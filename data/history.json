@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T06:45:46.655Z",
+    "generated_at": "2026-12-12T06:47:44.106Z",
     "decreases": [
       {
         "id": 66902,
@@ -4469,6 +4469,19 @@
         "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i800-argb/",
         "categories": "PC Cases, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
+      },
+      {
+        "id": 49145,
+        "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS & 6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 11000,
+        "value": 11000,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png"
       },
       {
         "id": 66270,
@@ -4525,14 +4538,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 0,
-      "decrease_value": 155000,
+      "decrease_value": 166000,
       "increase_value": 0,
-      "net_units": -9,
-      "net_value": -155000
+      "net_units": -10,
+      "net_value": -166000
     }
   }
 ]
