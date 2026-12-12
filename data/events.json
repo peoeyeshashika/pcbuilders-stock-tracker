@@ -6078,5 +6078,21 @@
     "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro2000sfc-2-years-board-1-y/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-17-500x433.png",
     "categories": "PC Components, UPS"
+  },
+  {
+    "at": "2026-12-12T07:45:45.978Z",
+    "date": "2026-12-12",
+    "direction": "decrease",
+    "id": 43919,
+    "name": "256GB NVME (USED ITEM)",
+    "sku": "SSD-USED-256GB-NVME",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 12500,
+    "value": 12500,
+    "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png",
+    "categories": "NVMe SSD, PC Components, Storage"
   }
 ]

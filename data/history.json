@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T07:43:45.121Z",
+    "generated_at": "2026-12-12T07:45:46.008Z",
     "decreases": [
       {
         "id": 48600,
@@ -4536,6 +4536,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-36-1.png"
       },
       {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png"
+      },
+      {
         "id": 49145,
         "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS & 6 MONTHS WARRANTY)",
         "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
@@ -4603,14 +4616,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 0,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 0,
-      "decrease_value": 622500,
+      "decrease_value": 635000,
       "increase_value": 0,
-      "net_units": -16,
-      "net_value": -622500
+      "net_units": -17,
+      "net_value": -635000
     }
   }
 ]
