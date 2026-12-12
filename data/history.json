@@ -4664,5 +4664,22 @@
       "net_units": -21,
       "net_value": -700250
     }
+  },
+  {
+    "date": "2026-12-13",
+    "compared_to": "2026-12-12",
+    "generated_at": "2026-12-12T18:32:19.454Z",
+    "decreases": [],
+    "increases": [],
+    "totals": {
+      "decrease_items": 0,
+      "increase_items": 0,
+      "decrease_units": 0,
+      "increase_units": 0,
+      "decrease_value": 0,
+      "increase_value": 0,
+      "net_units": 0,
+      "net_value": 0
+    }
   }
 ]
