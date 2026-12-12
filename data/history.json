@@ -4416,7 +4416,7 @@
   {
     "date": "2026-12-12",
     "compared_to": "2026-12-12 open",
-    "generated_at": "2026-12-12T08:15:45.954Z",
+    "generated_at": "2026-12-12T08:17:46.330Z",
     "decreases": [
       {
         "id": 48600,
@@ -4495,6 +4495,19 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro2000sfc-2-years-board-1-y/",
         "categories": "PC Components, UPS",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-17-500x433.png"
+      },
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
       },
       {
         "id": 20821,
@@ -4629,14 +4642,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 16,
+      "decrease_items": 17,
       "increase_items": 0,
-      "decrease_units": 19,
+      "decrease_units": 20,
       "increase_units": 0,
-      "decrease_value": 654500,
+      "decrease_value": 699500,
       "increase_value": 0,
-      "net_units": -19,
-      "net_value": -654500
+      "net_units": -20,
+      "net_value": -699500
     }
   }
 ]
