@@ -6494,5 +6494,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7600x/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-13T10:04:26.329Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 30433,
+    "name": "128GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-128GB-2",
+    "from": 9,
+    "to": 8,
+    "delta": -1,
+    "price_lkr": 7000,
+    "value": 7000,
+    "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
   }
 ]

@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T10:02:25.153Z",
+    "generated_at": "2026-12-13T10:04:26.353Z",
     "decreases": [
       {
         "id": 40453,
@@ -4788,6 +4788,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       },
       {
+        "id": 30433,
+        "name": "128GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-128GB-2",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 7000,
+        "value": 7000,
+        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
+      },
+      {
         "id": 41453,
         "name": "casing fans – 4 pro black – pwm ( REVERSE )",
         "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
@@ -4843,14 +4856,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 2,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 2,
-      "decrease_value": 542400,
+      "decrease_value": 549400,
       "increase_value": 53500,
-      "net_units": -11,
-      "net_value": -488900
+      "net_units": -12,
+      "net_value": -495900
     }
   }
 ]
