@@ -6334,5 +6334,21 @@
     "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
     "categories": "Desktop RAM, Memory, PC Components"
+  },
+  {
+    "at": "2026-12-13T06:28:24.515Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 41453,
+    "name": "casing fans – 4 pro black – pwm ( REVERSE )",
+    "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
+    "from": 15,
+    "to": 12,
+    "delta": -3,
+    "price_lkr": 1800,
+    "value": 5400,
+    "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png",
+    "categories": "Case Fans, PC Components"
   }
 ]
