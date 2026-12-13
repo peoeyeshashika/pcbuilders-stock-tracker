@@ -4668,8 +4668,60 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T09:42:24.044Z",
+    "generated_at": "2026-12-13T09:44:25.040Z",
     "decreases": [
+      {
+        "id": 40453,
+        "name": "Gigabyte GeForce RTX 5060 GAMING OC 8G GRAPHIC CARD (3 YEARS WARRANTY)",
+        "sku": "GPU-NEW-GIGABYTE-RTX-5060-GAMING-OC-8G",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 197000,
+        "value": 197000,
+        "permalink": "https://pcbuilders.lk/gigabyte-rtx-5060/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-20T155743.949.png"
+      },
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 96000,
+        "value": 96000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 67197,
+        "name": "ASROCK B850 PRO-A WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B850-PRO-A-WIFI",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 79000,
+        "value": 79000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b850-pro-a-wifi/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x625.png"
+      },
+      {
+        "id": 18883,
+        "name": "AMD RYZEN 5 7600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-7600X",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 65500,
+        "value": 65500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7600x/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png"
+      },
       {
         "id": 50263,
         "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
@@ -4695,6 +4747,19 @@
         "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
+        "id": 54724,
+        "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-750W",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 24000,
+        "value": 24000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
         "id": 35639,
@@ -4778,14 +4843,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 11,
       "increase_items": 2,
-      "decrease_units": 8,
+      "decrease_units": 13,
       "increase_units": 2,
-      "decrease_value": 80900,
+      "decrease_value": 542400,
       "increase_value": 53500,
-      "net_units": -6,
-      "net_value": -27400
+      "net_units": -11,
+      "net_value": -488900
     }
   }
 ]
