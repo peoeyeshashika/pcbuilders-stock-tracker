@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T06:38:30.808Z",
+    "generated_at": "2026-12-13T06:40:30.949Z",
     "decreases": [
       {
         "id": 35639,
@@ -4723,17 +4723,30 @@
         "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
         "categories": "Desktop RAM, Memory, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png"
+      },
+      {
+        "id": 62934,
+        "name": "ASUS PRIME A320M-K MOTHERBOARD (USED ITEM)",
+        "sku": "MB-USED-ASUS-PRIME-A320M-K",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 15500,
+        "value": 15500,
+        "permalink": "https://pcbuilders.lk/used-asus-mb-used-asus-prime-a320m-k/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/final_a320m_k.png"
       }
     ],
     "totals": {
       "decrease_items": 3,
-      "increase_items": 1,
+      "increase_items": 2,
       "decrease_units": 5,
-      "increase_units": 1,
+      "increase_units": 2,
       "decrease_value": 22400,
-      "increase_value": 38000,
-      "net_units": -4,
-      "net_value": 15600
+      "increase_value": 53500,
+      "net_units": -3,
+      "net_value": 31100
     }
   }
 ]
