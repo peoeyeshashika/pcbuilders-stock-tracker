@@ -6590,5 +6590,53 @@
     "permalink": "https://pcbuilders.lk/cable/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/POWER1.png",
     "categories": "Power Cables, Cables &amp; Adapters"
+  },
+  {
+    "at": "2026-12-13T12:12:25.359Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 67134,
+    "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 6800,
+    "value": 6800,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x600.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-13T12:12:25.359Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 48755,
+    "name": "ASUS PRIME A520M-K MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASUS-PRIME-A520M-K",
+    "from": 15,
+    "to": 14,
+    "delta": -1,
+    "price_lkr": 26500,
+    "value": 26500,
+    "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp",
+    "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-13T12:12:25.359Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 39777,
+    "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-TARY",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 63000,
+    "value": 63000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600gt-tary/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]

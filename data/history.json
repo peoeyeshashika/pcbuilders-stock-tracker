@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T12:10:27.472Z",
+    "generated_at": "2026-12-13T12:12:25.404Z",
     "decreases": [
       {
         "id": 40453,
@@ -4723,6 +4723,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png"
       },
       {
+        "id": 39777,
+        "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-TARY",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 63000,
+        "value": 63000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600gt-tary/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png"
+      },
+      {
         "id": 50263,
         "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
         "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
@@ -4747,6 +4760,19 @@
         "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
+        "id": 48755,
+        "name": "ASUS PRIME A520M-K MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASUS-PRIME-A520M-K",
+        "from": 15,
+        "to": 14,
+        "delta": -1,
+        "price_lkr": 26500,
+        "value": 26500,
+        "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp"
       },
       {
         "id": 54724,
@@ -4812,6 +4838,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
         "categories": "Laptop Coolers, Laptops",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
+      },
+      {
+        "id": 67134,
+        "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 6800,
+        "value": 6800,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x600.png"
       },
       {
         "id": 41453,
@@ -4895,14 +4934,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 18,
       "increase_items": 2,
-      "decrease_units": 18,
+      "decrease_units": 21,
       "increase_units": 2,
-      "decrease_value": 568900,
+      "decrease_value": 665200,
       "increase_value": 53500,
-      "net_units": -16,
-      "net_value": -515400
+      "net_units": -19,
+      "net_value": -611700
     }
   }
 ]
