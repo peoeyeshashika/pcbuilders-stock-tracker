@@ -6382,5 +6382,21 @@
     "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-13T08:30:29.396Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 62492,
+    "name": "VERBATIM 16GB PinStripe USB Flash Drive – Black (3 YEARS WARRANTY)",
+    "sku": "SSD-NEW-VERBATIM-16GB-PINSTRIPE-USB-FLASH-DRIVE-BLACK",
+    "from": 8,
+    "to": 7,
+    "delta": -1,
+    "price_lkr": 3500,
+    "value": 3500,
+    "permalink": "https://pcbuilders.lk/auto-3/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png",
+    "categories": "USB Flash Drives"
   }
 ]

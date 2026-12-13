@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T08:28:24.411Z",
+    "generated_at": "2026-12-13T08:30:29.458Z",
     "decreases": [
       {
         "id": 19871,
@@ -4721,6 +4721,19 @@
         "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
         "categories": "Case Fans, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png"
+      },
+      {
+        "id": 62492,
+        "name": "VERBATIM 16GB PinStripe USB Flash Drive – Black (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-VERBATIM-16GB-PINSTRIPE-USB-FLASH-DRIVE-BLACK",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 3500,
+        "value": 3500,
+        "permalink": "https://pcbuilders.lk/auto-3/",
+        "categories": "USB Flash Drives",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png"
       }
     ],
     "increases": [
@@ -4752,14 +4765,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 2,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 2,
-      "decrease_value": 49400,
+      "decrease_value": 52900,
       "increase_value": 53500,
-      "net_units": -4,
-      "net_value": 4100
+      "net_units": -5,
+      "net_value": 600
     }
   }
 ]
