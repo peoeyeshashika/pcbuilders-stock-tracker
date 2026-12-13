@@ -6286,5 +6286,21 @@
     "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png",
     "categories": "Power Supplies, PC Components"
+  },
+  {
+    "at": "2026-12-13T03:00:33.122Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 31283,
+    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+    "from": 9,
+    "to": 8,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
+    "categories": "Laptop Coolers, Laptops"
   }
 ]
