@@ -4668,8 +4668,21 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T09:08:26.849Z",
+    "generated_at": "2026-12-13T09:10:31.814Z",
     "decreases": [
+      {
+        "id": 50263,
+        "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
+        "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 28000,
+        "value": 28000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
+      },
       {
         "id": 19871,
         "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
@@ -4765,14 +4778,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 2,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 2,
-      "decrease_value": 52900,
+      "decrease_value": 80900,
       "increase_value": 53500,
-      "net_units": -5,
-      "net_value": 600
+      "net_units": -6,
+      "net_value": -27400
     }
   }
 ]

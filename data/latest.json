@@ -1,14 +1,14 @@
 {
   "date": "2026-12-13",
-  "scraped_at": "2026-12-13T09:08:26.808Z",
+  "scraped_at": "2026-12-13T09:10:31.749Z",
   "counts": {
     "products": 1134,
     "qty_known": 535,
     "qty_hidden": 41,
     "backorder": 558,
     "out_of_stock": 0,
-    "sum_qty": 1255,
-    "total_value": 34859890
+    "sum_qty": 1254,
+    "total_value": 34831890
   },
   "products": [
     {
@@ -4773,8 +4773,8 @@
       "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
       "price_lkr": 28000,
       "is_in_stock": true,
-      "stock_text": "7 in stock",
-      "qty": 7,
+      "stock_text": "6 in stock",
+      "qty": 6,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -17025,5 +17025,5 @@
   "baseline": false,
   "previous_date": "2026-12-13 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
