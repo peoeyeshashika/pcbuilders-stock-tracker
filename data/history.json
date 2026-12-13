@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T15:26:23.172Z",
+    "generated_at": "2026-12-13T15:28:25.581Z",
     "decreases": [
       {
         "id": 40453,
@@ -4840,6 +4840,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       },
       {
+        "id": 67162,
+        "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – BLACK",
+        "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-24-PIN-GPU-EXTENSION-ARGB-CA",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 7200,
+        "value": 7200,
+        "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-24-pin-gpu-extension-argb-ca-black/",
+        "categories": "Extension Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9a9c79e1-ddab-4923-8830-2094e76a6f50-500x554.png"
+      },
+      {
         "id": 67134,
         "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
@@ -4947,14 +4960,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 19,
+      "decrease_items": 20,
       "increase_items": 2,
-      "decrease_units": 22,
+      "decrease_units": 23,
       "increase_units": 2,
-      "decrease_value": 669150,
+      "decrease_value": 676350,
       "increase_value": 53500,
-      "net_units": -20,
-      "net_value": -615650
+      "net_units": -21,
+      "net_value": -622850
     }
   }
 ]
