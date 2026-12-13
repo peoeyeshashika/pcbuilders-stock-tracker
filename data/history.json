@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T04:50:32.526Z",
+    "generated_at": "2026-12-13T04:52:27.121Z",
     "decreases": [
       {
         "id": 35639,
@@ -4697,16 +4697,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 23023,
+        "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR4-320",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 38000,
+        "value": 38000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png"
+      }
+    ],
     "totals": {
       "decrease_items": 2,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 2,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 17000,
-      "increase_value": 0,
-      "net_units": -2,
-      "net_value": -17000
+      "increase_value": 38000,
+      "net_units": -1,
+      "net_value": 21000
     }
   }
 ]
