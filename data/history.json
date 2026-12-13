@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T11:20:26.516Z",
+    "generated_at": "2026-12-13T11:22:33.941Z",
     "decreases": [
       {
         "id": 40453,
@@ -4851,6 +4851,19 @@
         "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-1801-copy/",
         "categories": "Combo Kits",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x625.png"
+      },
+      {
+        "id": 25495,
+        "name": "CABLE –  LAPTOP POWER CABLE",
+        "sku": "ACC-NEW-CABLE&#8212;LAPTOP-POWER-CABLE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/cable/",
+        "categories": "Power Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/POWER1.png"
       }
     ],
     "increases": [
@@ -4882,14 +4895,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 2,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 2,
-      "decrease_value": 568400,
+      "decrease_value": 568900,
       "increase_value": 53500,
-      "net_units": -15,
-      "net_value": -514900
+      "net_units": -16,
+      "net_value": -515400
     }
   }
 ]
