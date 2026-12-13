@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T12:26:25.660Z",
+    "generated_at": "2026-12-13T12:28:25.335Z",
     "decreases": [
       {
         "id": 40453,
@@ -4866,6 +4866,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png"
       },
       {
+        "id": 62756,
+        "name": "UGREEN DP Male to VGA Female Converter – DP109 – 20415 (1 Year Warranty)",
+        "sku": "ACC-NEW-UGREEN-DP-MALE-TO-VGA-FEMALE-CONVERTER-DP109",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 3950,
+        "value": 3950,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-dp-male-to-vga-female-converter-dp109/",
+        "categories": "Converters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T101030.620.png"
+      },
+      {
         "id": 62492,
         "name": "VERBATIM 16GB PinStripe USB Flash Drive – Black (3 YEARS WARRANTY)",
         "sku": "SSD-NEW-VERBATIM-16GB-PINSTRIPE-USB-FLASH-DRIVE-BLACK",
@@ -4934,14 +4947,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 19,
       "increase_items": 2,
-      "decrease_units": 21,
+      "decrease_units": 22,
       "increase_units": 2,
-      "decrease_value": 665200,
+      "decrease_value": 669150,
       "increase_value": 53500,
-      "net_units": -19,
-      "net_value": -611700
+      "net_units": -20,
+      "net_value": -615650
     }
   }
 ]
