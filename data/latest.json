@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "scraped_at": "2026-12-13T06:18:32.487Z",
+  "scraped_at": "2026-12-13T06:20:27.115Z",
   "counts": {
     "products": 1135,
     "qty_known": 537,
@@ -15498,7 +15498,7 @@
       "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-2tb-4-0-nvme-2-2tb/",
       "price_lkr": 158500,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
