@@ -4668,8 +4668,21 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T07:22:25.302Z",
+    "generated_at": "2026-12-13T07:24:25.111Z",
     "decreases": [
+      {
+        "id": 19871,
+        "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-MSI-A520M-A-PRO",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
       {
         "id": 35639,
         "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
@@ -4739,14 +4752,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 2,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 2,
-      "decrease_value": 22400,
+      "decrease_value": 49400,
       "increase_value": 53500,
-      "net_units": -3,
-      "net_value": 31100
+      "net_units": -4,
+      "net_value": 4100
     }
   }
 ]

@@ -6366,5 +6366,21 @@
     "permalink": "https://pcbuilders.lk/used-asus-mb-used-asus-prime-a320m-k/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/final_a320m_k.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-13T07:24:25.087Z",
+    "date": "2026-12-13",
+    "direction": "decrease",
+    "id": 19871,
+    "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-MSI-A520M-A-PRO",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 27000,
+    "value": 27000,
+    "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
+    "categories": "Motherboards, PC Components"
   }
 ]
