@@ -4668,7 +4668,7 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T10:16:24.587Z",
+    "generated_at": "2026-12-13T10:18:23.919Z",
     "decreases": [
       {
         "id": 40453,
@@ -4762,6 +4762,32 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
+        "id": 30433,
+        "name": "128GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-128GB-2",
+        "from": 9,
+        "to": 7,
+        "delta": -2,
+        "price_lkr": 7000,
+        "value": 14000,
+        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
+      },
+      {
+        "id": 32615,
+        "name": "GAMDIAS MARS E4M CASE WITH POWER SUPPLY",
+        "sku": "CASE-NEW-GAMDIAS-MARS-E4M-CASE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-mars-e4m-case/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-11T152042.006.png"
+      },
+      {
         "id": 35639,
         "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
         "sku": "GEN-NEW-ANKER-A3959H11-SOUNDCORE-R50I-NC-TRUE-WI",
@@ -4788,19 +4814,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       },
       {
-        "id": 30433,
-        "name": "128GB SATA SSD (USED ITEM)",
-        "sku": "SSD-USED-128GB-2",
-        "from": 9,
-        "to": 8,
-        "delta": -1,
-        "price_lkr": 7000,
-        "value": 7000,
-        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
-        "categories": "PC Components, SATA SSD, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
-      },
-      {
         "id": 41453,
         "name": "casing fans – 4 pro black – pwm ( REVERSE )",
         "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
@@ -4825,6 +4838,19 @@
         "permalink": "https://pcbuilders.lk/auto-3/",
         "categories": "USB Flash Drives",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png"
+      },
+      {
+        "id": 67024,
+        "name": "R8 keyboard – 1901 Gaming Keyboard (6 months warranty)",
+        "sku": "GEN-NEW-R8-KEYBOARD-1901",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 2000,
+        "value": 2000,
+        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-1801-copy/",
+        "categories": "Combo Kits",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x625.png"
       }
     ],
     "increases": [
@@ -4856,14 +4882,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 14,
       "increase_items": 2,
-      "decrease_units": 14,
+      "decrease_units": 17,
       "increase_units": 2,
-      "decrease_value": 549400,
+      "decrease_value": 568400,
       "increase_value": 53500,
-      "net_units": -12,
-      "net_value": -495900
+      "net_units": -15,
+      "net_value": -514900
     }
   }
 ]
