@@ -4668,8 +4668,21 @@
   {
     "date": "2026-12-13",
     "compared_to": "2026-12-13 open",
-    "generated_at": "2026-12-13T04:48:25.098Z",
+    "generated_at": "2026-12-13T04:50:32.526Z",
     "decreases": [
+      {
+        "id": 35639,
+        "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-A3959H11-SOUNDCORE-R50I-NC-TRUE-WI",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
       {
         "id": 31283,
         "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
@@ -4686,14 +4699,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 8500,
+      "decrease_value": 17000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -8500
+      "net_units": -2,
+      "net_value": -17000
     }
   }
 ]
