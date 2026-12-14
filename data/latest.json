@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T13:20:45.007Z",
+  "scraped_at": "2026-12-14T13:22:32.201Z",
   "counts": {
-    "products": 1134,
+    "products": 1133,
     "qty_known": 528,
     "qty_hidden": 41,
-    "backorder": 565,
+    "backorder": 564,
     "out_of_stock": 0,
     "sum_qty": 1229,
     "total_value": 33866440
@@ -1334,7 +1334,7 @@
     {
       "id": 65560,
       "name": "ELGATO PROMPTER WITH DISPLAY",
-      "sku": "ACC-NEW-ELGATO-PROMPTER-WITH-DISPLAY",
+      "sku": "0002837",
       "permalink": "https://pcbuilders.lk/elgato-6/",
       "price_lkr": 96000,
       "is_in_stock": true,
@@ -1919,7 +1919,7 @@
     {
       "id": 64855,
       "name": "Gamdias Aura GC103M ARGB Micro-Tower Case",
-      "sku": "CASE-NEW-GAMDIAS-AURA-GC103M-ARGB-MICRO-TOWER-CASE",
+      "sku": "0003391",
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc103m-argb-micro-tower-case/",
       "price_lkr": 12500,
       "is_in_stock": true,
@@ -5174,7 +5174,7 @@
     {
       "id": 48443,
       "name": "MSI Pro MP273 E14A 27 Inch 144Hz 1ms FHD IPS Productivity Monitors Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-PRO-MP273-E14A-27-INCH-144HZ-1MS-FHD",
+      "sku": "0003171",
       "permalink": "https://pcbuilders.lk/msi-mon-new-msi-pro-mp273-e14a-27-inch-144hz-1ms-fhd/",
       "price_lkr": 47500,
       "is_in_stock": true,
@@ -5459,7 +5459,7 @@
     {
       "id": 47215,
       "name": "Corsair ICUE FRAME 4000D RS ARGB Airflow Mid-Tower ATX White Case (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-ICUE-FRAME-4000D-RS-ARGB-AIRFLOW",
+      "sku": "0002879",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-frame-4000d-rs-argb-airflow-white/",
       "price_lkr": 40000,
       "is_in_stock": true,
@@ -6464,7 +6464,7 @@
     {
       "id": 39176,
       "name": "MSI MAG 255XF 24.5′ Inch FHD 300Hz Rapid IPS 0.5ms AMD FreeSync Premium Gaming Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-MAG-255XF-24-5-INCH-FHD-300HZ-RAPID-",
+      "sku": "0002966",
       "permalink": "https://pcbuilders.lk/msi-mon-new-msi-mag-255xf-24-5-inch-fhd-300hz-rapid/",
       "price_lkr": 60500,
       "is_in_stock": true,
@@ -6809,7 +6809,7 @@
     {
       "id": 35069,
       "name": "AMD RYZEN 7 5700G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-5700G-2",
+      "sku": "0002591",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700g-2/",
       "price_lkr": 73500,
       "is_in_stock": true,
@@ -7319,7 +7319,7 @@
     {
       "id": 27650,
       "name": "AMD RYZEN 7 9800X3D PROCESSOR TRAY (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-9800X3D-PROCESSOR-TRAY",
+      "sku": "0002541",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-9800x3d-processor-tray/",
       "price_lkr": 147000,
       "is_in_stock": true,
@@ -8954,7 +8954,7 @@
     {
       "id": 65517,
       "name": "MSI PRO Forge M051R ARGB Mini-Tower Case (2 Years Warranty)",
-      "sku": "CASE-NEW-MSI-PRO-FORGE-M051R-ARGB-MINI-TOWER-CASE",
+      "sku": "0003396",
       "permalink": "https://pcbuilders.lk/msi-case-new-msi-pro-forge-m051r-argb-mini-tower-case/",
       "price_lkr": 14500,
       "is_in_stock": true,
@@ -16944,21 +16944,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T231316.333.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 20283,
-      "name": "NZXT H5 (2023) FLOW EDITION ATX MID TOWER WHITE CASE",
-      "sku": "0001527",
-      "permalink": "https://pcbuilders.lk/nzxt-case-new-nzxt-h5-2023-flow-edition-atx-mid-tower-white/",
-      "price_lkr": 29000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-38.png",
       "categories": "PC Cases, PC Components"
     },
     {
