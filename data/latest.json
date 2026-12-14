@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T04:20:28.375Z",
+  "scraped_at": "2026-12-14T04:22:25.367Z",
   "counts": {
-    "products": 1132,
+    "products": 1133,
     "qty_known": 529,
     "qty_hidden": 41,
-    "backorder": 562,
+    "backorder": 563,
     "out_of_stock": 0,
     "sum_qty": 1231,
     "total_value": 34109940
@@ -6269,7 +6269,7 @@
     {
       "id": 39897,
       "name": "Gamdias Aura GL360 Digital ARGB 360MM Cpu Liquid Cooler (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-AURA-GL360-DIGITAL-ARGB-360MM",
+      "sku": "0002960",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aura-gl360-digital-argb-360mm/",
       "price_lkr": 26000,
       "is_in_stock": true,
@@ -7994,7 +7994,7 @@
     {
       "id": 20031,
       "name": "MSI H610M-E PRO DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-H610M-E-PRO-DDR5",
+      "sku": "0001770",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h610m-e-pro-ddr5/",
       "price_lkr": 36500,
       "is_in_stock": true,
@@ -10889,7 +10889,7 @@
     {
       "id": 55952,
       "name": "MSI PRO B760M P DDR4 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-B760M-P-DDR4",
+      "sku": "0002001",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b760m-p-ddr4/",
       "price_lkr": 48500,
       "is_in_stock": true,
@@ -10902,9 +10902,24 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 55919,
+      "name": "MSI H810M-E Pro DDR5 Motherboard (3 YEARS WARRANTY)",
+      "sku": "0003221",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h810m-e-pro-ddr5/",
+      "price_lkr": 44000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-25T122731.556.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 55909,
       "name": "MSI B760M Gaming Plus (Wi-Fi) DDR4 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-B760M-GAMING-PLUS-WI-FI-DDR4",
+      "sku": "0003417",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-b760m-gaming-plus-wi-fi-ddr4/",
       "price_lkr": 73000,
       "is_in_stock": true,
@@ -13319,7 +13334,7 @@
     {
       "id": 42415,
       "name": "MSI B760M-E Pro DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-B760M-E-PRO-DDR5",
+      "sku": "0002868",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-b760m-e-pro-ddr5/",
       "price_lkr": 38500,
       "is_in_stock": true,
@@ -14924,7 +14939,7 @@
     {
       "id": 32929,
       "name": "MSI PRO Z790-P (WIFI) DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-Z790-P-WIFI-DDR5",
+      "sku": "0002662",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-z790-p-wifi-ddr5/",
       "price_lkr": 99000,
       "is_in_stock": true,
@@ -16049,7 +16064,7 @@
     {
       "id": 20231,
       "name": "MSI Z790 GAMING PLUS (WIFI) DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-Z790-GAMING-PLUS-WIFI-DDR5",
+      "sku": "0001928",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-z790-gaming-plus-wifi-ddr5/",
       "price_lkr": 110500,
       "is_in_stock": true,
@@ -16064,7 +16079,7 @@
     {
       "id": 20157,
       "name": "MSI PRO H610M-E DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-H610M-E-DDR4",
+      "sku": "0001143",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-h610m-e-ddr4/",
       "price_lkr": 35000,
       "is_in_stock": true,
@@ -16079,7 +16094,7 @@
     {
       "id": 20150,
       "name": "MSI PRO B650M P DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-B650M-P-DDR5",
+      "sku": "0001985",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b650m-p-ddr5/",
       "price_lkr": 52000,
       "is_in_stock": true,
@@ -16289,7 +16304,7 @@
     {
       "id": 19619,
       "name": "GAMDIAS AURA GL360 RGB 360MM CPU LIQUID COOLER (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-AURA-GL360-RGB-360MM",
+      "sku": "0001725",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aura-gl360-rgb-360mm/",
       "price_lkr": 22000,
       "is_in_stock": true,
