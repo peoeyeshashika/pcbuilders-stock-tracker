@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T15:32:40.704Z",
+  "scraped_at": "2026-12-14T15:34:35.919Z",
   "counts": {
     "products": 1238,
     "qty_known": 528,
@@ -9068,7 +9068,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-gx21g06610-500x625.jpg",
       "categories": "Cables &amp; Adapters, Chargers"
     },
     {
