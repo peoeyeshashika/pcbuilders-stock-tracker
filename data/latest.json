@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T04:10:27.013Z",
+  "scraped_at": "2026-12-14T04:12:26.447Z",
   "counts": {
-    "products": 1129,
+    "products": 1132,
     "qty_known": 529,
     "qty_hidden": 41,
-    "backorder": 559,
+    "backorder": 562,
     "out_of_stock": 0,
     "sum_qty": 1231,
     "total_value": 34109940
@@ -1349,7 +1349,7 @@
     {
       "id": 65557,
       "name": "ELGATO FACECAM NEO FHD WEBCAM",
-      "sku": "WEBCAM-NEW-ELGATO-FACECAM-NEO-FHD-WEBCAM",
+      "sku": "0002583",
       "permalink": "https://pcbuilders.lk/elgato-5/",
       "price_lkr": 32000,
       "is_in_stock": true,
@@ -1394,7 +1394,7 @@
     {
       "id": 65540,
       "name": "Elgato Wave Mic Arm LP",
-      "sku": "CAPTURE-NEW-ELGATO-WAVE-MIC-ARM-LP",
+      "sku": "0003524",
       "permalink": "https://pcbuilders.lk/elgato-3/",
       "price_lkr": 37500,
       "is_in_stock": true,
@@ -1904,7 +1904,7 @@
     {
       "id": 64859,
       "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
-      "sku": "CASE-NEW-GAMDIAS-AURA-GC107-ELITE-ARGB-MICRO-TOWER-CAS",
+      "sku": "0003390",
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
       "price_lkr": 21500,
       "is_in_stock": true,
@@ -8984,7 +8984,7 @@
     {
       "id": 65510,
       "name": "PXN A11 Foldable Racing Wheel Stand",
-      "sku": "GEN-NEW-PXN-A11-FOLDABLE-RACING-WHEEL-STAND",
+      "sku": "0003428",
       "permalink": "https://pcbuilders.lk/auto-6/",
       "price_lkr": 28000,
       "is_in_stock": true,
@@ -8999,7 +8999,7 @@
     {
       "id": 65503,
       "name": "PXN A10 Foldable Racing Wheel Stand",
-      "sku": "ACC-NEW-PXN-A10-FOLDABLE-RACING-WHEEL-STAND",
+      "sku": "0003066",
       "permalink": "https://pcbuilders.lk/pxn-acc-new-pxn-a10-foldable-racing-wheel-stand/",
       "price_lkr": 25500,
       "is_in_stock": true,
@@ -9074,7 +9074,7 @@
     {
       "id": 64843,
       "name": "Gamdias Aura GC101M ARGB Micro-Tower Case",
-      "sku": "CASE-NEW-GAMDIAS-AURA-GC101M-ARGB-MICRO-TOWER-CASE",
+      "sku": "0003389",
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc101m-argb-micro-tower-case/",
       "price_lkr": 14000,
       "is_in_stock": true,
@@ -9777,6 +9777,21 @@
       "categories": "Processors, AMD, PC Components"
     },
     {
+      "id": 61617,
+      "name": "PXN P5 Wireless Gaming Controller – Black (1 YEAR WARRANTY)",
+      "sku": "0003262",
+      "permalink": "https://pcbuilders.lk/pxn-acc-pxn-p5-bk-black/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/p5_black-500x625.png",
+      "categories": "Game Controllers, Gaming Peripherals"
+    },
+    {
       "id": 61582,
       "name": "AWP APO20000 20KVA ONLINE UPS (2 YEARS WARRANTY)",
       "sku": "GEN-NEW-AWP-APO20000-20KVA-ONLINE-UPS",
@@ -9929,9 +9944,9 @@
     {
       "id": 61549,
       "name": "PXN V10 ULTRA Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V10-ULTRA-RACING-STEERING-WHEEL",
+      "sku": "0003261",
       "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v10-ultra-racing-steering-wheel/",
-      "price_lkr": 87500,
+      "price_lkr": 89500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -9944,7 +9959,7 @@
     {
       "id": 61547,
       "name": "PXN V900 GEN2 Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V900-GEN2-RACING-STEERING-WHEEL",
+      "sku": "0003425",
       "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v900-gen2-racing-steering-wheel/",
       "price_lkr": 35500,
       "is_in_stock": true,
@@ -11294,7 +11309,7 @@
     {
       "id": 55155,
       "name": "ELGATO XLR MICROPHONE CABLE (2 Years Warranty)",
-      "sku": "ACC-NEW-ELGATO-XLR-MICROPHONE-CABLE",
+      "sku": "0002835",
       "permalink": "https://pcbuilders.lk/elgato-microphone-cable-2/",
       "price_lkr": 8000,
       "is_in_stock": true,
@@ -11309,7 +11324,7 @@
     {
       "id": 55144,
       "name": "GAMDIAS MERCURY P1 1500 USB C HUB",
-      "sku": "GEN-NEW-GAMDIAS-MERCURY-P1-1500-USB-C-HUB",
+      "sku": "0003199",
       "permalink": "https://pcbuilders.lk/gamdias-mercury-p1/",
       "price_lkr": 14500,
       "is_in_stock": true,
@@ -12314,9 +12329,9 @@
     {
       "id": 50400,
       "name": "PXN V99 Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V99-FORCE-FEEDBACK-RACING-WHEEL",
+      "sku": "0003065",
       "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v99-force-feedback-racing-wheel/",
-      "price_lkr": 75000,
+      "price_lkr": 78500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12614,9 +12629,9 @@
     {
       "id": 48166,
       "name": "Gamdias Boreas M2-61L CPU Air Cooler (3 Years Warranty)",
-      "sku": "COOL-NEW-GAMDIAS-BOREAS-M2-61L",
+      "sku": "0002673",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-m2-61l/",
-      "price_lkr": 26500,
+      "price_lkr": 29000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -13244,7 +13259,7 @@
     {
       "id": 43575,
       "name": "PXN V10 PRO Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V10-PRO-DIRECT-DRIVE-RACING-WHEEL",
+      "sku": "0003068",
       "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v10-pro-direct-drive-racing-wheel/",
       "price_lkr": 81000,
       "is_in_stock": true,
@@ -13677,11 +13692,26 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
+      "id": 39447,
+      "name": "INTEL CORE I9-14900K PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "0002682",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i9-14900k-2/",
+      "price_lkr": 173000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T113534.087.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 39299,
       "name": "INTEL CORE I7-14700 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I7-14700-2",
+      "sku": "0002699",
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i7-14700-2/",
-      "price_lkr": 130000,
+      "price_lkr": 118000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -14399,9 +14429,9 @@
     {
       "id": 35059,
       "name": "AMD RYZEN 5 3400G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-3400G",
+      "sku": "0002656",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-3400g/",
-      "price_lkr": 30000,
+      "price_lkr": 24500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -15269,9 +15299,9 @@
     {
       "id": 28963,
       "name": "GAMDIAS BOREAS E1-210 LITE CPU AIR COOLER",
-      "sku": "COOL-NEW-GAMDIAS-BOREAS-E1-210-LITE",
+      "sku": "0002561",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-e1-210-lite/",
-      "price_lkr": 5500,
+      "price_lkr": 5000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16227,6 +16257,21 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
+      "id": 19748,
+      "name": "INTEL CORE I5-12400F PROCESSOR (3 YEARS WARRANTY)",
+      "sku": "0000881",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-12400f/",
+      "price_lkr": 53500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4128-removebg-preview.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 19747,
       "name": "INTEL CORE I5-12400 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-INTEL-CORE-I5-12400",
@@ -16919,7 +16964,7 @@
     {
       "id": 19417,
       "name": "ELGATO CHAT LINK CABLE (2 Years Warranty)",
-      "sku": "ACC-NEW-ELGATO-CHAT-LINK-CABLE",
+      "sku": "0000493",
       "permalink": "https://pcbuilders.lk/elgato/",
       "price_lkr": 4000,
       "is_in_stock": true,
