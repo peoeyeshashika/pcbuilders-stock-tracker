@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T15:08:44.664Z",
+  "scraped_at": "2026-12-14T15:10:40.969Z",
   "counts": {
     "products": 1238,
     "qty_known": 528,
@@ -8547,6 +8547,51 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67696,
+      "name": "Lenovo LOQ 15IRH11E CORE5 Intel Core™ 5 205H 16GB 512GB RTX 3050 Windows 11 Home – 83Y90044SK (3 YEARS WARRANTY)",
+      "sku": "83Y90044SK",
+      "permalink": "https://pcbuilders.lk/lenovo-loq-15irh11e-core5-intel-core-5-205h-16gb-512gb-rtx-3050-windows-11-home/",
+      "price_lkr": 598490,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/83Y90044SK-500x625.jpg",
+      "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 67694,
+      "name": "Lenovo LOQ 15IRH11E Intel Core™ 7 230H 16GB 512GB RTX 3050 Windows 11 Home – 83Y90045SK (3 YEARS WARRANTY)",
+      "sku": "83Y90045SK",
+      "permalink": "https://pcbuilders.lk/lenovo-loq-15irh11e-intel-core-7-230h-16gb-512gb-rtx-3050-windows-11-home/",
+      "price_lkr": 625571,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/83Y90045SK-500x625.jpg",
+      "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 67692,
+      "name": "Lenovo IdeaCentre AIO 24IRH9 Core i5-13420H 512GB SSD 8GB RAM – F0HN00VPLK (1 YEAR WARRANTY)",
+      "sku": "F0HN00VPLK",
+      "permalink": "https://pcbuilders.lk/lenovo-ideacentre-aio-24irh9-core-i5-13420h-512gb-ssd-8gb-ram-f0hn00vplk-1-year/",
+      "price_lkr": 408870,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/F0HN00VPLK-500x625.jpg",
+      "categories": "All-in-One PCs, Mini PCs &amp; All-in-One"
+    },
+    {
       "id": 67690,
       "name": "Lenovo IdeaCentre AIO 24ILL11 Core Ultra 7 256V 512GB SSD – F0JY001KLK (3 YEARS WARRANTY)",
       "sku": "F0JY001KLK",
@@ -8995,21 +9040,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/GY51L52636-500x625.jpg",
       "categories": "Gaming Peripherals, Mouse"
-    },
-    {
-      "id": 67630,
-      "name": "Lenovo Legion 27U-10 27” UHD 3840 x 2160 resolution 30HZ – 67D1GAC1MY (3 YEARS WARRANTY)",
-      "sku": "67D1GAC1MY",
-      "permalink": "https://pcbuilders.lk/lenovo-legion-27u-10-27-uhd-3840-x-2160-resolution-30hz-67d1gac1my-3-years/",
-      "price_lkr": 92904,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/67D1GAC1MY-500x625.jpg",
-      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 67630,
@@ -12012,21 +12042,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 55952,
-      "name": "MSI PRO B760M P DDR4 Motherboard (3 YEARS WARRANTY)",
-      "sku": "0002001",
-      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b760m-p-ddr4/",
-      "price_lkr": 48500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-26T102943.254.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 55919,
       "name": "MSI H810M-E Pro DDR5 Motherboard (3 YEARS WARRANTY)",
       "sku": "0003221",
@@ -13992,6 +14007,36 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 47914,
+      "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-LENOVO-LEGION-27-27Q-10-IPS-1440P-240HZ-",
+      "permalink": "https://pcbuilders.lk/lenovo-legion-27-2/",
+      "price_lkr": 59260,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 47891,
+      "name": "LENOVO L24-4C 24″ 144HZ FHD IPS MONITOR (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-LENOVO-L24-4C-24-144HZ-FHD-IPS",
+      "permalink": "https://pcbuilders.lk/lenovo-l24/",
+      "price_lkr": 35176,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-64.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 47873,
       "name": "MSI B840M Gaming Plus (WIFI6E) DDR5 Motherboard (3 YEARS WARRANTY)",
       "sku": "MB-NEW-MSI-B840M-GAMING-PLUS-WIFI6E-DDR5",
@@ -14994,21 +15039,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T113534.087.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 39299,
-      "name": "INTEL CORE I7-14700 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "0002699",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i7-14700-2/",
-      "price_lkr": 118000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T112757.858.png",
       "categories": "INTEL, PC Components, Processors"
     },
     {
@@ -16480,36 +16510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-71-447x500.png",
       "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 31604,
-      "name": "RAIDMAX INFINITA I610 WOOD ARGB MID-TOWER GAMING CASE BLACK",
-      "sku": "0002706",
-      "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i610-wood-argb-black-black/",
-      "price_lkr": 22000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/65.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 31558,
-      "name": "AMD RYZEN 5 7500F TRAY PROCESSOR WITHOUT BOX/FAN (3 YEARS WARRANTY)",
-      "sku": "0002643",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7500f-without-box-fan/",
-      "price_lkr": 50000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-64.png",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 31604,
