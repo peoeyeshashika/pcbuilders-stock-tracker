@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T14:32:28.024Z",
+  "scraped_at": "2026-12-14T14:34:36.446Z",
   "counts": {
-    "products": 1164,
+    "products": 1190,
     "qty_known": 528,
     "qty_hidden": 41,
-    "backorder": 595,
+    "backorder": 621,
     "out_of_stock": 0,
     "sum_qty": 1228,
     "total_value": 33856940
@@ -9447,6 +9447,36 @@
       "categories": "Power Supplies"
     },
     {
+      "id": 64914,
+      "name": "TTRACING DUO V4 PRO BLACK GAMING CHAIR (1 YEARS WARRANTY)",
+      "sku": "0003499",
+      "permalink": "https://pcbuilders.lk/ttracing-chair-new-ttracing-duo-v4-pro-black-gaming-chair-black/",
+      "price_lkr": 60500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ttracing-duo-v4-pro-black-gaming-chair-ttrduov4pro-002.png",
+      "categories": "Gaming Chairs, Gaming &amp; Desk Setup"
+    },
+    {
+      "id": 64895,
+      "name": "MSI MAG 255F X24 24.5′ Inch FHD 240Hz Rapid IPS 0.5ms AMD FreeSync Premiumc Gaming Monitor (3 YEARS WARRANTY)",
+      "sku": "0003362",
+      "permalink": "https://pcbuilders.lk/msi-mon-new-msi-mag-255f-x24-24-5-inch-fhd-240hz-rap/",
+      "price_lkr": 52500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-30T150308.882.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 64866,
       "name": "Gamdias Aura GC10M V2 ARGB Micro-Tower Case",
       "sku": "CASE-NEW-GAMDIAS-AURA-GC10M-V2-ARGB-MICRO-TOWER-CASE",
@@ -9685,6 +9715,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T155033.630.png",
       "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 64073,
+      "name": "Gamdias AETHER P1 Pro RGB Laptop Cooling Pad (1 Years Warranty)",
+      "sku": "0003352",
+      "permalink": "https://pcbuilders.lk/auto/",
+      "price_lkr": 12500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T104444.258.png",
+      "categories": "Laptop Coolers"
     },
     {
       "id": 62483,
@@ -11667,6 +11712,21 @@
       "categories": "External Storage, PC Components, Storage"
     },
     {
+      "id": 55543,
+      "name": "WD BLUE 4TB DESKTOP HARD DRIVE (2 YEARS WARRANTY)",
+      "sku": "0003034",
+      "permalink": "https://pcbuilders.lk/wd-gen-new-wd-blue-4tb-desktop-hard-drive-4tb-blue/",
+      "price_lkr": 59500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-18T174011.471.png",
+      "categories": "Hard Drives, PC Components, Storage"
+    },
+    {
       "id": 55536,
       "name": "THERMALRIGHT PEERLESS VISION 360 ARGB BLACK LIQUID COOLER (3 YEARS WARRANTY)",
       "sku": "COOL-NEW-THERMALRIGHT-PEERLESS-VISION-360-ARGB-BL",
@@ -12282,6 +12342,21 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
+      "id": 54047,
+      "name": "MSI MPG 275CQRXF 27″ (2560 x 1440) 240Hz 0.5MS AMD FREESYNC GAMING MONITOR (3 Years Warranty)",
+      "sku": "0002969",
+      "permalink": "https://pcbuilders.lk/msi-mon-new-msi-mpg-275cqrxf-27-2560-x-1440-240hz-0/",
+      "price_lkr": 127500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-04T103539.796.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 53919,
       "name": "GAMDIAS AURA GC9M ARGB MICRO-TOWER WHITE CASE",
       "sku": "CASE-NEW-GAMDIAS-AURA-GC9M-ARGB-MICRO-TOWER-WHITE",
@@ -12567,6 +12642,21 @@
       "categories": "Computer Desks, Gaming &amp; Desk Setup"
     },
     {
+      "id": 52373,
+      "name": "Razer Blackwidow V3 Tenkeyless Mechanical Gaming Keyboard (OPEN BOX)",
+      "sku": "KB-NEW-RAZER-BLACKWIDOW-V3-TENKEYLESS-MECHANICA",
+      "permalink": "https://pcbuilders.lk/razer-blackwidow-v3/",
+      "price_lkr": 25500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T141741.156.png",
+      "categories": "Keyboards, Gaming Peripherals"
+    },
+    {
       "id": 51637,
       "name": "MEETION CHR32 Ergonomic Breathable Gaming Chair with Footrest (6 MONTHS WARRANTY)",
       "sku": "GEN-NEW-MEETION-CHR32-BREATHABLE-GAMING-CHAIR-FO-2",
@@ -12580,6 +12670,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/chr32-meetion-official.png",
       "categories": "Gaming Chairs, Gaming &amp; Desk Setup"
+    },
+    {
+      "id": 51473,
+      "name": "Corsair HS35 v2 Multiplatform Gaming Headset-Blue (2 Years Warranty)",
+      "sku": "0002496",
+      "permalink": "https://pcbuilders.lk/corsair-hs35-blue/",
+      "price_lkr": 14000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-15T151657.376.png",
+      "categories": "Headsets, Gaming Peripherals"
     },
     {
       "id": 50921,
@@ -12775,6 +12880,36 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/IMG20260425125735.jpg-removebg-preview.png",
       "categories": "Gaming Chairs, Gaming &amp; Desk Setup"
+    },
+    {
+      "id": 50231,
+      "name": "MSI MAG 342CQRF E20 34″ UWQHD (3440 X 1440) 200Mhz 0.5ms Adaptive Sync Gaming Monitor ( 3 Years Warranty)",
+      "sku": "0003247",
+      "permalink": "https://pcbuilders.lk/msi-mag-342cqrf/",
+      "price_lkr": 137500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T124149.603.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 50034,
+      "name": "Corsair HS55 Stereo Gaming Headset-Carbon (2 Years Warranty)",
+      "sku": "0002332",
+      "permalink": "https://pcbuilders.lk/corsair-hs55-2/",
+      "price_lkr": 17500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-23T104543.125.png",
+      "categories": "Headsets, Gaming Peripherals"
     },
     {
       "id": 49721,
@@ -13437,6 +13572,21 @@
       "categories": "Power Supplies, PC Components"
     },
     {
+      "id": 47687,
+      "name": "Gamdias Aura GP650 – 650 WATT Efficient Power Supply (2 YEARS WARRANTY)",
+      "sku": "0002363",
+      "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-aura-gp650-650-watt-efficient/",
+      "price_lkr": 13500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T113746.739.png",
+      "categories": "Power Supplies, PC Components"
+    },
+    {
       "id": 47673,
       "name": "Corsair RM650E 650 WATT 80 Plus Gold Certified Fully Modular Power Supply (3 Years warranty)",
       "sku": "0003118",
@@ -13614,6 +13764,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/8862.jpg",
+      "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 47100,
+      "name": "Corsair 3500X ARGB Mid-Tower Case – White (2 Years Warranty)",
+      "sku": "0002343",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3500x-argb-mid-tower-case-whit-white/",
+      "price_lkr": 36500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-09-13T094541.272.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -14199,6 +14364,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-24T172919.865.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 39186,
+      "name": "MSI MAG 272F X24 27″ Inch FHD 240HZ 0.5MS Adaptive Sync Rapid IPS Gaming Monitor (3 YEARS WARRANTY)",
+      "sku": "0002972",
+      "permalink": "https://pcbuilders.lk/msi-mag-272f/",
+      "price_lkr": 62500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-24T161050.128.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -14829,21 +15009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-62.png",
-      "categories": "Laptops, New Laptops"
-    },
-    {
-      "id": 35197,
-      "name": "MSI CROSSHAIR 16 HX AI D2XWFKG 086LK LAPTOP | CORE ULTRA 9 275HX | RTX 5060 8GB | 32GB DDR5 4800H | 1TB NVME SSD GEN4 | 16 INCH (2560 X 1600) QHD 240 HZ IPS DISPLAY | WINDOWS 11 HOME (2 YEARS WARRANTY)",
-      "sku": "LAP-NEW-MSI-CROSSHAIR-16-HX-AI-D2XWFKG-086LK-LAP",
-      "permalink": "https://pcbuilders.lk/msi-crosshair-16-8gb/",
-      "price_lkr": 811500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-53.png",
       "categories": "Laptops, New Laptops"
     },
     {
@@ -15627,6 +15792,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 31604,
+      "name": "RAIDMAX INFINITA I610 WOOD ARGB MID-TOWER GAMING CASE BLACK",
+      "sku": "0002706",
+      "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i610-wood-argb-black-black/",
+      "price_lkr": 22000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/65.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 31558,
       "name": "AMD RYZEN 5 7500F TRAY PROCESSOR WITHOUT BOX/FAN (3 YEARS WARRANTY)",
       "sku": "0002643",
@@ -15807,6 +15987,21 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
+      "id": 28301,
+      "name": "GAMDIAS CHIONE E4-240 ARGB 240MM LIQUID COOLER (3 YEARS WARRANTY)",
+      "sku": "0002563",
+      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-chione-e4-240-argb-240mm/",
+      "price_lkr": 28500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-74.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
       "id": 28213,
       "name": "TP-LINK MC220L | GIGABIT SFP TO RJ45 FIBER MEDIA CONVERTER",
       "sku": "ACC-NEW-TP-LINK-MC220L-GIGABIT-SFP-TO-RJ45-FIBER",
@@ -15820,6 +16015,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/1.1.png",
       "categories": "Converters, Networking &amp; Connectivity"
+    },
+    {
+      "id": 28148,
+      "name": "CORSAIR 3500X ARGB MID-TOWER CASE – BLACK (2 YEARS WARRANTY)",
+      "sku": "0002990",
+      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3500x-argb-mid-tower-case-blac-black/",
+      "price_lkr": 36500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-2026-02-08T141810.774.png",
+      "categories": "PC Cases, PC Components"
     },
     {
       "id": 28041,
@@ -15895,6 +16105,36 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-17T092605.082-300x300.png",
       "categories": "Gaming Peripherals, Headsets"
+    },
+    {
+      "id": 27063,
+      "name": "NZXT C750 – 750 WATT 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+      "sku": "0001848",
+      "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c750-750-watt-certified/",
+      "price_lkr": 24000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T104743.365.png",
+      "categories": "PC Components, Power Supplies"
+    },
+    {
+      "id": 26540,
+      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
+      "sku": "0002657",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
+      "price_lkr": 184500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26484,
@@ -16015,6 +16255,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 24641,
+      "name": "RAZER BLACKSHARK V2 X HEADPHONE (1 YEARS WARRANTY)",
+      "sku": "0000549",
+      "permalink": "https://pcbuilders.lk/razer-razer_v2x/",
+      "price_lkr": 18000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-11T175736.806.png",
+      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 24236,
@@ -16165,6 +16420,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/image-removebg-preview-59.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 22797,
+      "name": "RAZER BLACKSHARK V2 PRO (2023) WIRELESS GAMING HEADSATE",
+      "sku": "0002097",
+      "permalink": "https://pcbuilders.lk/razer-blackshark-v2-pro-2023-wireless-gaming-headsate/",
+      "price_lkr": 83500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/image-removebg-preview-81.png",
+      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 22636,
@@ -16377,6 +16647,21 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
+      "id": 21420,
+      "name": "RAZER BLACKSHARK V2 X HEADPHONE – GREEN COLOR",
+      "sku": "0002230",
+      "permalink": "https://pcbuilders.lk/razer-blackshark-v2-x-headphone-green-color/",
+      "price_lkr": 18000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-11T175829.171.png",
+      "categories": "Gaming Peripherals, Headsets"
+    },
+    {
       "id": 21354,
       "name": "AMD RYZEN 5 4600G PROCESSOR TRAY (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-4600G",
@@ -16540,6 +16825,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-2024-01-22T165844.669.png",
       "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 20230,
+      "name": "MSI VIGOR GK30 GAMING KEYBOARD (1 YEAR WARRANTY)",
+      "sku": "0000135",
+      "permalink": "https://pcbuilders.lk/msi-vigor-gk30/",
+      "price_lkr": 14000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-22T135038.622.png",
+      "categories": "Gaming Peripherals, Keyboards"
     },
     {
       "id": 20157,
@@ -16722,6 +17022,21 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
+      "id": 19791,
+      "name": "INTEL CORE I7-12700K PROCESSOR (3 YEARS WARRANTY)",
+      "sku": "0000822",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i7-12700k/",
+      "price_lkr": 107500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3955-removebg-preview.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 19755,
       "name": "INTEL CORE I5-14600K PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-INTEL-CORE-I5-14600K",
@@ -16765,6 +17080,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4125-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 19627,
+      "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+      "sku": "0001723",
+      "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-kratos-m1-600b-rgb-600-watt-bron/",
+      "price_lkr": 13500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
+      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 19619,
@@ -16900,6 +17230,36 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T013654.992.png",
       "categories": "NVMe SSD, PC Components, Storage"
+    },
+    {
+      "id": 19186,
+      "name": "CORSAIR K65 RGB MINI CHERRY MX MECHANICAL GAMING KEYBOARD (1 YEAR WARRANTY)",
+      "sku": "0000840",
+      "permalink": "https://pcbuilders.lk/corsair-k65/",
+      "price_lkr": 50000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4005.png",
+      "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
+      "id": 19183,
+      "name": "CORSAIR K100 RGB CHERRY MX SPEED BLACK MECHANICAL GAMING KEYBOARD (3 YEARS WARRANTY)",
+      "sku": "0000403",
+      "permalink": "https://pcbuilders.lk/corsair-k100-black/",
+      "price_lkr": 89000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3120.png",
+      "categories": "Gaming Peripherals, Keyboards"
     },
     {
       "id": 19181,
@@ -17442,6 +17802,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 20032,
+      "name": "MSI HS01 GAMING HEADSET STAND",
+      "sku": "0001801",
+      "permalink": "https://pcbuilders.lk/msi-hs01-gaming-headset-stand/",
+      "price_lkr": 13000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T114729.879.png",
+      "categories": "Gaming Peripherals, Headset Stands"
+    },
+    {
       "id": 19417,
       "name": "ELGATO CHAT LINK CABLE (2 Years Warranty)",
       "sku": "0000493",
@@ -17455,6 +17830,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-10T155358.782.png",
       "categories": "Other Cables, Cables &amp; Adapters"
+    },
+    {
+      "id": 19189,
+      "name": "CORSAIR MM300 PRO PREMIUM SPILL-PROOF CLOTH GAMING MOUSE PAD – MEDIUM",
+      "sku": "0001567",
+      "permalink": "https://pcbuilders.lk/corsair-mm300-pro-premium-spill-proof-cloth-gaming-mouse-pad-medium/",
+      "price_lkr": 8500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T163416.504.png",
+      "categories": "Gaming Peripherals, Mouse Mats"
     },
     {
       "id": 19120,
