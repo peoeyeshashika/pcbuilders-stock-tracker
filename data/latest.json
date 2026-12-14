@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T15:50:44.887Z",
+  "scraped_at": "2026-12-14T15:52:51.678Z",
   "counts": {
     "products": 1238,
     "qty_known": 528,
@@ -654,7 +654,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-18-500x500.png",
-      "categories": "New Laptops, Business Laptops"
+      "categories": "New Laptops"
     },
     {
       "id": 66660,
@@ -819,7 +819,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T092611.485-500x444.png",
-      "categories": "Used Laptops, Consumer Laptops"
+      "categories": "Used Laptops"
     },
     {
       "id": 66479,
@@ -849,7 +849,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-28T125850.634.png",
-      "categories": "Used Laptops, Consumer Laptops"
+      "categories": "Used Laptops"
     },
     {
       "id": 66433,
@@ -1194,7 +1194,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T150152.186.png",
-      "categories": "New Laptops, Consumer Laptops"
+      "categories": "New Laptops"
     },
     {
       "id": 65784,
@@ -1734,7 +1734,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-15T164333.821.png",
-      "categories": "Consumer Laptops, Used Laptops"
+      "categories": "Used Laptops"
     },
     {
       "id": 65203,
@@ -1779,7 +1779,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-04T105411.524.png",
-      "categories": "New Laptops, Consumer Laptops"
+      "categories": "New Laptops"
     },
     {
       "id": 65037,
@@ -2034,7 +2034,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-15T164333.821.png",
-      "categories": "New Laptops, Consumer Laptops"
+      "categories": "New Laptops"
     },
     {
       "id": 64386,
@@ -4344,7 +4344,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 53802,
@@ -4359,7 +4359,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T121447.728.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 53797,
@@ -4374,7 +4374,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T115939.440.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 53769,
@@ -5994,7 +5994,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/2fef4b5ec309faa2ec7fb19539a28461e7790b02-500x500-1.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 42281,
@@ -8139,7 +8139,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T002023.853.png",
-      "categories": "Consumer Laptops, Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 19232,
@@ -8559,7 +8559,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90044SK-hero-500x500.jpg",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67694,
@@ -8574,7 +8574,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90045SK-hero-500x500.jpg",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67692,
@@ -8634,7 +8634,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA008LK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67684,
@@ -8649,7 +8649,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA009LK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67682,
@@ -8664,7 +8664,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00ALK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67680,
@@ -8679,7 +8679,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00BLK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67678,
@@ -8694,7 +8694,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05TLK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67676,
@@ -8709,7 +8709,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05SLK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67674,
@@ -8724,7 +8724,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05VLK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67672,
@@ -8739,7 +8739,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67670,
@@ -8829,7 +8829,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21S7S36800-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67658,
@@ -8859,7 +8859,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01X00-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67654,
@@ -8874,7 +8874,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01Y00-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67652,
@@ -8889,7 +8889,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67650,
@@ -9129,7 +9129,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83F3005TLK-hero-500x500.jpg",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67618,
@@ -9159,7 +9159,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21V7S11100-hero-500x500.jpg",
-      "categories": "Business Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67614,
@@ -9219,7 +9219,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003471-1-nobg.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67524,
@@ -9234,7 +9234,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003367-1-nobg.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 67520,
@@ -10314,7 +10314,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T002023.853.png",
-      "categories": "Consumer Laptops, Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 64138,
@@ -10449,7 +10449,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62431,
@@ -10464,7 +10464,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62428,
@@ -10479,7 +10479,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62427,
@@ -10494,7 +10494,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62426,
@@ -10509,7 +10509,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62425,
@@ -10524,7 +10524,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62423,
@@ -10539,7 +10539,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62422,
@@ -10554,7 +10554,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62421,
@@ -10569,7 +10569,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62420,
@@ -10584,7 +10584,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62419,
@@ -10599,7 +10599,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62418,
@@ -10614,7 +10614,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62417,
@@ -10629,7 +10629,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62416,
@@ -10644,7 +10644,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62415,
@@ -10659,7 +10659,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62414,
@@ -10674,7 +10674,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62413,
@@ -10689,7 +10689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62412,
@@ -10704,7 +10704,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62411,
@@ -10719,7 +10719,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62410,
@@ -10734,7 +10734,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62409,
@@ -10749,7 +10749,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62408,
@@ -10764,7 +10764,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62407,
@@ -10779,7 +10779,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62406,
@@ -10794,7 +10794,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62405,
@@ -10809,7 +10809,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62404,
@@ -10824,7 +10824,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 62375,
@@ -12324,7 +12324,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
-      "categories": "Laptop RAM, Consumer Laptops, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 55586,
@@ -12339,7 +12339,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
-      "categories": "Laptop RAM, Consumer Laptops, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 55574,
@@ -13014,7 +13014,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T154550.111-Copy.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 54120,
@@ -13374,7 +13374,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T170331.650.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 50916,
@@ -13389,7 +13389,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T165032.091.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 50908,
@@ -13404,7 +13404,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T161933.815.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 50903,
@@ -13419,7 +13419,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T161939.739.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 50892,
@@ -13434,7 +13434,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T151144.668.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 50883,
@@ -13449,7 +13449,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T145149.251.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 50853,
@@ -13509,7 +13509,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 50524,
@@ -13644,7 +13644,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-14.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 49484,
@@ -13659,7 +13659,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T161733.023.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 49468,
@@ -13674,7 +13674,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T143332.136.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 49461,
@@ -13689,7 +13689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T143332.136.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 49067,
@@ -14739,7 +14739,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T113448.618.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 42061,
@@ -15669,7 +15669,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-4-1-500x355.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 35278,
@@ -15684,7 +15684,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-76.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 35271,
@@ -15699,7 +15699,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-71.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 35213,
@@ -15714,7 +15714,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-62.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 35197,
@@ -15729,7 +15729,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-53.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 35101,
@@ -16464,7 +16464,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-6.png",
-      "categories": "New Laptops, Consumer Laptops, Laptops"
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 31627,
@@ -16689,7 +16689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-2025-02-27T113412.179.png",
-      "categories": "Consumer Laptops, Laptops, New Laptops"
+      "categories": "Laptops, New Laptops"
     },
     {
       "id": 28446,
@@ -16899,7 +16899,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-7.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 25703,
@@ -17439,7 +17439,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Business Laptops, Laptops"
+      "categories": "Used Laptops, Laptops"
     },
     {
       "id": 20779,
