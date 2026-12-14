@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T14:16:37.201Z",
+  "scraped_at": "2026-12-14T14:18:35.224Z",
   "counts": {
     "products": 1162,
     "qty_known": 528,
@@ -8547,6 +8547,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67520,
+      "name": "MSI Pro MP341CQ E12 34 Inch UWQHD (3440 x 1440) 120Hz Curved Business & Productivity Monitor (3 YEARS WARRANTY)",
+      "sku": "0003227",
+      "permalink": "https://pcbuilders.lk/msi-pro-mp341cq-e12-34-inch-uwqhd-3440-x-1440-120hz-curved-business-productivity/",
+      "price_lkr": 117000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003227-1.jpg",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 67516,
       "name": "MSI MAG 341CQP 34 Inch QD-OLED X28 UWQHD (3440 x 1440) 280Hz 0.03ms Adaptive-Sync Curved Gaming Monitor (3 YEARS WARRANTY)",
       "sku": "0003517",
@@ -8994,21 +9009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-black-office-wired-keyboard-wrist-rest-500x625.png",
-      "categories": "Keyboards"
-    },
-    {
-      "id": 67030,
-      "name": "R8 keyboard – GT200 Keyboard (6 months warranty)",
-      "sku": "KB-NEW-R8-KEYBOARD-GT200-KEYBOARD",
-      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gt200-keyboard/",
-      "price_lkr": 2200,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/r8-gt200-full-size-wired-office-keyboard-with-wrist-rest-1-500x625.png",
       "categories": "Keyboards"
     },
     {
