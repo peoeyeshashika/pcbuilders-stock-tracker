@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T13:32:32.652Z",
+  "scraped_at": "2026-12-14T13:34:29.128Z",
   "counts": {
     "products": 1133,
     "qty_known": 528,
@@ -5924,7 +5924,7 @@
     {
       "id": 42972,
       "name": "CORSAIR CX550 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-CORSAIR-CX550-CERTIFIED",
+      "sku": "0001896",
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx550-certified/",
       "price_lkr": 19500,
       "is_in_stock": true,
@@ -6539,7 +6539,7 @@
     {
       "id": 38247,
       "name": "MSI MAG A650BN – 650 WATT 80 Plus Bronze Certified Power Supply (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-MSI-MAG-A650BN&#8212;650-WATT-CERTIFIED",
+      "sku": "0000860",
       "permalink": "https://pcbuilders.lk/msi-psu-new-msi-mag-a650bn-650-watt-certified/",
       "price_lkr": 25000,
       "is_in_stock": true,
@@ -7244,7 +7244,7 @@
     {
       "id": 28030,
       "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-CORSAIR-CX650-CERTIFIED",
+      "sku": "0001897",
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
       "price_lkr": 22500,
       "is_in_stock": true,
@@ -8174,7 +8174,7 @@
     {
       "id": 19125,
       "name": "CORSAIR CX750 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "PSU-NEW-CORSAIR-CX750-CERTIFIED",
+      "sku": "0001898",
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx750-certified/",
       "price_lkr": 25500,
       "is_in_stock": true,
