@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T15:26:35.158Z",
+  "scraped_at": "2026-12-14T15:28:31.832Z",
   "counts": {
     "products": 1238,
     "qty_known": 528,
@@ -8753,7 +8753,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/64CBKAR6MY-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64CBKAR6MY-view1-500x625.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8768,7 +8768,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64B5KAR1MY-view1-500x625.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
