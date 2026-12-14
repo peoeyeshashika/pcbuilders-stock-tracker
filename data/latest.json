@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T13:24:30.791Z",
+  "scraped_at": "2026-12-14T13:26:29.844Z",
   "counts": {
     "products": 1133,
     "qty_known": 528,
@@ -1364,7 +1364,7 @@
     {
       "id": 65554,
       "name": "Elgato Facecam MK.2 PREMIUM FULL HD Webcam (2 Years Warranty)",
-      "sku": "WEBCAM-NEW-ELGATO-FACECAM-MK-2-PREMIUM-FULL-HD-WEBCAM",
+      "sku": "0002305",
       "permalink": "https://pcbuilders.lk/elgato-webcam-new-elgato-facecam-1080p60-full-hd-webcam-copy/",
       "price_lkr": 43500,
       "is_in_stock": true,
@@ -1454,7 +1454,7 @@
     {
       "id": 65515,
       "name": "MSI MAG Forge 321R ARGB Mid-Tower Case (2 Years Warranty)",
-      "sku": "CASE-NEW-MSI-MAG-FORGE-321R-ARGB-MID-TOWER-CASE",
+      "sku": "0002575",
       "permalink": "https://pcbuilders.lk/msi-case-new-msi-mag-forge-320r-mid-tower-case-copy/",
       "price_lkr": 26000,
       "is_in_stock": true,
@@ -5789,7 +5789,7 @@
     {
       "id": 43832,
       "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-MAG-325QF-E18V-31-5-INCH-WQHD-2560-X",
+      "sku": "0002968",
       "permalink": "https://pcbuilders.lk/msi-mag-325qf/",
       "price_lkr": 97000,
       "is_in_stock": true,
@@ -8009,7 +8009,7 @@
     {
       "id": 19871,
       "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-A520M-A-PRO",
+      "sku": "0000201",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
       "price_lkr": 27000,
       "is_in_stock": true,
@@ -12629,9 +12629,9 @@
     {
       "id": 48172,
       "name": "Gamdias CHIONE P5-360 ARGB 360MM Liquid Cooler (3 Years Warranty)",
-      "sku": "COOL-NEW-GAMDIAS-CHIONE-P5-360-ARGB-360MM",
+      "sku": "0002677",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-chione-p5-360-argb-360mm/",
-      "price_lkr": 47500,
+      "price_lkr": 49500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12854,9 +12854,9 @@
     {
       "id": 47832,
       "name": "GAMDIAS HELIOS P2-750G 750W 80 Plus Gold Certified Power Supply (3YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-P2-750G-750W-CERTIFIED",
+      "sku": "0002959",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-p2-750g-750w-certified-gold/",
-      "price_lkr": 33000,
+      "price_lkr": 37000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12884,9 +12884,9 @@
     {
       "id": 47738,
       "name": "GAMDIAS HELIOS P2-1000G 1000W 80 Plus Gold Certified Fully Modular Power Supply (2 YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-P2-1000G-1000W-CERTIFIED",
+      "sku": "0002795",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-p2-1000g-1000w-certified-gold/",
-      "price_lkr": 46500,
+      "price_lkr": 47000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12929,9 +12929,9 @@
     {
       "id": 47722,
       "name": "GAMDIAS HELIOS M1-750B 750W 80 Plus Bronze Certified Power Supply (3YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-M1-750B-750W-CERTIFIED",
+      "sku": "0002367",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-m1-750b-750w-certified/",
-      "price_lkr": 19000,
+      "price_lkr": 19500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12944,7 +12944,7 @@
     {
       "id": 47715,
       "name": "GAMDIAS HELIOS M1-650B 650W 80 Plus Bronze Certified Power Supply (3 YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-M1-650B-650W-CERTIFIED",
+      "sku": "0002366",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-m1-650b-650w-certified/",
       "price_lkr": 18000,
       "is_in_stock": true,
@@ -12959,9 +12959,9 @@
     {
       "id": 47710,
       "name": "GAMDIAS HELIOS M1-550B 550W 80 Plus Bronze Certified Power Supply (3 YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-M1-550B-550W-CERTIFIED",
+      "sku": "0002365",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-m1-550b-550w-certified/",
-      "price_lkr": 15500,
+      "price_lkr": 16000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12974,9 +12974,9 @@
     {
       "id": 47702,
       "name": "GAMDIAS HELIOS M1-450B 450W 80 Plus Bronze Certified Power Supply (3 YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-M1-450B-450W-CERTIFIED",
+      "sku": "0002368",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-m1-450b-450w-certified/",
-      "price_lkr": 14000,
+      "price_lkr": 15000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
