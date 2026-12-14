@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T13:30:30.182Z",
+  "scraped_at": "2026-12-14T13:32:32.652Z",
   "counts": {
     "products": 1133,
     "qty_known": 528,
@@ -13574,7 +13574,7 @@
     {
       "id": 40652,
       "name": "Gamdias Aura GC5 Elite With Digital Display ARGB Mid-Tower Case White",
-      "sku": "CASE-NEW-GAMDIAS-AURA-GC5-ELITE-DIGITAL-DISPLAY-A-2",
+      "sku": "0002683",
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc5-elite-digital-display-a-2-white/",
       "price_lkr": 15000,
       "is_in_stock": true,
@@ -15254,9 +15254,9 @@
     {
       "id": 30664,
       "name": "AMD RYZEN 9 9950X3D PROCESSORS (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-9-9950X3D-PROCESSORS",
+      "sku": "0002983",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9950x3d-processors/",
-      "price_lkr": 228500,
+      "price_lkr": 226000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
