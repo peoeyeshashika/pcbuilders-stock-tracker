@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T13:18:32.363Z",
+  "scraped_at": "2026-12-14T13:20:45.007Z",
   "counts": {
-    "products": 1133,
+    "products": 1134,
     "qty_known": 528,
     "qty_hidden": 41,
-    "backorder": 564,
+    "backorder": 565,
     "out_of_stock": 0,
     "sum_qty": 1229,
     "total_value": 33866440
@@ -9144,7 +9144,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/asus-rog-strix-x870-f-gaming-wifi-box-board.png",
-      "categories": "PC Components, Motherboards"
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 64388,
@@ -11129,7 +11129,7 @@
     {
       "id": 55602,
       "name": "Corsair 3200D RS ARGB Mid-Tower Case – White",
-      "sku": "CASE-NEW-CORSAIR-3200D-RS-ARGB-MID-TOWER-CASE&#8212;W",
+      "sku": "0003387",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3200d-rs-argb-mid-tower-case-w-white/",
       "price_lkr": 33500,
       "is_in_stock": true,
@@ -11144,7 +11144,7 @@
     {
       "id": 55597,
       "name": "Corsair 3200D RS ARGB Mid-Tower Case – Black",
-      "sku": "CASE-NEW-CORSAIR-3200D-RS-ARGB-MID-TOWER-CASE&#8212;B",
+      "sku": "0003386",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3200d-rs-argb-mid-tower-case-b-black/",
       "price_lkr": 33500,
       "is_in_stock": true,
@@ -11894,9 +11894,9 @@
     {
       "id": 53895,
       "name": "AMD Ryzen 5 8400F Processor (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-8400F",
+      "sku": "0003019",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-8400f/",
-      "price_lkr": 45000,
+      "price_lkr": 43000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -12389,7 +12389,7 @@
     {
       "id": 49709,
       "name": "MSI Pro A620AM-B Evo DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-A620AM-B-EVO-DDR5",
+      "sku": "0003219",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-a620am-b-evo-ddr5/",
       "price_lkr": 37500,
       "is_in_stock": true,
@@ -12524,7 +12524,7 @@
     {
       "id": 48872,
       "name": "AMD RYZEN 9 9900X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-9-9900X-2",
+      "sku": "0002800",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9900x-2/",
       "price_lkr": 133500,
       "is_in_stock": true,
@@ -12674,7 +12674,7 @@
     {
       "id": 48155,
       "name": "Gamdias Boreas M2-51D ARGB CPU Air Black Cooler (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-BOREAS-M2-51D-ARGB-AIR-BLACK",
+      "sku": "0002672",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-m2-51d-argb-air-black-black/",
       "price_lkr": 12000,
       "is_in_stock": true,
@@ -13169,7 +13169,7 @@
     {
       "id": 47088,
       "name": "Corsair 2500X Mid-Tower Dual Chamber Case – White (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-2500X-MID-TOWER-DUAL-CHAMBER-CAS-2",
+      "sku": "0002341",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-2500x-mid-tower-dual-chamber-cas-2-white/",
       "price_lkr": 50000,
       "is_in_stock": true,
@@ -13244,7 +13244,7 @@
     {
       "id": 44510,
       "name": "Corsair ICUE 4000D RGB Airflow Mid-Tower ATX Case (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-ICUE-4000D-RGB-AIRFLOW-MID-TOWER",
+      "sku": "0001789",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-4000d-rgb-airflow-mid-tower/",
       "price_lkr": 48500,
       "is_in_stock": true,
@@ -13259,7 +13259,7 @@
     {
       "id": 43680,
       "name": "CORSAIR PC DIY Precision Toolkit",
-      "sku": "GEN-NEW-CORSAIR-PC-DIY-PRECISION-TOOLKIT",
+      "sku": "0002321",
       "permalink": "https://pcbuilders.lk/corsair/",
       "price_lkr": 14500,
       "is_in_stock": true,
@@ -14429,9 +14429,9 @@
     {
       "id": 35064,
       "name": "AMD RYZEN 5 7600 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-7600",
+      "sku": "0002928",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7600/",
-      "price_lkr": 59500,
+      "price_lkr": 67000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -15179,7 +15179,7 @@
     {
       "id": 31558,
       "name": "AMD RYZEN 5 7500F TRAY PROCESSOR WITHOUT BOX/FAN (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-7500F-WITHOUT-BOX-FAN",
+      "sku": "0002643",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7500f-without-box-fan/",
       "price_lkr": 50000,
       "is_in_stock": true,
@@ -15344,9 +15344,9 @@
     {
       "id": 28446,
       "name": "AMD RYZEN 5 9600X PROCESSOR (TRAY PROCESSOR) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-9600X-2",
+      "sku": "0003485",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-9600x-2/",
-      "price_lkr": 79000,
+      "price_lkr": 71000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -15434,9 +15434,9 @@
     {
       "id": 26484,
       "name": "AMD RYZEN 7 9700X PROCESSOR( TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-9700X",
+      "sku": "0002771",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-9700x/",
-      "price_lkr": 88500,
+      "price_lkr": 89000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -15734,7 +15734,7 @@
     {
       "id": 22399,
       "name": "MSI GEFORCE RTX 3050 VENTUS 2X E 6GB OC GRAPHICS CARD (3 YEARS WARRANTY)",
-      "sku": "GPU-NEW-MSI-RTX-3050-VENTUS-2X-E-6GB-OC",
+      "sku": "0002460",
       "permalink": "https://pcbuilders.lk/msi-rtx-3050-6gb/",
       "price_lkr": 126500,
       "is_in_stock": true,
@@ -15899,9 +15899,9 @@
     {
       "id": 21501,
       "name": "AMD RYZEN 7 8700G PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-8700G",
+      "sku": "0002982",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-8700g/",
-      "price_lkr": 104000,
+      "price_lkr": 86500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16544,7 +16544,7 @@
     {
       "id": 18881,
       "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-5600X",
+      "sku": "0002570",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
       "price_lkr": 47000,
       "is_in_stock": true,
@@ -16904,9 +16904,9 @@
     {
       "id": 20291,
       "name": "NZXT H6 FLOW RGB EDITION ATX MID TOWER WHITE CASE",
-      "sku": "CASE-NEW-NZXT-H6-FLOW-RGB-EDITION-ATX-MID-TOWER-W",
+      "sku": "0001853",
       "permalink": "https://pcbuilders.lk/nzxt-case-new-nzxt-h6-flow-rgb-edition-atx-mid-tower-w-white/",
-      "price_lkr": 50000,
+      "price_lkr": 47500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16919,9 +16919,9 @@
     {
       "id": 20290,
       "name": "NZXT H6 FLOW RGB EDITION ATX MID TOWER BLACK CASE",
-      "sku": "CASE-NEW-NZXT-H6-FLOW-RGB-EDITION-ATX-MID-TOWER-B",
+      "sku": "0001852",
       "permalink": "https://pcbuilders.lk/nzxt-case-new-nzxt-h6-flow-rgb-edition-atx-mid-tower-b-black/",
-      "price_lkr": 50000,
+      "price_lkr": 47500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16944,6 +16944,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T231316.333.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 20283,
+      "name": "NZXT H5 (2023) FLOW EDITION ATX MID TOWER WHITE CASE",
+      "sku": "0001527",
+      "permalink": "https://pcbuilders.lk/nzxt-case-new-nzxt-h5-2023-flow-edition-atx-mid-tower-white/",
+      "price_lkr": 29000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-38.png",
       "categories": "PC Cases, PC Components"
     },
     {
