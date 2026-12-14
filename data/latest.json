@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T14:26:32.573Z",
+  "scraped_at": "2026-12-14T14:28:29.053Z",
   "counts": {
     "products": 1164,
     "qty_known": 528,
@@ -1439,7 +1439,7 @@
     {
       "id": 65522,
       "name": "Gamdias AEOLUS P2-1203U 120mm ARGB Fan Pack (1 YEARS WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-AEOLUS-P2-1203U-120MM-ARGB-FAN-PACK",
+      "sku": "0002377",
       "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aeolus-p2-1203u-120mm-argb-fan-pack/",
       "price_lkr": 26000,
       "is_in_stock": true,
@@ -1829,7 +1829,7 @@
     {
       "id": 64918,
       "name": "TTRACING SWIFT X BLACK 2020 GAMING CHAIR (1 YEARS WARRANTY)",
-      "sku": "CHAIR-NEW-TTRACING-SWIFT-X-BLACK-2020-GAMING-CHAIR",
+      "sku": "0003501",
       "permalink": "https://pcbuilders.lk/ttracing-chair-new-ttracing-swift-x-black-2020-gaming-chair-black/",
       "price_lkr": 79500,
       "is_in_stock": true,
@@ -1844,7 +1844,7 @@
     {
       "id": 64916,
       "name": "TTRACING SWIFT X RED 2020 GAMING CHAIR (1 YEARS WARRANTY)",
-      "sku": "CHAIR-NEW-TTRACING-SWIFT-X-RED-2020-GAMING-CHAIR",
+      "sku": "0003500",
       "permalink": "https://pcbuilders.lk/ttracing-chair-new-ttracing-swift-x-red-2020-gaming-chair-red/",
       "price_lkr": 79500,
       "is_in_stock": true,
@@ -1859,7 +1859,7 @@
     {
       "id": 64912,
       "name": "TTRACING DUO V3 BLACK GAMING CHAIR (1 YEARS WARRANTY)",
-      "sku": "CHAIR-NEW-TTRACING-DUO-V3-BLACK-GAMING-CHAIR",
+      "sku": "0003498",
       "permalink": "https://pcbuilders.lk/ttracing-chair-new-ttracing-duo-v3-black-gaming-chair-black/",
       "price_lkr": 46500,
       "is_in_stock": true,
@@ -1874,7 +1874,7 @@
     {
       "id": 64910,
       "name": "TTRACING DUO V3 RED GAMING CHAIR (1 YEARS WARRANTY)",
-      "sku": "CHAIR-NEW-TTRACING-DUO-V3-RED-GAMING-CHAIR",
+      "sku": "0003497",
       "permalink": "https://pcbuilders.lk/ttracing-chair-new-ttracing-duo-v3-red-gaming-chair-red/",
       "price_lkr": 46500,
       "is_in_stock": true,
@@ -4259,7 +4259,7 @@
     {
       "id": 54197,
       "name": "Raidmax INFINITAS LD360 360mm ARGB Liquid Cooler With Display (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-RAIDMAX-INFINITAS-LD360-360MM-ARGB-DISPL",
+      "sku": "0003336",
       "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-infinitas-ld360-360mm-argb-displ/",
       "price_lkr": 22000,
       "is_in_stock": true,
@@ -4709,7 +4709,7 @@
     {
       "id": 50437,
       "name": "PXN P5 8K ULTRA LOW LATENCY WIRELESS CONTROLLER (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-P5-8K-ULTRA-LOW-LATENCY",
+      "sku": "0003263",
       "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-p5-8k-ultra-low-latency/",
       "price_lkr": 12500,
       "is_in_stock": true,
@@ -4739,7 +4739,7 @@
     {
       "id": 50239,
       "name": "Corsair K70 Core TKL MLX Red Black Mechanical Keyboard ( 2 Year Warranty )",
-      "sku": "KB-NEW-CORSAIR-K70-CORE-TKL-MLX-RED-BLACK-MECHA",
+      "sku": "0003120",
       "permalink": "https://pcbuilders.lk/corsair-k70-red-2/",
       "price_lkr": 37500,
       "is_in_stock": true,
@@ -5444,7 +5444,7 @@
     {
       "id": 47229,
       "name": "Corsair FRAME 4000D RS ARGB Airflow Mid-Tower ATX Black Case (2 Years Warranty)",
-      "sku": "CASE-NEW-CORSAIR-FRAME-4000D-RS-ARGB-AIRFLOW-MID-",
+      "sku": "0002878",
       "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-frame-4000d-rs-argb-airflow-mid-black/",
       "price_lkr": 40000,
       "is_in_stock": true,
@@ -5504,7 +5504,7 @@
     {
       "id": 44515,
       "name": "Corsair NAUTILUS ARGB 360mm Liquid CPU Cooler (5 Years Warranty)",
-      "sku": "COOL-NEW-CORSAIR-NAUTILUS-ARGB-360MM-LIQUID",
+      "sku": "0002490",
       "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-nautilus-argb-360mm-liquid/",
       "price_lkr": 39500,
       "is_in_stock": true,
@@ -6239,7 +6239,7 @@
     {
       "id": 39918,
       "name": "Raidmax Infinita i803 ARGB Mid-Tower Gaming Case",
-      "sku": "CASE-NEW-RAIDMAX-INFINITA-I803-ARGB",
+      "sku": "0003015",
       "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i803-argb/",
       "price_lkr": 23500,
       "is_in_stock": true,
@@ -7049,7 +7049,7 @@
     {
       "id": 31615,
       "name": "RAIDMAX INFINITA I620 ARGB MID-TOWER GAMING CASE BLACK",
-      "sku": "CASE-NEW-RAIDMAX-INFINITA-I620-ARGB-BLACK",
+      "sku": "0002707",
       "permalink": "https://pcbuilders.lk/raidmax-case-new-raidmax-infinita-i620-argb-black-black/",
       "price_lkr": 27000,
       "is_in_stock": true,
@@ -8114,7 +8114,7 @@
     {
       "id": 19257,
       "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (10 YEARS WARRANTY)",
-      "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+      "sku": "0000271",
       "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
       "price_lkr": 32000,
       "is_in_stock": true,
@@ -8144,7 +8144,7 @@
     {
       "id": 19232,
       "name": "CORSAIR RM1000X 80 PLUS GOLD CERTIFIED POWER SUPPLY (10 YEARS WARRANTY)",
-      "sku": "PSU-NEW-CORSAIR-RM1000X-CERTIFIED",
+      "sku": "0000350",
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rm1000x-certified-gold/",
       "price_lkr": 74000,
       "is_in_stock": true,
@@ -9584,7 +9584,7 @@
     {
       "id": 64366,
       "name": "Corsair Vengeance 16GB (1x16GB) DDR5 SO-DIMM 5600MHz Laptop Memory (3 YEARS WARRANTY)",
-      "sku": "RAM-NEW-CORSAIR-VENGEANCE-16GB-1X16GB-DDR5-SO-DIMM-52",
+      "sku": "0003147",
       "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-16gb-1x16gb-ddr5-so-dimm-52-16gb/",
       "price_lkr": 91000,
       "is_in_stock": true,
@@ -11264,7 +11264,7 @@
     {
       "id": 55976,
       "name": "RAIDMAX AM1204 Digital Display CPU Air Cooler",
-      "sku": "COOL-NEW-RAIDMAX-AM1204-DIGITAL-DISPLAY",
+      "sku": "0003017",
       "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-am1204-digital-display/",
       "price_lkr": 10500,
       "is_in_stock": true,
@@ -12584,9 +12584,9 @@
     {
       "id": 50921,
       "name": "MSI CYBORG 15 Black Edition A13UDX 2407XLK LAPTOP | INTEL I7-13620H |RTX3050, 6GB GDDR6 | 16GB DDR5 4800MHZ | 512GB NVME SSD | 15.6 Inch FHD 144Hz Display | (2 Years Warranty)",
-      "sku": "LAP-NEW-MSI-CYBORG-15-BLACK-EDITION-A13UDX-2407X",
+      "sku": "0003258",
       "permalink": "https://pcbuilders.lk/msi-cyborg-15-6gb-black/",
-      "price_lkr": 373000,
+      "price_lkr": 397500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -13154,7 +13154,7 @@
     {
       "id": 48121,
       "name": "NZXT Kraken Core 360 (360mm) CPU Liquid Cooler Black (6 Years Warranty)",
-      "sku": "COOL-NEW-NZXT-KRAKEN-CORE-360-360MM-BLACK",
+      "sku": "0003040",
       "permalink": "https://pcbuilders.lk/nzxt-cool-new-nzxt-kraken-core-360-360mm-black-black/",
       "price_lkr": 46000,
       "is_in_stock": true,
@@ -13169,7 +13169,7 @@
     {
       "id": 48116,
       "name": "NZXT Kraken Core 240 (240mm) CPU Liquid Cooler Black (6 Years Warranty)",
-      "sku": "COOL-NEW-NZXT-KRAKEN-CORE-240-240MM-BLACK",
+      "sku": "0003039",
       "permalink": "https://pcbuilders.lk/nzxt-cool-new-nzxt-kraken-core-240-240mm-black-black/",
       "price_lkr": 37500,
       "is_in_stock": true,
@@ -13184,7 +13184,7 @@
     {
       "id": 48105,
       "name": "MSI PRO B840M P DDR5 (WI-FI6E) Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-PRO-B840M-P-DDR5-WI-FI6E",
+      "sku": "0002952",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b840m-p-ddr5-wi-fi6e/",
       "price_lkr": 58500,
       "is_in_stock": true,
@@ -13214,7 +13214,7 @@
     {
       "id": 47868,
       "name": "NZXT N9 – Intel Z890 Gaming Motherboard with Full Cover & RGB black (3 YEARS WARRNTY)",
-      "sku": "MB-NEW-NZXT-N9&#8212;INTEL-Z890-GAMING-FULL-COVER-R",
+      "sku": "0003130",
       "permalink": "https://pcbuilders.lk/nzxt-mb-new-nzxt-n9-intel-z890-gaming-full-cover-r-black/",
       "price_lkr": 173000,
       "is_in_stock": true,
@@ -13229,7 +13229,7 @@
     {
       "id": 47862,
       "name": "NZXT N9 – AMD X870E Gaming Motherboard with Full Cover & RGB White ( 3 YEARS WARRANTY)",
-      "sku": "MB-NEW-NZXT-N9&#8212;AMD-X870E-GAMING-FULL-COVER-RG-2",
+      "sku": "0003132",
       "permalink": "https://pcbuilders.lk/nzxt-mb-new-nzxt-n9-amd-x870e-gaming-full-cover-rg-2-white/",
       "price_lkr": 173000,
       "is_in_stock": true,
@@ -13244,7 +13244,7 @@
     {
       "id": 47847,
       "name": "NZXT C750 Gold Core 750 Watt 80 PLUS Gold Fully Modular Power Supply (7 YEARS WARRANTY)",
-      "sku": "PSU-NEW-NZXT-C750-GOLD-CORE-750-WATT",
+      "sku": "0003129",
       "permalink": "https://pcbuilders.lk/nzxt-psu-new-nzxt-c750-gold-core-750-watt-gold/",
       "price_lkr": 36500,
       "is_in_stock": true,
@@ -13274,7 +13274,7 @@
     {
       "id": 47837,
       "name": "GAMDIAS HELIOS P2-850G 850W 80 Plus Gold Certified Power Supply (3 YEARS WARRNTY)",
-      "sku": "PSU-NEW-GAMDIAS-HELIOS-P2-850G-850W-CERTIFIED",
+      "sku": "0003348",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-helios-p2-850g-850w-certified-gold/",
       "price_lkr": 42000,
       "is_in_stock": true,
@@ -13424,9 +13424,9 @@
     {
       "id": 47695,
       "name": "Gamdias Aura GP750 – 750 WATT Efficient Power Supply (2 YEARS WARRANTY)",
-      "sku": "PSU-NEW-GAMDIAS-AURA-GP750&#8212;750-WATT-EFFICIENT",
+      "sku": "0002376",
       "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-aura-gp750-750-watt-efficient/",
-      "price_lkr": 14000,
+      "price_lkr": 15000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -13439,7 +13439,7 @@
     {
       "id": 47673,
       "name": "Corsair RM650E 650 WATT 80 Plus Gold Certified Fully Modular Power Supply (3 Years warranty)",
-      "sku": "PSU-NEW-CORSAIR-RM650E-650-WATT-CERTIFIED",
+      "sku": "0003118",
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rm650e-650-watt-certified-gold/",
       "price_lkr": 40500,
       "is_in_stock": true,
@@ -13499,7 +13499,7 @@
     {
       "id": 47325,
       "name": "NZXT N9 – AMD X870E Gaming Motherboard with Full Cover & RGB black (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-NZXT-N9&#8212;AMD-X870E-GAMING-FULL-COVER-RG",
+      "sku": "0003131",
       "permalink": "https://pcbuilders.lk/nzxt-mb-new-nzxt-n9-amd-x870e-gaming-full-cover-rg-black/",
       "price_lkr": 173000,
       "is_in_stock": true,
@@ -13739,7 +13739,7 @@
     {
       "id": 42982,
       "name": "MSI H810M Gaming (WIFI6E) DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-H810M-GAMING-WIFI6E-DDR5",
+      "sku": "0003029",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h810m-gaming-wifi6e-ddr5/",
       "price_lkr": 63500,
       "is_in_stock": true,
@@ -13769,7 +13769,7 @@
     {
       "id": 42681,
       "name": "MSI B760M PROJECT ZERO (WIFI) DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-B760M-PROJECT-ZERO-WIFI-DDR5",
+      "sku": "0002078",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-b760m-project-zero-wifi-ddr5/",
       "price_lkr": 82500,
       "is_in_stock": true,
@@ -13814,7 +13814,7 @@
     {
       "id": 42334,
       "name": "MSI H810M B DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-MSI-H810M-B-DDR5",
+      "sku": "0003030",
       "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h810m-b-ddr5/",
       "price_lkr": 54000,
       "is_in_stock": true,
