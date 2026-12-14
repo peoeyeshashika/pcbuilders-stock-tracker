@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T04:22:25.367Z",
+  "scraped_at": "2026-12-14T04:24:26.644Z",
   "counts": {
     "products": 1133,
     "qty_known": 529,
@@ -1409,7 +1409,7 @@
     {
       "id": 65530,
       "name": "Elgato Stream Deck+ Black Edition (2 Years Warranty)",
-      "sku": "GEN-NEW-ELGATO-STREAM-DECK-BLACK-EDITION",
+      "sku": "0002839",
       "permalink": "https://pcbuilders.lk/elgato-black-edition-2-black/",
       "price_lkr": 65000,
       "is_in_stock": true,
@@ -7019,7 +7019,7 @@
     {
       "id": 32693,
       "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-MSI-MAG-CORELIQUID-ARGB-A13-360MM-BLACK",
+      "sku": "0002636",
       "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-black-black/",
       "price_lkr": 34500,
       "is_in_stock": true,
@@ -15029,7 +15029,7 @@
     {
       "id": 32681,
       "name": "MSI MAG CORELIQUID ARGB A13 240MM CPU LIQUID COOLER BLACK (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-MSI-MAG-CORELIQUID-ARGB-A13-240MM-BLACK",
+      "sku": "0002632",
       "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mag-coreliquid-argb-a13-240mm-black-black/",
       "price_lkr": 29000,
       "is_in_stock": true,
