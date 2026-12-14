@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T15:44:34.253Z",
+  "scraped_at": "2026-12-14T15:48:46.332Z",
   "counts": {
     "products": 1238,
     "qty_known": 528,
@@ -53,7 +53,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/product_16276104188b8e1e4ebf019790c2005b1f5603f29e-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/product_16276104188b8e1e4ebf019790c2005b1f5603f29e-500x400.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -68,7 +68,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/fdwqqrqbudbtutbt_setting_xxx_0_90_end_800-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/fdwqqrqbudbtutbt_setting_xxx_0_90_end_800-1-500x500.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -83,7 +83,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/aLcVfmrkTKgKHaKgvIms4kGbmSBPPQLydHKm5bsr-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/aLcVfmrkTKgKHaKgvIms4kGbmSBPPQLydHKm5bsr-500x500.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -98,7 +98,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -128,7 +128,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9a9c79e1-ddab-4923-8830-2094e76a6f50-500x554.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9a9c79e1-ddab-4923-8830-2094e76a6f50-500x500.png",
       "categories": "Extension Cables"
     },
     {
@@ -143,7 +143,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/a14e3968-b2a9-474d-94a4-8676396cc6ec-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/a14e3968-b2a9-474d-94a4-8676396cc6ec-500x500.png",
       "categories": "Extension Cables"
     },
     {
@@ -158,7 +158,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5ba0c920-8306-4e96-bb0b-7d71fc1867f7-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5ba0c920-8306-4e96-bb0b-7d71fc1867f7-500x500.png",
       "categories": "Extension Cables"
     },
     {
@@ -173,7 +173,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/87b66b8e-5fe2-4ad9-9b1b-54ab51048467_removalai_preview-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/87b66b8e-5fe2-4ad9-9b1b-54ab51048467_removalai_preview-500x500.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -203,7 +203,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b78b9859-a5a1-4b2c-9854-bd1e2ab0c3d2_removalai_preview-1-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b78b9859-a5a1-4b2c-9854-bd1e2ab0c3d2_removalai_preview-1-500x500.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -218,7 +218,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x500.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -233,7 +233,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/3b8a917a-c0f1-4c6f-ae00-0e2bb12444b3_removalai_preview-500x554.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/3b8a917a-c0f1-4c6f-ae00-0e2bb12444b3_removalai_preview-500x500.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -263,7 +263,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-5-500x649.png",
       "categories": "Mouse"
     },
     {
@@ -278,7 +278,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/R8-h06-wired-gaming-headset-–-rgb-surround-sound-mic-50mm-drivers-2m-cable-3-5mm-usb-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/R8-h06-wired-gaming-headset-–-rgb-surround-sound-mic-50mm-drivers-2m-cable-3-5mm-usb-500x500.png",
       "categories": "Headsets"
     },
     {
@@ -293,7 +293,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-4-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-4-500x353.png",
       "categories": "Webcams"
     },
     {
@@ -308,7 +308,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71k-w0alUXL._SX522_-500x522.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71k-w0alUXL._SX522_-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -323,7 +323,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x530.png",
       "categories": "Combo Kits"
     },
     {
@@ -353,7 +353,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/H610M-COMBO-IIL1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/H610M-COMBO-IIL1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -368,7 +368,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x500.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -383,7 +383,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550-Rock-WiFiL1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550-Rock-WiFiL1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -398,7 +398,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -413,7 +413,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -428,7 +428,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/DDR5_Non-ECC_Unbuffered_DIMM_1R_X16_1-zm-lg-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/DDR5_Non-ECC_Unbuffered_DIMM_1R_X16_1-zm-lg-500x500.png",
       "categories": "Desktop RAM"
     },
     {
@@ -458,7 +458,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x500.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -473,7 +473,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -488,7 +488,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-5-1-500x572.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-5-1-500x435.png",
       "categories": "Action Figures"
     },
     {
@@ -503,7 +503,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-4-1-500x547.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-4-1-500x465.png",
       "categories": "Action Figures"
     },
     {
@@ -518,7 +518,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.46.39-500x503.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.46.39-500x496.png",
       "categories": "Action Figures"
     },
     {
@@ -533,7 +533,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/msz-street-series-die-cast-car-bmw-z4-m40i-blue-1-30-18792649-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/msz-street-series-die-cast-car-bmw-z4-m40i-blue-1-30-18792649-500x500.png",
       "categories": "Action Figures"
     },
     {
@@ -548,7 +548,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71IbeBhdAIL._SL1500_-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71IbeBhdAIL._SL1500_-500x500.png",
       "categories": "Action Figures"
     },
     {
@@ -563,7 +563,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/imgi_10_b0e0bd9d-2fb5-4cf8-980c-eb8aa0e8c08b-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/imgi_10_b0e0bd9d-2fb5-4cf8-980c-eb8aa0e8c08b-500x500.png",
       "categories": "Action Figures"
     },
     {
@@ -578,7 +578,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/814cQp14mSL._AC_SX522_-500x522.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/814cQp14mSL._AC_SX522_-500x500.png",
       "categories": "Action Figures"
     },
     {
@@ -593,7 +593,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/IMG_0804-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/IMG_0804-scaled-500x667.png",
       "categories": "Action Figures"
     },
     {
@@ -608,7 +608,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-3-1-500x597.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-3-1-500x419.png",
       "categories": "Action Figures"
     },
     {
@@ -623,7 +623,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/250d9b0181cd5353617b409ed02bfcab-500x560.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/250d9b0181cd5353617b409ed02bfcab-500x500.png",
       "categories": "Action Figures"
     },
     {
@@ -638,7 +638,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-1-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-1-1-500x496.png",
       "categories": "Action Figures"
     },
     {
@@ -653,8 +653,8 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-18-500x625.png",
-      "categories": "New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-18-500x500.png",
+      "categories": "New Laptops, Business Laptops"
     },
     {
       "id": 66660,
@@ -668,7 +668,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-17-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-17-500x500.png",
       "categories": "Case Fans"
     },
     {
@@ -683,7 +683,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-16-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-16-500x500.png",
       "categories": "Case Fans"
     },
     {
@@ -698,7 +698,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-15-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-15-500x500.png",
       "categories": "Case Fans"
     },
     {
@@ -713,7 +713,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-14-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-14-500x500.png",
       "categories": "Case Fans"
     },
     {
@@ -803,7 +803,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T144256.936-500x477.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T144256.936-500x456.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -818,8 +818,8 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T092611.485-500x471.png",
-      "categories": "Used Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-29T092611.485-500x444.png",
+      "categories": "Used Laptops, Consumer Laptops"
     },
     {
       "id": 66479,
@@ -849,7 +849,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-28T125850.634.png",
-      "categories": "Used Laptops"
+      "categories": "Used Laptops, Consumer Laptops"
     },
     {
       "id": 66433,
@@ -863,7 +863,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-27T182604.060-500x478.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-27T182604.060-500x458.png",
       "categories": "Case Fans"
     },
     {
@@ -1028,7 +1028,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x484.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png",
       "categories": "Monitor Arms"
     },
     {
@@ -1194,7 +1194,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T150152.186.png",
-      "categories": "New Laptops"
+      "categories": "New Laptops, Consumer Laptops"
     },
     {
       "id": 65784,
@@ -1283,7 +1283,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x483.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T112639.078-500x467.png",
       "categories": "Action Figures"
     },
     {
@@ -1328,7 +1328,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T100721.293-500x476.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T100721.293-500x454.png",
       "categories": "Network Cables, Cables &amp; Adapters"
     },
     {
@@ -1583,7 +1583,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T125015.422-500x494.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-10T125015.422-500x489.png",
       "categories": "Combo Kits"
     },
     {
@@ -1734,7 +1734,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-15T164333.821.png",
-      "categories": "Used Laptops"
+      "categories": "Consumer Laptops, Used Laptops"
     },
     {
       "id": 65203,
@@ -1779,7 +1779,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-04T105411.524.png",
-      "categories": "New Laptops"
+      "categories": "New Laptops, Consumer Laptops"
     },
     {
       "id": 65037,
@@ -1973,7 +1973,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/ASUS-TUF-GAMING-B850-PLUS-WIFI-500x500.webp",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -2034,7 +2034,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-15T164333.821.png",
-      "categories": "New Laptops"
+      "categories": "New Laptops, Consumer Laptops"
     },
     {
       "id": 64386,
@@ -2348,7 +2348,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -2363,7 +2363,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-x870-a-gaming-wifi-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-rog-strix-x870-a-gaming-wifi.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -2393,7 +2393,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-compact-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-compact-build.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2408,7 +2408,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-trading-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-trading-build.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2423,7 +2423,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-productivity-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-productivity-build.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2438,7 +2438,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-powerhouse-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/commercial-powerhouse-build.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2453,7 +2453,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-ap201-compact-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-ap201-compact.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2468,7 +2468,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-gt502-architect-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-gt502-architect.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2483,7 +2483,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-cinemaster-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-cinemaster-build.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2498,7 +2498,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-pa602-studiomaster-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/proart-pa602-studiomaster.png",
       "categories": "Gaming PCs, Mini PCs &amp; All-in-One, Powered by ASUS"
     },
     {
@@ -2513,7 +2513,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-a21-raider-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-a21-raider-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2528,7 +2528,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt301-sentinel-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt301-sentinel-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2543,7 +2543,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt501-armored-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt501-armored-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2558,7 +2558,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt502-black-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/tuf-gt502-black-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2573,7 +2573,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-velocity-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-velocity-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2588,7 +2588,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-glacier-white-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-glacier-white-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2603,7 +2603,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-helios-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-helios-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2618,7 +2618,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-hyperion-build-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/pba/rog-hyperion-build.png",
       "categories": "Gaming PCs, New Gaming PCs, Powered by ASUS"
     },
     {
@@ -2693,7 +2693,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T132808.881-500x469.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T132808.881-500x441.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -2723,7 +2723,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/1783499124388.jpg-removebg-preview-500x432.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/1783499124388.jpg-removebg-preview-500x374.png",
       "categories": "Gaming PCs, Used Gaming PCs"
     },
     {
@@ -2738,7 +2738,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/1783499124388.jpg-removebg-preview-500x432.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/1783499124388.jpg-removebg-preview-500x374.png",
       "categories": "Gaming PCs, Used Gaming PCs"
     },
     {
@@ -2768,7 +2768,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/IMG_20260111_113224-scaled-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/IMG_20260111_113224-scaled-500x500.jpg",
       "categories": "Gaming PCs, Used Gaming PCs"
     },
     {
@@ -2783,7 +2783,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/ChatGPT-Image-Mar-5-2026-11_49_31-AM-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/ChatGPT-Image-Mar-5-2026-11_49_31-AM-500x500.png",
       "categories": "Gaming PCs, Used Gaming PCs"
     },
     {
@@ -2813,7 +2813,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Gaming PCs, Used Gaming PCs"
     },
     {
@@ -2858,7 +2858,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_ktix9pktix9pktix-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_ktix9pktix9pktix-500x422.png",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -2888,7 +2888,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/ChatGPT-Image-Mar-1-2026-12_50_09-PM-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/ChatGPT-Image-Mar-1-2026-12_50_09-PM-500x333.png",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -2903,7 +2903,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/0yTBC81CkEazVBm4PnMyohW0VSGnhrxoIPyEItlm-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/0yTBC81CkEazVBm4PnMyohW0VSGnhrxoIPyEItlm-500x500.webp",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -2918,7 +2918,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/WhatsApp-Image-2026-03-01-at-16.59.21-1-500x625.jpeg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/WhatsApp-Image-2026-03-01-at-16.59.21-1-500x333.jpeg",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -2933,7 +2933,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/WhatsApp-Image-2026-03-05-at-13.46.49-500x625.jpeg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/WhatsApp-Image-2026-03-05-at-13.46.49-500x499.jpeg",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -2948,7 +2948,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/0eedb9ec-42fd-4631-a199-e27fe8e4a066-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/0eedb9ec-42fd-4631-a199-e27fe8e4a066-500x500.png",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -3008,7 +3008,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/81f3b2ef-5a8d-477d-9f25-45a8d9a74de9-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/81f3b2ef-5a8d-477d-9f25-45a8d9a74de9-500x500.jpg",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -3023,7 +3023,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/ChatGPT-Image-Mar-5-2026-01_34_05-PM-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/ChatGPT-Image-Mar-5-2026-01_34_05-PM-500x500.png",
       "categories": "Gaming PCs, New Gaming PCs"
     },
     {
@@ -3068,7 +3068,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-240-argb-white-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-240-argb-white-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -3083,7 +3083,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-240-argb-black-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-240-argb-black-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -3098,7 +3098,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-white-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-white-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -3113,7 +3113,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-black-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-black-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -3128,7 +3128,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0006-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0006-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -3143,7 +3143,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x500.png",
       "categories": "Gaming Peripherals, Webcams"
     },
     {
@@ -3173,7 +3173,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-1-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-1-500x500.webp",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -3188,7 +3188,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-2-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-2-500x500.webp",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -3338,7 +3338,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k1-rgb-keyboard-500x500.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -3368,7 +3368,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mk612-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mk612-official.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -3383,7 +3383,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/hg31-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/hg31-official.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -3398,7 +3398,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/wmcx01-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/wmcx01-official.png",
       "categories": "Gaming Peripherals, Microphones"
     },
     {
@@ -3638,7 +3638,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T153327.877-500x496.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T153327.877-500x493.png",
       "categories": "Action Figures"
     },
     {
@@ -3653,7 +3653,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T152816.579-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T152816.579-500x495.png",
       "categories": "Action Figures"
     },
     {
@@ -3668,7 +3668,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T144601.610-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T144601.610-500x495.png",
       "categories": "Action Figures"
     },
     {
@@ -3683,7 +3683,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T144438.704-500x486.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T144438.704-500x473.png",
       "categories": "Action Figures"
     },
     {
@@ -4223,7 +4223,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-25T125053.350-500x428.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-25T125053.350-500x367.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4238,7 +4238,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-21T102723.196-500x488.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-21T102723.196-500x477.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4283,7 +4283,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Used Gaming PCs, Gaming PCs"
     },
     {
@@ -4298,7 +4298,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Used Gaming PCs, Gaming PCs"
     },
     {
@@ -4313,7 +4313,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Used Gaming PCs"
     },
     {
@@ -4344,7 +4344,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 53802,
@@ -4359,7 +4359,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T121447.728.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 53797,
@@ -4374,7 +4374,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T115939.440.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 53769,
@@ -4418,7 +4418,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T123508.251-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T123508.251-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4433,7 +4433,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T122311.991-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T122311.991-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4448,7 +4448,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T121052.220-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T121052.220-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4463,7 +4463,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T110033.871-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T110033.871-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4478,7 +4478,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x480.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4493,7 +4493,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T105542.752-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T105542.752-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -4613,7 +4613,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/IOEfoo3xrwAZErGWzjoFU06bQWLx2avf0k9sVri4-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/IOEfoo3xrwAZErGWzjoFU06bQWLx2avf0k9sVri4-500x500.webp",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -4628,7 +4628,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x494.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x489.png",
       "categories": "Game Controllers, Gaming Peripherals"
     },
     {
@@ -4973,7 +4973,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-12T150045.739-500x484.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-12T150045.739-500x470.png",
       "categories": "PC Components, Power Supplies"
     },
     {
@@ -4988,7 +4988,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T113911.255-500x469.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T113911.255-500x441.png",
       "categories": "ARGB Controllers, PC Components, PC Lighting"
     },
     {
@@ -5003,7 +5003,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-06-at-11.01.47-500x625.jpeg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/WhatsApp-Image-2026-03-06-at-11.01.47-500x500.jpeg",
       "categories": "Mini LED Displays, PC Components, PC Lighting"
     },
     {
@@ -5048,7 +5048,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T152354.735-500x495.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T152354.735-500x491.png",
       "categories": "Case Fans, PC Components"
     },
     {
@@ -5093,7 +5093,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x495.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x491.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -5123,7 +5123,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-05-26T113244.742-500x492.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-05-26T113244.742-500x485.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -5378,7 +5378,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-HDMI-8K-Fiber-Optic-Cable-Male-to-Male-Aluminum-Shell-10m-HD183-ugreenlk_-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-HDMI-8K-Fiber-Optic-Cable-Male-to-Male-Aluminum-Shell-10m-HD183-ugreenlk_-500x507.webp",
       "categories": "HDMI Cables, Cables &amp; Adapters"
     },
     {
@@ -5393,7 +5393,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-4K-60Hz-USB-Webcam-with-USB-to-Type-C-Adapter-CM831-65381-1-Year-Warranty-ugreen-1-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-4K-60Hz-USB-Webcam-with-USB-to-Type-C-Adapter-CM831-65381-1-Year-Warranty-ugreen-1-500x500.webp",
       "categories": "Webcams, Gaming Peripherals"
     },
     {
@@ -5438,7 +5438,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-1-Meter-16K-Type-C-to-DisplayPort-Nylon-Braided-Cable-CM707-25863-1-Year-Warranty-ugreenlk_-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-1-Meter-16K-Type-C-to-DisplayPort-Nylon-Braided-Cable-CM707-25863-1-Year-Warranty-ugreenlk_-500x500.webp",
       "categories": "DisplayPort Cables, Cables &amp; Adapters"
     },
     {
@@ -5498,7 +5498,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T123200.431-500x466.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T123200.431-500x435.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -5528,7 +5528,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_krtelvkrtelvkrte-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_krtelvkrtelvkrte-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5543,7 +5543,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_t3whsst3whsst3wh-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_t3whsst3whsst3wh-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5558,7 +5558,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_ahp48tahp48tahp4-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_ahp48tahp48tahp4-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5573,7 +5573,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/wha-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/wha-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5588,7 +5588,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_7z96pk7z96pk7z96-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_7z96pk7z96pk7z96-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5603,7 +5603,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_plzai9plzai9plza-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_plzai9plzai9plza-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5618,7 +5618,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_awcs2gawcs2gawcs-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_awcs2gawcs2gawcs-500x365.png",
       "categories": "Action Figures"
     },
     {
@@ -5633,7 +5633,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_z6zvtiz6zvtiz6zv-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_z6zvtiz6zvtiz6zv-500x373.png",
       "categories": "Action Figures"
     },
     {
@@ -5648,7 +5648,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_fld30gfld30gfld3-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_fld30gfld30gfld3-500x373.png",
       "categories": "Action Figures"
     },
     {
@@ -5663,7 +5663,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_20iwwl20iwwl20iw-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/Gemini_Generated_Image_20iwwl20iwwl20iw-500x373.png",
       "categories": "Action Figures"
     },
     {
@@ -5678,7 +5678,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-06_31_36-PM-500x533.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-06_31_36-PM-500x333.jpg",
       "categories": "Action Figures"
     },
     {
@@ -5693,7 +5693,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-04_18_33-PM-500x533.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-04_18_33-PM-500x333.jpg",
       "categories": "Action Figures"
     },
     {
@@ -5708,7 +5708,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-10_42_58-AM-500x533.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-10_42_58-AM-500x333.jpg",
       "categories": "Action Figures"
     },
     {
@@ -5723,7 +5723,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-09_31_58-AM-500x533.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/ChatGPT-Image-Feb-1-2026-09_31_58-AM-500x333.jpg",
       "categories": "Action Figures"
     },
     {
@@ -5738,7 +5738,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_7t6atk7t6atk7t6a-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_7t6atk7t6atk7t6a-500x333.png",
       "categories": "Action Figures"
     },
     {
@@ -5753,7 +5753,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_21wn2321wn2321wn-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_21wn2321wn2321wn-1-500x333.png",
       "categories": "Action Figures"
     },
     {
@@ -5768,7 +5768,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_qmtlxaqmtlxaqmtl-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_qmtlxaqmtlxaqmtl-500x333.png",
       "categories": "Action Figures"
     },
     {
@@ -5783,7 +5783,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x375.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
@@ -5828,7 +5828,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-07T104200.983-500x496.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-07T104200.983-500x493.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -5858,7 +5858,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-05-26T120720.088-500x496.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-05-26T120720.088-500x493.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -5948,7 +5948,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-02T180459.065-500x417.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-02T180459.065-500x349.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -5963,7 +5963,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/Liquid_Freezer_III_360_ARGB_Black_Rainbow_G01-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/Liquid_Freezer_III_360_ARGB_Black_Rainbow_G01-500x500.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -5994,7 +5994,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/2fef4b5ec309faa2ec7fb19539a28461e7790b02-500x500-1.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 42281,
@@ -6143,7 +6143,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/FjjCSEphapDk06ON8UL53C2txwelYFflpgbo5K44-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/FjjCSEphapDk06ON8UL53C2txwelYFflpgbo5K44-500x500.png",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -6158,7 +6158,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x375.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -6443,7 +6443,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -6503,7 +6503,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/959d04f3-b4bc-45b3-a794-8921d84b07ae-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/959d04f3-b4bc-45b3-a794-8921d84b07ae-500x500.jpg",
       "categories": "PRO BOX Series, Gaming PCs"
     },
     {
@@ -6518,7 +6518,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/e87af6bd-944c-4cb6-b65e-3ad4c11a6784-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/e87af6bd-944c-4cb6-b65e-3ad4c11a6784-500x500.jpg",
       "categories": "PRO BOX Series, Gaming PCs"
     },
     {
@@ -6533,7 +6533,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/e658eaf5-1c71-4482-bbe9-fc53bfdd1960-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/e658eaf5-1c71-4482-bbe9-fc53bfdd1960-500x500.jpg",
       "categories": "PRO BOX Series, Gaming PCs"
     },
     {
@@ -6983,7 +6983,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-11T095654.467-500x408.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-11T095654.467-500x333.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
@@ -7058,7 +7058,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-77-447x500.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-77.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -7193,7 +7193,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/1024-12-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/1024-12-500x400.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -7313,7 +7313,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-10-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-10-500x375.png",
       "categories": "WiFi Adapters, Networking &amp; Connectivity"
     },
     {
@@ -7358,7 +7358,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-ps-21-300x300.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-ps-21.png",
       "categories": "INTEL, PC Components, Processors"
     },
     {
@@ -7373,7 +7373,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-2024-12-28T160449.802-500x483.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-2024-12-28T160449.802-500x467.png",
       "categories": "Converters, Networking &amp; Connectivity"
     },
     {
@@ -7628,7 +7628,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x550.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/pngwing.com-3-500x500.png",
       "categories": "Other Cables, Cables &amp; Adapters"
     },
     {
@@ -7643,7 +7643,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-96-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-96-500x375.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -7733,7 +7733,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/1878-20210401065634-156284046110-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/1878-20210401065634-156284046110-500x500.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -7763,7 +7763,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-22T132005.520-500x429.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-22T132005.520-500x369.png",
       "categories": "PC Components, Power Supplies"
     },
     {
@@ -7943,7 +7943,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/138-20220228073521-pro701sfc-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/138-20220228073521-pro701sfc-500x500.png",
       "categories": "PC Components, UPS"
     },
     {
@@ -8063,7 +8063,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -8139,7 +8139,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T002023.853.png",
-      "categories": "Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Consumer Laptops, Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 19232,
@@ -8213,7 +8213,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-500x500.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -8228,7 +8228,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x558.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x281.webp",
       "categories": "AMD, PC Components, Processors"
     },
     {
@@ -8318,7 +8318,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-17-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-17-500x375.png",
       "categories": "PC Components, UPS"
     },
     {
@@ -8363,7 +8363,7 @@
       "qty_known": false,
       "status": "in_stock_hidden",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-69-500x434.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-69-500x377.png",
       "categories": "Cleaning Items, Gaming &amp; Desk Setup"
     },
     {
@@ -8393,7 +8393,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -8438,7 +8438,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-93-500x387.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-93-500x300.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -8453,7 +8453,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png",
       "categories": "Gaming Peripherals, Webcams"
     },
     {
@@ -8468,7 +8468,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/PORTAL-7.1-500x455.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/PORTAL-7.1-500x300.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -8483,7 +8483,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-SDSDSD-300x300.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-SDSDSD.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -8498,7 +8498,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-94-500x387.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-94-500x300.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -8513,7 +8513,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x387.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-92-500x300.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -8558,8 +8558,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90044SK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90044SK-hero-500x500.jpg",
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 67694,
@@ -8573,8 +8573,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90045SK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83Y90045SK-hero-500x500.jpg",
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 67692,
@@ -8588,7 +8588,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0HN00VPLK-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0HN00VPLK-hero-500x500.jpg",
       "categories": "All-in-One PCs, Mini PCs &amp; All-in-One"
     },
     {
@@ -8603,7 +8603,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0JY001KLK-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0JY001KLK-hero-500x500.jpg",
       "categories": "All-in-One PCs, Mini PCs &amp; All-in-One"
     },
     {
@@ -8618,7 +8618,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0J60071LK-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0J60071LK-hero-500x500.jpg",
       "categories": "All-in-One PCs, Mini PCs &amp; All-in-One"
     },
     {
@@ -8633,8 +8633,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA008LK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA008LK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67684,
@@ -8648,8 +8648,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA009LK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA009LK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67682,
@@ -8663,8 +8663,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00ALK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00ALK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67680,
@@ -8678,8 +8678,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00BLK-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83VFA00BLK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67678,
@@ -8693,8 +8693,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05TLK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67676,
@@ -8708,8 +8708,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05SLK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67674,
@@ -8723,8 +8723,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05VLK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67672,
@@ -8738,8 +8738,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05ULK-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67670,
@@ -8753,7 +8753,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64CBKAR6MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64CBKAR6MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8768,7 +8768,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64B5KAR1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64B5KAR1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8783,7 +8783,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64BEKAR1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64BEKAR1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8798,7 +8798,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64A4MARXMY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64A4MARXMY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8813,7 +8813,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64B2GAR1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-64B2GAR1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8828,8 +8828,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21S7S36800-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21S7S36800-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67658,
@@ -8843,7 +8843,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-12UDS0DQ00-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-12UDS0DQ00-hero-500x500.jpg",
       "categories": "Gaming PCs"
     },
     {
@@ -8858,8 +8858,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01X00-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67654,
@@ -8873,8 +8873,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01Y00-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67652,
@@ -8888,8 +8888,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67650,
@@ -8903,7 +8903,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAFN0417LK-view1-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAFN0417LK-hero-500x500.jpg",
       "categories": "Tablets"
     },
     {
@@ -8918,7 +8918,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAEJ0184IN-view1-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAEJ0185IN-hero-500x500.jpg",
       "categories": "Tablets"
     },
     {
@@ -8933,7 +8933,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAEJ0184IN-view1-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-ZAEJ0184IN-hero-500x500.jpg",
       "categories": "Tablets"
     },
     {
@@ -8948,7 +8948,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-68F9GAC4MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-68F9GAC4MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8963,7 +8963,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67EFGAC1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67EFGAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8978,7 +8978,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-68CEGACBMY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-68CEGACBMY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8993,7 +8993,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67C9UAC1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67C9UAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -9008,7 +9008,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0JN004PLK-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-F0JN004PLK-hero-500x500.jpg",
       "categories": "All-in-One PCs, Mini PCs &amp; All-in-One"
     },
     {
@@ -9023,7 +9023,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51L52638-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51L52638-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -9038,7 +9038,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51L52636-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51L52636-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -9053,7 +9053,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67D1GAC1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67D1GAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -9068,7 +9068,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-gx21g06610-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-gx21g06610-500x500.jpg",
       "categories": "Cables &amp; Adapters, Chargers"
     },
     {
@@ -9083,7 +9083,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51S61904-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51S61904-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -9098,7 +9098,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GXD1J77353-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GXD1J77353-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -9113,7 +9113,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GXC1B34793-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GXC1B34793-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Webcams"
     },
     {
@@ -9128,8 +9128,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83F3005TLK-view1-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-83F3005TLK-hero-500x500.jpg",
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 67618,
@@ -9143,7 +9143,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-13BDS05U00-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-13BDS05U00-hero-500x500.jpg",
       "categories": "Gaming PCs"
     },
     {
@@ -9158,8 +9158,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21V7S11100-hero-500x625.jpg",
-      "categories": "Laptops, New Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21V7S11100-hero-500x500.jpg",
+      "categories": "Business Laptops, Laptops, New Laptops"
     },
     {
       "id": 67614,
@@ -9173,7 +9173,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67DEKAC1MY-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67DEKAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -9188,7 +9188,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX81J19850-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX81J19850-hero-500x500.jpg",
       "categories": "Desk Accessories, Tablets"
     },
     {
@@ -9203,7 +9203,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51S61916-hero-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY51S61916-hero-500x500.jpg",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -9219,7 +9219,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003471-1-nobg.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 67524,
@@ -9234,7 +9234,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003367-1-nobg.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 67520,
@@ -9623,7 +9623,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003482-1-nobg-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003482-1-nobg.png",
       "categories": "External Storage, PC Components, Storage"
     },
     {
@@ -9653,7 +9653,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Msi-edgexpert-ms-c931-1-1-500x422.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Msi-edgexpert-ms-c931-1-1-500x400.png",
       "categories": "AI COMPUTERS"
     },
     {
@@ -9668,7 +9668,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-2-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-2-500x500.png",
       "categories": "Mouse"
     },
     {
@@ -9683,7 +9683,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-white-usb-wired-keyboard-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-white-usb-wired-keyboard-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -9698,7 +9698,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-black-office-wired-keyboard-wrist-rest-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-black-office-wired-keyboard-wrist-rest-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -9713,7 +9713,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/r8-gt200-full-size-wired-office-keyboard-with-wrist-rest-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/r8-gt200-full-size-wired-office-keyboard-with-wrist-rest-1-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -9728,7 +9728,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/images-500x554.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/images-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -9743,7 +9743,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-500x500.png",
       "categories": "Keyboards"
     },
     {
@@ -9758,7 +9758,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/47dabf86-150a-4758-a200-e3003d9d29f8-640-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/47dabf86-150a-4758-a200-e3003d9d29f8-640-500x500.png",
       "categories": "Combo Kits"
     },
     {
@@ -10028,7 +10028,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/asus-rog-swift-oled-pg27aqwp-g-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/asus-rog-swift-oled-pg27aqwp-g.webp",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -10103,7 +10103,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T143423.048-500x496.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T143423.048-500x493.png",
       "categories": "Monitors"
     },
     {
@@ -10314,7 +10314,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-26T002023.853.png",
-      "categories": "Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Consumer Laptops, Laptop RAM, Laptops, Memory, PC Components"
     },
     {
       "id": 64138,
@@ -10328,7 +10328,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T180629.540-500x494.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T180629.540-500x489.png",
       "categories": "Graphics Cards"
     },
     {
@@ -10343,7 +10343,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T175038.224-500x495.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T175038.224-500x491.png",
       "categories": "Graphics Cards"
     },
     {
@@ -10358,7 +10358,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T173307.194-500x476.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T173307.194-500x454.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -10373,7 +10373,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T171705.359-500x490.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T171705.359-500x480.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -10388,7 +10388,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T170142.837-500x493.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T170142.837-500x487.png",
       "categories": "Graphics Cards"
     },
     {
@@ -10449,7 +10449,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62431,
@@ -10464,7 +10464,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62428,
@@ -10479,7 +10479,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62427,
@@ -10494,7 +10494,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62426,
@@ -10509,7 +10509,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62425,
@@ -10524,7 +10524,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62423,
@@ -10539,7 +10539,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62422,
@@ -10554,7 +10554,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62421,
@@ -10569,7 +10569,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62420,
@@ -10584,7 +10584,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62419,
@@ -10599,7 +10599,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62418,
@@ -10614,7 +10614,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62417,
@@ -10629,7 +10629,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62416,
@@ -10644,7 +10644,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62415,
@@ -10659,7 +10659,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62414,
@@ -10674,7 +10674,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62413,
@@ -10689,7 +10689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62412,
@@ -10704,7 +10704,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62411,
@@ -10719,7 +10719,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62410,
@@ -10734,7 +10734,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62409,
@@ -10749,7 +10749,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62408,
@@ -10764,7 +10764,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62407,
@@ -10779,7 +10779,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62406,
@@ -10794,7 +10794,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62405,
@@ -10809,7 +10809,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T175523.275.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62404,
@@ -10824,7 +10824,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-70.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 62375,
@@ -10868,7 +10868,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-assassin-x120-redefined-digital-argb-white-air-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-assassin-x120-redefined-digital-argb-white-air-cooler-official-500x500.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
@@ -10883,7 +10883,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-360-white-argb-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-360-white-argb-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -10898,7 +10898,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-360-black-argb-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-360-black-argb-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -10928,7 +10928,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/p5_black-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/p5_black.png",
       "categories": "Game Controllers, Gaming Peripherals"
     },
     {
@@ -10943,7 +10943,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0012-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0012-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -10958,7 +10958,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0011-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0011-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -10973,7 +10973,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0010-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0010-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -10988,7 +10988,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0009-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0009-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -11003,7 +11003,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0008-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0008-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -11018,7 +11018,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0007-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0007-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -11033,7 +11033,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0005-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0005-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -11048,7 +11048,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0004-official-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/upsaw0004-official-transparent.png",
       "categories": "UPS, PC Components"
     },
     {
@@ -11093,7 +11093,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/pxn-v10-ultra-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/pxn-v10-ultra-official.png",
       "categories": "Steering Wheels, SIM RACING"
     },
     {
@@ -11108,7 +11108,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/pxn-v900-gen2-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/pxn-v900-gen2-official.png",
       "categories": "Steering Wheels, SIM RACING"
     },
     {
@@ -11138,7 +11138,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bk200-meetion-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bk200-meetion-official.png",
       "categories": "Gaming Peripherals"
     },
     {
@@ -11168,7 +11168,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-4-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-4-500x500.webp",
       "categories": "Gaming Peripherals"
     },
     {
@@ -11198,7 +11198,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-white-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-white-genuine-transparent.png",
       "categories": "Gaming Peripherals"
     },
     {
@@ -11213,7 +11213,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-black-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-black-genuine-transparent.png",
       "categories": "Gaming Peripherals"
     },
     {
@@ -11258,7 +11258,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
       "categories": "Gaming Peripherals"
     },
     {
@@ -11318,7 +11318,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-500x500.webp",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11333,7 +11333,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp003u-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp003u-genuine-transparent.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11363,7 +11363,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp099-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp099-genuine-transparent.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11378,7 +11378,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-3-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-3-500x500.webp",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11393,7 +11393,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp022-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-hp022-genuine-transparent.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11408,7 +11408,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c490-meetion-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/c490-meetion-official.png",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -11423,7 +11423,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-a68-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-a68-genuine-transparent.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -11453,7 +11453,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gw39-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gw39-genuine-transparent.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11498,7 +11498,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-gm19-genuine-transparent.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11528,7 +11528,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-director-a2-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-director-a2-genuine-transparent.png",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -11543,7 +11543,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-6-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-6-500x500.webp",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -11558,7 +11558,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-1-2-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/png80-t3-scale100-1-2-500x500.webp",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -11603,7 +11603,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cw295-genuine-transparent-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cw295-genuine-transparent.png",
       "categories": "Combo Kits, Gaming Peripherals"
     },
     {
@@ -11723,7 +11723,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-k100-sinhala-tamil-genuine-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-k100-sinhala-tamil-genuine.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -11738,7 +11738,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/k100-meetion-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/k100-meetion.webp",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -11783,7 +11783,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/r600-meetion-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/r600-meetion.webp",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11798,7 +11798,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/r571-meetion-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/r571-meetion.webp",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11858,7 +11858,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-m4-wireless-mouse-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-m4-wireless-mouse-500x500.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11873,7 +11873,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-m4-air-mouse-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-m4-air-mouse-500x500.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -11888,7 +11888,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k3-mechanical-keyboard-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/asus-tuf-gaming-k3-mechanical-keyboard-500x500.png",
       "categories": "Gaming Peripherals, Keyboards"
     },
     {
@@ -11948,7 +11948,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/koorui-e2712k-27-inch-fhd-va-144hz-gaming-monitor-2-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/koorui-e2712k-27-inch-fhd-va-144hz-gaming-monitor-2.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -11963,7 +11963,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mh88-transparent-cutout-3-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mh88-transparent-cutout-3.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -11993,7 +11993,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-rainbow-vision-360-turbo-argb-white-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-rainbow-vision-360-turbo-argb-white-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -12083,7 +12083,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151658.456-500x473.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151658.456-500x449.png",
       "categories": "INTEL, PC Components, Processors"
     },
     {
@@ -12113,7 +12113,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T115355.462-500x478.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T115355.462-500x458.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -12218,7 +12218,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-21T125046.460-500x497.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-21T125046.460-500x495.png",
       "categories": "Case Fans, PC Components"
     },
     {
@@ -12324,7 +12324,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
-      "categories": "Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Consumer Laptops, Laptops, Memory, PC Components"
     },
     {
       "id": 55586,
@@ -12339,7 +12339,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
-      "categories": "Laptop RAM, Laptops, Memory, PC Components"
+      "categories": "Laptop RAM, Consumer Laptops, Laptops, Memory, PC Components"
     },
     {
       "id": 55574,
@@ -12398,7 +12398,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T103253.076-500x493.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T103253.076-500x487.png",
       "categories": "External Storage, PC Components, Storage"
     },
     {
@@ -12428,7 +12428,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-360-argb-black-liquid-cooler-official-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-peerless-vision-360-argb-black-liquid-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -12488,7 +12488,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-4-500x402.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-4-500x324.png",
       "categories": "Other Cables, Cables &amp; Adapters"
     },
     {
@@ -12698,7 +12698,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-07T125014.413-500x482.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-07T125014.413-500x465.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -12803,7 +12803,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T145813.843-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T145813.843-500x375.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -13014,7 +13014,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T154550.111-Copy.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 54120,
@@ -13238,7 +13238,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T143538.614-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T143538.614-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -13253,7 +13253,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T143207.114-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T143207.114-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -13268,7 +13268,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T112842.418-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T112842.418-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -13283,7 +13283,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T111817.152-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T111817.152-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -13298,7 +13298,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T100518.475-500x456.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T100518.475-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -13328,7 +13328,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-1-500x408.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-1-500x333.png",
       "categories": "Computer Desks, Gaming &amp; Desk Setup"
     },
     {
@@ -13374,7 +13374,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T170331.650.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 50916,
@@ -13389,7 +13389,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T165032.091.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 50908,
@@ -13404,7 +13404,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T161933.815.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 50903,
@@ -13419,7 +13419,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T161939.739.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 50892,
@@ -13434,7 +13434,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T151144.668.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 50883,
@@ -13449,7 +13449,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-08T145149.251.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 50853,
@@ -13509,7 +13509,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-28T173618.341.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 50524,
@@ -13644,7 +13644,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-14.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 49484,
@@ -13659,7 +13659,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T161733.023.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 49468,
@@ -13674,7 +13674,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T143332.136.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 49461,
@@ -13689,7 +13689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-28T143332.136.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 49067,
@@ -13718,7 +13718,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T133836.647-500x481.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T133836.647-500x463.png",
       "categories": "Computer Desks, Gaming &amp; Desk Setup"
     },
     {
@@ -14708,7 +14708,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/FfElXzm6f6fjrRci668bT7DLk1eacaNxz6niyipJ-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/FfElXzm6f6fjrRci668bT7DLk1eacaNxz6niyipJ-500x500.webp",
       "categories": "Gaming &amp; Desk Setup, GPU Holders &amp; Mounts"
     },
     {
@@ -14739,7 +14739,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T113448.618.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 42061,
@@ -14798,7 +14798,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/3C4TE5xgzTjprJJJl5LupBu6ucCAjQ6U0dv3SLJU-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/3C4TE5xgzTjprJJJl5LupBu6ucCAjQ6U0dv3SLJU-500x500.webp",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -14858,7 +14858,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VNpYjyePjUru01UJ9dHL1X401yerf16iv2E4W1wq-500x600.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VNpYjyePjUru01UJ9dHL1X401yerf16iv2E4W1wq-500x500.webp",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -14873,7 +14873,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T140025.437-500x432.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T140025.437-500x374.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -14933,7 +14933,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/jAA7Ua0eMnmdqcDNmexBLqXyZxBsz9jLbIbPXw5M-500x625.webp",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/jAA7Ua0eMnmdqcDNmexBLqXyZxBsz9jLbIbPXw5M-500x500.webp",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
@@ -15218,7 +15218,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/6786e66acc50a80a6683bd6957e2d8794c4e1c5d-2048x2048-1-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/6786e66acc50a80a6683bd6957e2d8794c4e1c5d-2048x2048-1-500x500.png",
       "categories": "Case Fans, PC Components"
     },
     {
@@ -15278,7 +15278,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/g923-xbox-gallery-1-removebg-preview-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/g923-xbox-gallery-1-removebg-preview-500x375.png",
       "categories": "SIM RACING, Steering Wheels"
     },
     {
@@ -15428,7 +15428,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T134731.910-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T134731.910-500x375.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -15443,7 +15443,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T115441.923-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-12T115441.923-500x375.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -15533,7 +15533,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-29-500x480.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-29-500x462.png",
       "categories": "HDMI Cables, Cables &amp; Adapters"
     },
     {
@@ -15668,8 +15668,8 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-4-1-500x421.png",
-      "categories": "Used Laptops, Laptops"
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-4-1-500x355.png",
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 35278,
@@ -15684,7 +15684,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-76.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 35271,
@@ -15699,7 +15699,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-71.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 35213,
@@ -15714,7 +15714,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-62.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 35197,
@@ -15729,7 +15729,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-53.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 35101,
@@ -15923,7 +15923,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/Baseus-iPhone-14-Pro-Max-Glitter-Series-Magnetic-Case-baseuscolombo-1-500x625.jpg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/Baseus-iPhone-14-Pro-Max-Glitter-Series-Magnetic-Case-baseuscolombo-1-500x375.jpg",
       "categories": "Phone Cases, Mobile, Mobile Accessories"
     },
     {
@@ -16388,7 +16388,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2026-10-07T175953.194-500x472.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2026-10-07T175953.194-500x447.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -16464,7 +16464,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-6.png",
-      "categories": "New Laptops, Laptops"
+      "categories": "New Laptops, Consumer Laptops, Laptops"
     },
     {
       "id": 31627,
@@ -16493,7 +16493,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-74-447x500.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-74.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -16508,7 +16508,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-71-447x500.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-71.png",
       "categories": "PC Cases, PC Components"
     },
     {
@@ -16689,7 +16689,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-2025-02-27T113412.179.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Consumer Laptops, Laptops, New Laptops"
     },
     {
       "id": 28446,
@@ -16823,7 +16823,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-17T092605.082-300x300.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-17T092605.082.png",
       "categories": "Gaming Peripherals, Headsets"
     },
     {
@@ -16883,7 +16883,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-11-1-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-11-1-500x375.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
@@ -16899,7 +16899,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-7.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 25703,
@@ -17168,7 +17168,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-38-1-500x492.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-38-1-500x484.png",
       "categories": "Gaming &amp; Desk Setup, GPU Holders &amp; Mounts"
     },
     {
@@ -17228,7 +17228,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-19T180200.144-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-19T180200.144-500x375.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -17243,7 +17243,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T152137.290-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T152137.290-500x375.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -17258,7 +17258,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T154239.889-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T154239.889-500x375.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -17273,7 +17273,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T145813.843-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-18T145813.843-500x375.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -17333,7 +17333,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x500.png",
       "categories": "SATA SSD, PC Components, Storage"
     },
     {
@@ -17393,7 +17393,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-67-500x463.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-67-500x429.png",
       "categories": "AMD, PC Components, Processors"
     },
     {
@@ -17408,7 +17408,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/Liquid_Freezer_III_240_ARGB_White_Rainbow_G01-500x625.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/Liquid_Freezer_III_240_ARGB_White_Rainbow_G01-500x500.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
@@ -17423,7 +17423,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x500.png",
       "categories": "PC Components, SATA SSD, Storage"
     },
     {
@@ -17439,7 +17439,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebasdasdg-preview-2024-03-30T142640.493.png",
-      "categories": "Used Laptops, Laptops"
+      "categories": "Used Laptops, Business Laptops, Laptops"
     },
     {
       "id": 20779,
@@ -17453,7 +17453,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-24T172522.467-500x433.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-24T172522.467-500x375.png",
       "categories": "Graphics Cards, PC Components"
     },
     {
@@ -17858,7 +17858,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-10T160452.408-500x381.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-10T160452.408-500x291.png",
       "categories": "Capture Cards, Gaming Peripherals"
     },
     {
@@ -18158,7 +18158,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x600.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1777-20210309105823-ef4c6b_4512a1ee6e7148938c83fc9684a88597_mv2-500x500.png",
       "categories": "PC Components, SATA SSD, Storage"
     },
     {
