@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T16:26:39.544Z",
+  "scraped_at": "2026-12-14T16:28:46.361Z",
   "counts": {
     "products": 1332,
     "qty_known": 528,
@@ -9938,7 +9938,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-67940-1-500x500.jpeg",
+      "image": "",
       "categories": "Printers, Printers &amp; Supplies"
     },
     {
@@ -9953,7 +9953,7 @@
       "qty_known": false,
       "status": "backorder",
       "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-67936-1-500x500.jpeg",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-67936-1-nobg-500x500.png",
       "categories": "Printers, Printers &amp; Supplies"
     },
     {
