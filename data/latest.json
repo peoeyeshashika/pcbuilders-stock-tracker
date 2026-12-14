@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T14:14:31.652Z",
+  "scraped_at": "2026-12-14T14:16:37.201Z",
   "counts": {
-    "products": 1158,
+    "products": 1162,
     "qty_known": 528,
     "qty_hidden": 41,
-    "backorder": 589,
+    "backorder": 593,
     "out_of_stock": 0,
     "sum_qty": 1228,
     "total_value": 33856940
@@ -6059,7 +6059,7 @@
     {
       "id": 41683,
       "name": "MSI Pro MP165 E6 Portable Ultra-Slim Buisness Monitor",
-      "sku": "MON-NEW-MSI-PRO-MP165-E6-PORTABLE-ULTRA-SLIM-BUI",
+      "sku": "0002967",
       "permalink": "https://pcbuilders.lk/msi-pro-mp165/",
       "price_lkr": 41500,
       "is_in_stock": true,
@@ -8547,6 +8547,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 67516,
+      "name": "MSI MAG 341CQP 34 Inch QD-OLED X28 UWQHD (3440 x 1440) 280Hz 0.03ms Adaptive-Sync Curved Gaming Monitor (3 YEARS WARRANTY)",
+      "sku": "0003517",
+      "permalink": "https://pcbuilders.lk/msi-mag-341cqp-34-inch-qd-oled-x28-uwqhd-3440-x-1440-280hz-0-03ms-adaptive-sync/",
+      "price_lkr": 416000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003517-1.jpg",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 67480,
       "name": "WD BLUE SN5100 500GB PCIE 4.0 NVME M.2 SSD (5 YEARS WARRANTY)",
       "sku": "0003419",
@@ -8979,6 +8994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/gt207-black-office-wired-keyboard-wrist-rest-500x625.png",
+      "categories": "Keyboards"
+    },
+    {
+      "id": 67030,
+      "name": "R8 keyboard – GT200 Keyboard (6 months warranty)",
+      "sku": "KB-NEW-R8-KEYBOARD-GT200-KEYBOARD",
+      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gt200-keyboard/",
+      "price_lkr": 2200,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/r8-gt200-full-size-wired-office-keyboard-with-wrist-rest-1-500x625.png",
       "categories": "Keyboards"
     },
     {
@@ -12957,6 +12987,21 @@
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
+      "id": 48421,
+      "name": "MSI MAG 276CF E20 27” inch FHD 200Hz 0.5ms AMD FreeSync Premium Curved Gaming Monitor (3 YEARS WARRATY)",
+      "sku": "0003169",
+      "permalink": "https://pcbuilders.lk/msi-mag-276cf/",
+      "price_lkr": 63000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T143736.616.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 48415,
       "name": "MSI MAG 275UPD E14 27 Inch UHD (3840 x 2160) 144Hz 288Hz Adaptive Sync IPS Dual Mode Gaming Monitor (3 Years Warranty)",
       "sku": "MON-NEW-MSI-MAG-275UPD-E14-27-INCH-UHD-3840-X-21",
@@ -12969,6 +13014,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T142759.755.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 48396,
+      "name": "MSI MAG 321UPX 32 INCH QD-OLED UHD (3840X2160) 240HZ 0.03MS ADAPTIVE-SYNC COMPATIBLE FRAMELESS GAMING MONITOR (3 YEARS WARRANTY)",
+      "sku": "0002070",
+      "permalink": "https://pcbuilders.lk/msi-mag-321upx/",
+      "price_lkr": 448500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T132945.857.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -13814,9 +13874,9 @@
     {
       "id": 41833,
       "name": "MSI MAG 274QPF X30MV 27” inch WQHD (2560 x 1440) Rapid VA with Mini-LED 300Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-MAG-274QPF-X30MV-27-INCH-WQHD-2560-X",
+      "sku": "0002971",
       "permalink": "https://pcbuilders.lk/msi-mag-274qpf-2/",
-      "price_lkr": 170500,
+      "price_lkr": 140500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16484,9 +16544,9 @@
     {
       "id": 20148,
       "name": "MSI OPTIX MAG401QR 40″ UWQHD (3440 X 1440) IPS 155HZ MONITOR (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-OPTIX-MAG401QR-40-UWQHD-3440-X-1440-",
+      "sku": "0002035",
       "permalink": "https://pcbuilders.lk/msi-optix-mag401qr/",
-      "price_lkr": 193500,
+      "price_lkr": 190000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
@@ -16499,9 +16559,9 @@
     {
       "id": 20097,
       "name": "MSI MODERN MD272QXP 27” INCH 100HZ WQHD (2560 X 1440) MONITOR (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-MSI-MODERN-MD272QXP-27-INCH-100HZ-WQHD-2",
+      "sku": "0002036",
       "permalink": "https://pcbuilders.lk/msi-modern-md272qxp/",
-      "price_lkr": 96500,
+      "price_lkr": 93500,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
