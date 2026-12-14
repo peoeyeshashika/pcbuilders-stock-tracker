@@ -1,14 +1,14 @@
 {
   "date": "2026-12-14",
-  "scraped_at": "2026-12-14T03:36:30.439Z",
+  "scraped_at": "2026-12-14T03:38:24.728Z",
   "counts": {
     "products": 1129,
-    "qty_known": 530,
+    "qty_known": 529,
     "qty_hidden": 41,
-    "backorder": 558,
+    "backorder": 559,
     "out_of_stock": 0,
-    "sum_qty": 1232,
-    "total_value": 34131940
+    "sum_qty": 1231,
+    "total_value": 34109940
   },
   "products": [
     {
@@ -7932,21 +7932,6 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
-      "id": 20773,
-      "name": "AMD RYZEN 5 3600 PROCESSOR (USED ITEM)",
-      "sku": "CPU-USED-AMD-RYZEN-5-3600",
-      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-3600/",
-      "price_lkr": 22000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/1768-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
       "id": 20596,
       "name": "SEAGATE BARRACUDA 1TB ST1000DM010 (3 YEARS WARRANTY)",
       "sku": "GEN-NEW-SEAGATE-BARRACUDA-1TB-ST1000DM010",
@@ -9009,6 +8994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-12T105040.482.png",
+      "categories": "Racing Cockpits and Stands"
+    },
+    {
+      "id": 65503,
+      "name": "PXN A10 Foldable Racing Wheel Stand",
+      "sku": "ACC-NEW-PXN-A10-FOLDABLE-RACING-WHEEL-STAND",
+      "permalink": "https://pcbuilders.lk/pxn-acc-new-pxn-a10-foldable-racing-wheel-stand/",
+      "price_lkr": 25500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-12T103302.127.png",
       "categories": "Racing Cockpits and Stands"
     },
     {
