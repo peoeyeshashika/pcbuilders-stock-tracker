@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T09:47:33.208Z",
+    "generated_at": "2026-12-15T09:49:30.073Z",
     "decreases": [
       {
         "id": 48600,
@@ -5163,6 +5163,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png"
       },
       {
+        "id": 41107,
+        "name": "FANTECH P31 HERO BRAND NEW GAMING WIRED KEYBOARD, MOUSE & PAD COMBO (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-P31-HERO-BRAND-NEW-GAMING-WIRED-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 6500,
+        "value": 6500,
+        "permalink": "https://pcbuilders.lk/fantech-p31/",
+        "categories": "Combo Kits, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/FjjCSEphapDk06ON8UL53C2txwelYFflpgbo5K44-500x500.png"
+      },
+      {
         "id": 35521,
         "name": "UGREEN Type-C To USB 3.0 Adapter – 50283 (1 YEAR WARRANTY)",
         "sku": "GEN-NEW-UGREEN-TYPE-C-TO-USB-3-0-ADAPTER&#8212;50283",
@@ -5204,14 +5217,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 0,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 0,
-      "decrease_value": 481650,
+      "decrease_value": 488150,
       "increase_value": 0,
-      "net_units": -15,
-      "net_value": -481650
+      "net_units": -16,
+      "net_value": -488150
     }
   }
 ]
