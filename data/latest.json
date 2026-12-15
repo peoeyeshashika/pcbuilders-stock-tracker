@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T11:57:30.689Z",
+  "scraped_at": "2026-12-15T11:59:27.729Z",
   "counts": {
-    "products": 1328,
-    "qty_known": 528,
+    "products": 1329,
+    "qty_known": 529,
     "qty_hidden": 41,
     "backorder": 759,
     "out_of_stock": 0,
-    "sum_qty": 1235,
-    "total_value": 34298390
+    "sum_qty": 1236,
+    "total_value": 34310390
   },
   "products": [
     {
@@ -7255,6 +7255,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/k1.png",
       "categories": "Gaming Peripherals, Keyboards"
+    },
+    {
+      "id": 28671,
+      "name": "B150M MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-B150M",
+      "permalink": "https://pcbuilders.lk/used-b150m-mb-used-intel-asus-b150m-c-micro-atx-intel/",
+      "price_lkr": 12000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-2025-02-25T115740.926-500x375.png",
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 28375,
