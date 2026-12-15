@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T09:53:35.189Z",
+  "scraped_at": "2026-12-15T09:55:37.839Z",
   "counts": {
     "products": 1322,
     "qty_known": 522,
@@ -314,7 +314,7 @@
     {
       "id": 67003,
       "name": "R8 GWK2000 RGB 4 IN 1 GAMING COMBO (6 months warranty)",
-      "sku": "KB-NEW-R8-GW102-COPY",
+      "sku": "GEN-NEW-R8-GWK2000-RGB-4-IN-1-GAMING-COMBO",
       "permalink": "https://pcbuilders.lk/r8-kb-new-r8-gw102-copy/",
       "price_lkr": 7000,
       "is_in_stock": true,
