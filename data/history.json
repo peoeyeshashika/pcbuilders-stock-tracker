@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T08:58:31.629Z",
+    "generated_at": "2026-12-15T08:59:54.671Z",
     "decreases": [
       {
         "id": 48600,
@@ -5085,6 +5085,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png"
       },
       {
+        "id": 66275,
+        "name": "NB-A5C ERGONOMIC DUAL DESK 17″-32″ MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-A5C-ERGONOMIC-DUAL-DESK-17-32-MONITOR-ARM",
+        "from": 10,
+        "to": 8,
+        "delta": -2,
+        "price_lkr": 19500,
+        "value": 39000,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
+      },
+      {
         "id": 23023,
         "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (USED ITEM)",
         "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR4-320",
@@ -5122,19 +5135,6 @@
         "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
         "categories": "PC Components, Power Supplies",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png"
-      },
-      {
-        "id": 66275,
-        "name": "NB-A5C ERGONOMIC DUAL DESK 17″-32″ MONITOR ARM (1 YEARS WARRANTY)",
-        "sku": "MON-NEW-NB-A5C-ERGONOMIC-DUAL-DESK-17-32-MONITOR-ARM",
-        "from": 10,
-        "to": 9,
-        "delta": -1,
-        "price_lkr": 19500,
-        "value": 19500,
-        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
-        "categories": "Monitor Arms",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
       },
       {
         "id": 47954,
@@ -5193,12 +5193,12 @@
     "totals": {
       "decrease_items": 12,
       "increase_items": 0,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 0,
-      "decrease_value": 413650,
+      "decrease_value": 433150,
       "increase_value": 0,
-      "net_units": -12,
-      "net_value": -413650
+      "net_units": -13,
+      "net_value": -433150
     }
   }
 ]
