@@ -6974,5 +6974,53 @@
     "permalink": "https://pcbuilders.lk/fantech-p31/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/FjjCSEphapDk06ON8UL53C2txwelYFflpgbo5K44-500x500.png",
     "categories": "Combo Kits, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-15T09:59:30.194Z",
+    "date": "2026-12-15",
+    "direction": "increase",
+    "id": 67003,
+    "name": "R8 GWK2000 RGB 4 IN 1 GAMING COMBO (6 months warranty)",
+    "sku": "GEN-NEW-R8-GWK2000-RGB-4-IN-1-GAMING-COMBO",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 7700,
+    "value": 7700,
+    "permalink": "https://pcbuilders.lk/r8-gen-new-r8-gwk2000-rgb-4-in-1-gaming-combo/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/47dabf86-150a-4758-a200-e3003d9d29f8-640-500x500.png",
+    "categories": "Combo Kits"
+  },
+  {
+    "at": "2026-12-15T09:59:30.194Z",
+    "date": "2026-12-15",
+    "direction": "increase",
+    "id": 50263,
+    "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
+    "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
+    "from": 4,
+    "to": 5,
+    "delta": 1,
+    "price_lkr": 28000,
+    "value": 28000,
+    "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
+    "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-15T09:59:30.194Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 48427,
+    "name": "MSI Pro MP243L E14 24.5″ Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-MSI-PRO-MP243L-E14-24-5-INCH-144HZ-1MS-F",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 35000,
+    "value": 35000,
+    "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
