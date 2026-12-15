@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T10:03:27.551Z",
+  "scraped_at": "2026-12-15T10:05:29.266Z",
   "counts": {
     "products": 1322,
-    "qty_known": 522,
+    "qty_known": 525,
     "qty_hidden": 41,
-    "backorder": 759,
+    "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1226,
-    "total_value": 33641490
+    "sum_qty": 1233,
+    "total_value": 33958990
   },
   "products": [
     {
@@ -3087,6 +3087,21 @@
       "categories": "UPS, PC Components"
     },
     {
+      "id": 61545,
+      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
+      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
+      "price_lkr": 29500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
+      "categories": "Steering Wheels, SIM RACING"
+    },
+    {
       "id": 61231,
       "name": "MEETION CAM601 1080P Full HD Auto-Focus Webcam (1 YEAR WARRANTY)",
       "sku": "CAM-NEW-MEETION-CAM601-1080P-WEBCAM",
@@ -4285,6 +4300,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-63.png",
       "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53887,
+      "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+      "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+      "price_lkr": 43500,
+      "is_in_stock": true,
+      "stock_text": "4 in stock",
+      "qty": 4,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 53808,
@@ -5965,6 +5995,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T155611.810.png",
       "categories": "Case Fans, PC Components"
+    },
+    {
+      "id": 42276,
+      "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
+      "price_lkr": 57000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 42265,
@@ -12387,21 +12432,6 @@
       "categories": "Steering Wheels, SIM RACING"
     },
     {
-      "id": 61545,
-      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
-      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
-      "price_lkr": 29500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
-      "categories": "Steering Wheels, SIM RACING"
-    },
-    {
       "id": 61234,
       "name": "MEETION BK200 Smart Dual RGB Ambient Lighting Towers (1 YEAR WARRANTY)",
       "sku": "ACC-NEW-MEETION-BK200-SMART-DUAL-RGB-LIGHT-TOWERS",
@@ -14352,21 +14382,6 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
-      "id": 53887,
-      "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
-      "sku": "CPU-NEW-AMD-RYZEN-5-5600",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
-      "price_lkr": 43500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
       "id": 53820,
       "name": "Chuwi Lark Box X i3 12th gen NUC Systems (2 YEARS WARRANTY)",
       "sku": "GEN-NEW-CHUWI-LARK-BOX-X-I3-12TH-GEN-NUC-SYSTEMS",
@@ -16000,21 +16015,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/FfElXzm6f6fjrRci668bT7DLk1eacaNxz6niyipJ-500x500.webp",
       "categories": "GPU Holders &amp; Mounts, PC Components"
-    },
-    {
-      "id": 42276,
-      "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
-      "price_lkr": 57000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 42257,
