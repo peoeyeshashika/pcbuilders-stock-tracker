@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T08:33:12.347Z",
+    "generated_at": "2026-12-15T08:35:15.929Z",
     "decreases": [
       {
         "id": 48600,
@@ -5111,6 +5111,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
       },
       {
+        "id": 35521,
+        "name": "UGREEN Type-C To USB 3.0 Adapter – 50283 (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-UGREEN-TYPE-C-TO-USB-3-0-ADAPTER&#8212;50283",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 2200,
+        "value": 2200,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-type-c-to-usb-3-0-adapter-50283/",
+        "categories": "Converters, Networking &amp; Connectivity",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-39-1.png"
+      },
+      {
         "id": 19467,
         "name": "FANTECH G13 RHASTA II GAMING RGB MOUSE",
         "sku": "MOU-NEW-FANTECH-G13-RHASTA-II-GAMING-RGB",
@@ -5139,14 +5152,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 343650,
+      "decrease_value": 345850,
       "increase_value": 0,
-      "net_units": -8,
-      "net_value": -343650
+      "net_units": -9,
+      "net_value": -345850
     }
   }
 ]
