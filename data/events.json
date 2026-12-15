@@ -6734,5 +6734,53 @@
     "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-15T04:29:05.868Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 48600,
+    "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+    "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 96000,
+    "value": 96000,
+    "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png",
+    "categories": "Desktop RAM, Memory, PC Components"
+  },
+  {
+    "at": "2026-12-15T04:29:05.868Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 34909,
+    "name": "ASUS B650M-AYW WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASUS-B650M-AYW-WIFI",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 57500,
+    "value": 57500,
+    "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png",
+    "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-15T04:29:05.868Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 18883,
+    "name": "AMD RYZEN 5 7600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-7600X",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 65500,
+    "value": 65500,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7600x/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
