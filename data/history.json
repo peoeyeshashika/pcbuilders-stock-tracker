@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T06:12:46.348Z",
+    "generated_at": "2026-12-15T06:14:50.786Z",
     "decreases": [
       {
         "id": 48600,
@@ -5096,18 +5096,31 @@
         "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
+      },
+      {
+        "id": 66275,
+        "name": "NB-A5C ERGONOMIC DUAL DESK 17″-32″ MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-A5C-ERGONOMIC-DUAL-DESK-17-32-MONITOR-ARM",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 19500,
+        "value": 19500,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 322000,
+      "decrease_value": 341500,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -322000
+      "net_units": -6,
+      "net_value": -341500
     }
   }
 ]
