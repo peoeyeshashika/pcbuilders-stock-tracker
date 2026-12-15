@@ -7070,5 +7070,21 @@
     "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
     "categories": "Desktop RAM, Memory, PC Components"
+  },
+  {
+    "at": "2026-12-15T12:05:33.152Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 43919,
+    "name": "256GB NVME (USED ITEM)",
+    "sku": "SSD-USED-256GB-NVME",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 12500,
+    "value": 12500,
+    "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x375.png",
+    "categories": "NVMe SSD, PC Components, Storage"
   }
 ]

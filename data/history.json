@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T12:03:30.283Z",
+    "generated_at": "2026-12-15T12:05:33.219Z",
     "decreases": [
       {
         "id": 48600,
@@ -5150,6 +5150,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png"
       },
       {
+        "id": 43919,
+        "name": "256GB NVME (USED ITEM)",
+        "sku": "SSD-USED-256GB-NVME",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x375.png"
+      },
+      {
         "id": 47954,
         "name": "LOVINGCOOL LC AP400 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-AP-400-BLACK",
@@ -5217,14 +5230,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 0,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 0,
-      "decrease_value": 457250,
+      "decrease_value": 469750,
       "increase_value": 0,
-      "net_units": -15,
-      "net_value": -457250
+      "net_units": -16,
+      "net_value": -469750
     }
   }
 ]
