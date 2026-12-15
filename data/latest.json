@@ -1,11 +1,11 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T06:38:43.331Z",
+  "scraped_at": "2026-12-15T06:42:02.131Z",
   "counts": {
-    "products": 1328,
+    "products": 1327,
     "qty_known": 525,
     "qty_hidden": 41,
-    "backorder": 762,
+    "backorder": 761,
     "out_of_stock": 0,
     "sum_qty": 1219,
     "total_value": 33116840
@@ -489,7 +489,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-5-1-500x435.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66809,
@@ -504,7 +504,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-4-1-500x465.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66806,
@@ -519,7 +519,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-15.46.39-500x496.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66801,
@@ -534,7 +534,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/msz-street-series-die-cast-car-bmw-z4-m40i-blue-1-30-18792649-500x500.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66798,
@@ -549,7 +549,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71IbeBhdAIL._SL1500_-500x500.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66795,
@@ -564,7 +564,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/imgi_10_b0e0bd9d-2fb5-4cf8-980c-eb8aa0e8c08b-500x500.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66792,
@@ -579,7 +579,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/814cQp14mSL._AC_SX522_-500x500.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66789,
@@ -594,7 +594,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/IMG_0804-scaled-500x667.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66782,
@@ -609,7 +609,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-3-1-500x419.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66777,
@@ -624,7 +624,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/250d9b0181cd5353617b409ed02bfcab-500x500.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66772,
@@ -639,7 +639,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-1-1-500x496.png",
-      "categories": "Action Figures"
+      "categories": "Model Cars"
     },
     {
       "id": 66665,
@@ -8334,7 +8334,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-06-21T161610.409.png",
-      "categories": "Gaming &amp; Desk Setup, GPU Holders &amp; Mounts"
+      "categories": "GPU Holders &amp; Mounts, PC Components"
     },
     {
       "id": 19585,
@@ -16059,7 +16059,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/FfElXzm6f6fjrRci668bT7DLk1eacaNxz6niyipJ-500x500.webp",
-      "categories": "Gaming &amp; Desk Setup, GPU Holders &amp; Mounts"
+      "categories": "GPU Holders &amp; Mounts, PC Components"
     },
     {
       "id": 42276,
@@ -18012,21 +18012,6 @@
       "categories": "PC Cases, PC Components"
     },
     {
-      "id": 28963,
-      "name": "GAMDIAS BOREAS E1-210 LITE CPU AIR COOLER",
-      "sku": "0002561",
-      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-boreas-e1-210-lite/",
-      "price_lkr": 5000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/image-removebg-preview-2025-03-05T124509.552.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
       "id": 28773,
       "name": "ASUS VIVOBOOK 15 X1504VAP-NJ3850W – 14TH GEN CORE 3, 8GB RAM, 512GB SSD, COOL SILVER (2 YEARS WARRANTY)",
       "sku": "LAP-NEW-ASUS-VIVOBOOK-15-X1504VAP-NJ3850W&#8212;14TH",
@@ -18519,7 +18504,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-38-1-500x484.png",
-      "categories": "Gaming &amp; Desk Setup, GPU Holders &amp; Mounts"
+      "categories": "GPU Holders &amp; Mounts, PC Components"
     },
     {
       "id": 22584,
