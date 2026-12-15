@@ -1,16 +1,46 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T10:43:27.257Z",
+  "scraped_at": "2026-12-15T10:45:38.259Z",
   "counts": {
     "products": 1324,
-    "qty_known": 523,
+    "qty_known": 526,
     "qty_hidden": 41,
-    "backorder": 760,
+    "backorder": 757,
     "out_of_stock": 0,
-    "sum_qty": 1229,
-    "total_value": 33866890
+    "sum_qty": 1233,
+    "total_value": 34303390
   },
   "products": [
+    {
+      "id": 67462,
+      "name": "WD RED Plus 8TB Desktop/NAS Internal Hard Drive (3 YEARS WARRANTY)",
+      "sku": "0003476",
+      "permalink": "https://pcbuilders.lk/wd-red-plus-8tb-8tb-red/",
+      "price_lkr": 127000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003476-1-nobg.png",
+      "categories": "Hard Drives, PC Components, Storage"
+    },
+    {
+      "id": 67423,
+      "name": "WD My Passport 4TB Red Portable HDD (3 YEARS WARRANTY)",
+      "sku": "0003448",
+      "permalink": "https://pcbuilders.lk/wd-my-passport-4tb-4tb-red/",
+      "price_lkr": 62500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003531-1-nobg.png",
+      "categories": "External Storage, PC Components, Storage"
+    },
     {
       "id": 67348,
       "name": "CORSAIR VENGEANCE RGB RS LPX16GB DDR4 DRAM 3200MHZ MEMORY (USED ITEM)",
@@ -7347,6 +7377,21 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
+      "id": 26540,
+      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
+      "sku": "0002657",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
+      "price_lkr": 184500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 26408,
       "name": "FANTECH ATOM81 MK875V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
       "sku": "KB-NEW-FANTECH-ATOM81-MK875V2-MECHANICAL",
@@ -10692,21 +10737,6 @@
       "categories": "Hard Drives, PC Components, Storage"
     },
     {
-      "id": 67462,
-      "name": "WD RED Plus 8TB Desktop/NAS Internal Hard Drive (3 YEARS WARRANTY)",
-      "sku": "0003476",
-      "permalink": "https://pcbuilders.lk/wd-red-plus-8tb-8tb-red/",
-      "price_lkr": 127000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003476-1-nobg.png",
-      "categories": "Hard Drives, PC Components, Storage"
-    },
-    {
       "id": 67458,
       "name": "WD PURPLE 8TB Desktop/Surveillance Internal Hard Drive (3 YEARS WARRANTY)",
       "sku": "0003447",
@@ -10870,21 +10900,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003284-1-nobg.png",
       "categories": "Hard Drives, PC Components, Storage"
-    },
-    {
-      "id": 67423,
-      "name": "WD My Passport 4TB Red Portable HDD (3 YEARS WARRANTY)",
-      "sku": "0003448",
-      "permalink": "https://pcbuilders.lk/wd-my-passport-4tb-4tb-red/",
-      "price_lkr": 62500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003531-1-nobg.png",
-      "categories": "External Storage, PC Components, Storage"
     },
     {
       "id": 67419,
@@ -18145,21 +18160,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T104743.365.png",
       "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 26540,
-      "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
-      "sku": "0002657",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-9-285k-24-threads-24-cores/",
-      "price_lkr": 184500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-64.png",
-      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 26484,
