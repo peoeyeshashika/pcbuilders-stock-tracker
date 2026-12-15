@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T06:42:02.178Z",
+    "generated_at": "2026-12-15T06:42:53.621Z",
     "decreases": [
       {
         "id": 48600,
@@ -5109,18 +5109,31 @@
         "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
         "categories": "Monitor Arms",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
+      },
+      {
+        "id": 19467,
+        "name": "FANTECH G13 RHASTA II GAMING RGB MOUSE",
+        "sku": "MOU-NEW-FANTECH-G13-RHASTA-II-GAMING-RGB",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 2000,
+        "value": 2000,
+        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-g13-rhasta-ii-gaming-rgb/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-SDSDSD.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 341500,
+      "decrease_value": 343500,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -341500
+      "net_units": -7,
+      "net_value": -343500
     }
   }
 ]
