@@ -6782,5 +6782,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-7600x/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-15T06:00:55.235Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 50263,
+    "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
+    "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 28000,
+    "value": 28000,
+    "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
