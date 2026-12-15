@@ -6862,5 +6862,53 @@
     "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-type-c-to-usb-3-0-adapter-50283/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-39-1.png",
     "categories": "Converters, Networking &amp; Connectivity"
+  },
+  {
+    "at": "2026-12-15T08:51:27.203Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 47954,
+    "name": "LOVINGCOOL LC AP400 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-AP-400-BLACK",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 7300,
+    "value": 7300,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-ap-400-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-15T08:51:27.203Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 28030,
+    "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+    "sku": "0001897",
+    "from": 8,
+    "to": 7,
+    "delta": -1,
+    "price_lkr": 22500,
+    "value": 22500,
+    "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png",
+    "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-15T08:51:27.203Z",
+    "date": "2026-12-15",
+    "direction": "decrease",
+    "id": 23023,
+    "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (USED ITEM)",
+    "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR4-320",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 38000,
+    "value": 38000,
+    "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
+    "categories": "Desktop RAM, Memory, PC Components"
   }
 ]
