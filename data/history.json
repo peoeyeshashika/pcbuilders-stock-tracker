@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T10:09:30.626Z",
+    "generated_at": "2026-12-15T10:11:47.860Z",
     "decreases": [
       {
         "id": 48600,
@@ -5202,6 +5202,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-39-1.png"
       },
       {
+        "id": 48952,
+        "name": "ARGB Control Switch and RGB Fan Hub Splitter",
+        "sku": "GEN-NEW-ARGB-CONTROL-SWITCH-RGB-FAN-HUB-SPLITTER",
+        "from": 18,
+        "to": 17,
+        "delta": -1,
+        "price_lkr": 2100,
+        "value": 2100,
+        "permalink": "https://pcbuilders.lk/control/",
+        "categories": "ARGB Controllers, PC Components, PC Lighting",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T113911.255-500x441.png"
+      },
+      {
         "id": 19467,
         "name": "FANTECH G13 RHASTA II GAMING RGB MOUSE",
         "sku": "MOU-NEW-FANTECH-G13-RHASTA-II-GAMING-RGB",
@@ -5230,14 +5243,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 0,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 0,
-      "decrease_value": 495150,
+      "decrease_value": 497250,
       "increase_value": 0,
-      "net_units": -16,
-      "net_value": -495150
+      "net_units": -17,
+      "net_value": -497250
     }
   }
 ]

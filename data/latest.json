@@ -1,14 +1,14 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T10:09:30.580Z",
+  "scraped_at": "2026-12-15T10:11:47.825Z",
   "counts": {
-    "products": 1322,
-    "qty_known": 525,
+    "products": 1325,
+    "qty_known": 524,
     "qty_hidden": 41,
-    "backorder": 756,
+    "backorder": 760,
     "out_of_stock": 0,
-    "sum_qty": 1233,
-    "total_value": 33958990
+    "sum_qty": 1230,
+    "total_value": 33870390
   },
   "products": [
     {
@@ -3087,21 +3087,6 @@
       "categories": "UPS, PC Components"
     },
     {
-      "id": 61545,
-      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
-      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
-      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
-      "price_lkr": 29500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
-      "categories": "Steering Wheels, SIM RACING"
-    },
-    {
       "id": 61231,
       "name": "MEETION CAM601 1080P Full HD Auto-Focus Webcam (1 YEAR WARRANTY)",
       "sku": "CAM-NEW-MEETION-CAM601-1080P-WEBCAM",
@@ -4983,8 +4968,8 @@
       "permalink": "https://pcbuilders.lk/control/",
       "price_lkr": 2100,
       "is_in_stock": true,
-      "stock_text": "18 in stock",
-      "qty": 18,
+      "stock_text": "17 in stock",
+      "qty": 17,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6003,8 +5988,8 @@
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
       "price_lkr": 57000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6944,7 +6929,7 @@
     {
       "id": 33457,
       "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
-      "sku": "GPU-NEW-MSI-RTX-5060-TI-SHADOW-2X-OC-8GB",
+      "sku": "0002842",
       "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb/",
       "price_lkr": 223000,
       "is_in_stock": true,
@@ -12432,6 +12417,21 @@
       "categories": "Steering Wheels, SIM RACING"
     },
     {
+      "id": 61545,
+      "name": "PXN V3 Pro Black Racing Steering Wheel (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-PXN-V3-PRO-BLACK-RACING-STEERING-WHEEL",
+      "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v3-pro-black-racing-steering-wheel-black/",
+      "price_lkr": 29500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-11-21T140001.482.png",
+      "categories": "Steering Wheels, SIM RACING"
+    },
+    {
       "id": 61234,
       "name": "MEETION BK200 Smart Dual RGB Ambient Lighting Towers (1 YEAR WARRANTY)",
       "sku": "ACC-NEW-MEETION-BK200-SMART-DUAL-RGB-LIGHT-TOWERS",
@@ -15078,7 +15078,7 @@
       "permalink": "https://pcbuilders.lk/msi-mon-new-msi-pro-mp273-e14a-27-inch-144hz-1ms-fhd/",
       "price_lkr": 47500,
       "is_in_stock": true,
-      "stock_text": "",
+      "stock_text": "Available on backorder",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
@@ -17142,6 +17142,36 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 34831,
+      "name": "MSI GEFORCE RTX 5070 VENTUS OC 2X 12GB GDDR7X GRAPHIC CARD (3 YEARS WARRANTY)",
+      "sku": "0002627",
+      "permalink": "https://pcbuilders.lk/msi-rtx-5070-12gb/",
+      "price_lkr": 454000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T131753.208.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 34826,
+      "name": "MSI GEFORCE RTX 5060 TI VENTUS 2X OC PLUS 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "sku": "0002843",
+      "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb-2/",
+      "price_lkr": 286500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T130615.008.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
       "id": 34439,
       "name": "BASEUS I-WOK 3 SERIES ASYMMETRIC LIGHT SOURCE MAGNETIC SCREEN HANGING LIGHT CLUSTER BLACK (6 MONTHS WARRANTY)",
       "sku": "GEN-NEW-BASEUS-I-WOK-3-SERIES-ASYMMETRIC-LIGHT-S",
@@ -17860,6 +17890,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-45.png",
       "categories": "Headsets, Gaming Peripherals"
+    },
+    {
+      "id": 31128,
+      "name": "MSI KATANA 15 B13VFK 2413XLK LAPTOP | INTEL I7-13620H | RTX4060, 8GB GDDR6 | 16GB DDR5 | 1TB GEN4 NVME SSD | 15.6″ FHD (1920X1080), 144HZ, IPS-LEVEL THIN BEZEL DISPLAY (2 YEARS WARRANTY)",
+      "sku": "0002595",
+      "permalink": "https://pcbuilders.lk/msi-katana-15-8gb/",
+      "price_lkr": 420000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/7966.gif",
+      "categories": "New Laptops, Laptops"
     },
     {
       "id": 30693,
@@ -19845,5 +19890,5 @@
   "baseline": false,
   "previous_date": "2026-12-15 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 2
 }
