@@ -5030,7 +5030,7 @@
   {
     "date": "2026-12-15",
     "compared_to": "2026-12-15 open",
-    "generated_at": "2026-12-15T11:47:30.476Z",
+    "generated_at": "2026-12-15T11:49:28.509Z",
     "decreases": [
       {
         "id": 48600,
@@ -5202,19 +5202,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-08T113911.255-500x441.png"
       },
       {
-        "id": 19467,
-        "name": "FANTECH G13 RHASTA II GAMING RGB MOUSE",
-        "sku": "MOU-NEW-FANTECH-G13-RHASTA-II-GAMING-RGB",
-        "from": 3,
-        "to": 2,
-        "delta": -1,
-        "price_lkr": 2000,
-        "value": 2000,
-        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-g13-rhasta-ii-gaming-rgb/",
-        "categories": "Gaming Peripherals, Mouse",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-SDSDSD.png"
-      },
-      {
         "id": 27930,
         "name": "C MOS BATTERY – COMPUTER",
         "sku": "ACC-NEW-C-MOS-BATTERY&#8212;COMPUTER",
@@ -5230,14 +5217,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 14,
       "increase_items": 0,
-      "decrease_units": 16,
+      "decrease_units": 15,
       "increase_units": 0,
-      "decrease_value": 459250,
+      "decrease_value": 457250,
       "increase_value": 0,
-      "net_units": -16,
-      "net_value": -459250
+      "net_units": -15,
+      "net_value": -457250
     }
   }
 ]
