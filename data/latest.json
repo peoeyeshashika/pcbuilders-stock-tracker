@@ -1,11 +1,11 @@
 {
   "date": "2026-12-15",
-  "scraped_at": "2026-12-15T05:34:47.579Z",
+  "scraped_at": "2026-12-15T05:36:52.080Z",
   "counts": {
-    "products": 1331,
+    "products": 1330,
     "qty_known": 527,
     "qty_hidden": 41,
-    "backorder": 763,
+    "backorder": 762,
     "out_of_stock": 0,
     "sum_qty": 1223,
     "total_value": 33548340
@@ -11620,21 +11620,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-24T121218.074.png",
       "categories": "Gaming Chairs"
-    },
-    {
-      "id": 64709,
-      "name": "LIAN LI O11 VISION COMPACT BALCK (1 YEARS WARRANTY)",
-      "sku": "CASE-NEW-LIAN-LI-O11-VISION-COMPACT-BALCK",
-      "permalink": "https://pcbuilders.lk/lian-case-new-lian-li-o11-vision-compact-balck/",
-      "price_lkr": 45000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-22T141526.220.png",
-      "categories": "PC Cases"
     },
     {
       "id": 64546,
