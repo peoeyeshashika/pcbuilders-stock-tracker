@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T08:23:54.830Z",
+  "scraped_at": "2026-12-16T08:26:03.361Z",
   "counts": {
     "products": 1328,
     "qty_known": 528,
@@ -3189,7 +3189,7 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp4040-meetion-official.png",
-      "categories": "Gaming Peripherals"
+      "categories": "Laptop Coolers"
     },
     {
       "id": 61208,
@@ -12630,7 +12630,7 @@
       "id": 61218,
       "name": "MEETION CP5050 Flagship RGB Turbo Laptop Cooling Pad (1 YEAR WARRANTY)",
       "sku": "COOL-NEW-MEETION-CP5050-RGB-FLAGSHIP-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/meetion-cp5050-flagship-rgb-turbo-laptop-cooling-pad-1-year-warranty/",
+      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp5050-rgb-flagship-cooling-pad/",
       "price_lkr": 7000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
@@ -12639,7 +12639,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
-      "categories": "Gaming Peripherals"
+      "categories": "Laptop Coolers"
     },
     {
       "id": 61215,
