@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T08:21:56.517Z",
+  "scraped_at": "2026-12-16T08:23:54.830Z",
   "counts": {
     "products": 1328,
-    "qty_known": 527,
+    "qty_known": 528,
     "qty_hidden": 42,
-    "backorder": 759,
+    "backorder": 758,
     "out_of_stock": 0,
-    "sum_qty": 1228,
-    "total_value": 33523190
+    "sum_qty": 1229,
+    "total_value": 33529690
   },
   "products": [
     {
@@ -3175,6 +3175,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x500.png",
       "categories": "Gaming Peripherals, Webcams"
+    },
+    {
+      "id": 61216,
+      "name": "MEETION CP4040 RGB Rapid Cooling Laptop Stand (1 YEAR WARRANTY)",
+      "sku": "COOL-NEW-MEETION-CP4040-RGB-COOLING-PAD",
+      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp4040-rgb-cooling-pad/",
+      "price_lkr": 6500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp4040-meetion-official.png",
+      "categories": "Gaming Peripherals"
     },
     {
       "id": 61208,
@@ -12624,21 +12639,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
-      "categories": "Gaming Peripherals"
-    },
-    {
-      "id": 61216,
-      "name": "MEETION CP4040 RGB Rapid Cooling Laptop Stand (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-MEETION-CP4040-RGB-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/meetion-cp4040-rgb-rapid-cooling-laptop-stand-1-year-warranty/",
-      "price_lkr": 6500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp4040-meetion-official.png",
       "categories": "Gaming Peripherals"
     },
     {
