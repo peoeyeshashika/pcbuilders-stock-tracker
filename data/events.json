@@ -7118,5 +7118,21 @@
     "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-08-14T125908.827.png",
     "categories": "Graphics Cards, PC Components"
+  },
+  {
+    "at": "2026-12-16T05:59:44.415Z",
+    "date": "2026-12-16",
+    "direction": "decrease",
+    "id": 38653,
+    "name": "Gigabyte B760M GAMING PLUS WIFI DDR4 Motherboard (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-GIGABYTE-B760M-GAMING-PLUS-WIFI-DDR4",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 57000,
+    "value": 57000,
+    "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png",
+    "categories": "Motherboards, PC Components"
   }
 ]
