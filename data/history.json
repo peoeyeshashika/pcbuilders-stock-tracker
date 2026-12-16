@@ -5243,21 +5243,8 @@
   {
     "date": "2026-12-16",
     "compared_to": "2026-12-16 open",
-    "generated_at": "2026-12-16T07:51:52.564Z",
+    "generated_at": "2026-12-16T07:53:47.173Z",
     "decreases": [
-      {
-        "id": 53797,
-        "name": "Chuwi CoreBook AIR Ultra 5 226V LAPTOP (2 YEARS WARRANTY)",
-        "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-ULTRA-5-226V-LAPTOP",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 259000,
-        "value": 259000,
-        "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-ultra-5-226v-laptop/",
-        "categories": "New Laptops, Laptops",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T115939.440.png"
-      },
       {
         "id": 33457,
         "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
@@ -5313,14 +5300,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 526700,
+      "decrease_value": 267700,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -526700
+      "net_units": -4,
+      "net_value": -267700
     }
   }
 ]
