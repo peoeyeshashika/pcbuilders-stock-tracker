@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T08:26:03.361Z",
+  "scraped_at": "2026-12-16T08:27:53.116Z",
   "counts": {
     "products": 1328,
-    "qty_known": 528,
+    "qty_known": 530,
     "qty_hidden": 42,
-    "backorder": 758,
+    "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1229,
-    "total_value": 33529690
+    "sum_qty": 1231,
+    "total_value": 33540190
   },
   "products": [
     {
@@ -3177,6 +3177,21 @@
       "categories": "Gaming Peripherals, Webcams"
     },
     {
+      "id": 61218,
+      "name": "MEETION CP5050 Flagship RGB Turbo Laptop Cooling Pad (1 YEAR WARRANTY)",
+      "sku": "COOL-NEW-MEETION-CP5050-RGB-FLAGSHIP-COOLING-PAD",
+      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp5050-rgb-flagship-cooling-pad/",
+      "price_lkr": 7000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
+      "categories": "Laptop Coolers"
+    },
+    {
       "id": 61216,
       "name": "MEETION CP4040 RGB Rapid Cooling Laptop Stand (1 YEAR WARRANTY)",
       "sku": "COOL-NEW-MEETION-CP4040-RGB-COOLING-PAD",
@@ -3189,6 +3204,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp4040-meetion-official.png",
+      "categories": "Laptop Coolers"
+    },
+    {
+      "id": 61214,
+      "name": "MEETION CP2020 RGB Dual-Fan Laptop Cooling Pad (1 YEAR WARRANTY)",
+      "sku": "COOL-NEW-MEETION-CP2020-RGB-COOLING-PAD",
+      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp2020-rgb-cooling-pad/",
+      "price_lkr": 3500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp2020-meetion-official.png",
       "categories": "Laptop Coolers"
     },
     {
@@ -12627,21 +12657,6 @@
       "categories": "Gaming Peripherals, Mouse Mats"
     },
     {
-      "id": 61218,
-      "name": "MEETION CP5050 Flagship RGB Turbo Laptop Cooling Pad (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-MEETION-CP5050-RGB-FLAGSHIP-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp5050-rgb-flagship-cooling-pad/",
-      "price_lkr": 7000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
-      "categories": "Laptop Coolers"
-    },
-    {
       "id": 61215,
       "name": "MEETION CP3030 RGB Multi-Fan Laptop Cooling Pad (1 YEAR WARRANTY)",
       "sku": "COOL-NEW-MEETION-CP3030-RGB-COOLING-PAD",
@@ -12654,21 +12669,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp3030-meetion-official.png",
-      "categories": "Gaming Peripherals"
-    },
-    {
-      "id": 61214,
-      "name": "MEETION CP2020 RGB Dual-Fan Laptop Cooling Pad (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-MEETION-CP2020-RGB-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/meetion-cp2020-rgb-dual-fan-laptop-cooling-pad-1-year-warranty/",
-      "price_lkr": 3500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/cp2020-meetion-official.png",
       "categories": "Gaming Peripherals"
     },
     {
