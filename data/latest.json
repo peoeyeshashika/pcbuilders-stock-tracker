@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T07:09:48.614Z",
+  "scraped_at": "2026-12-16T07:11:46.247Z",
   "counts": {
     "products": 1330,
-    "qty_known": 528,
+    "qty_known": 529,
     "qty_hidden": 42,
-    "backorder": 760,
+    "backorder": 759,
     "out_of_stock": 0,
-    "sum_qty": 1232,
-    "total_value": 34028890
+    "sum_qty": 1233,
+    "total_value": 34176890
   },
   "products": [
     {
@@ -1225,6 +1225,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T161634.673.png",
       "categories": "NUC Systems"
+    },
+    {
+      "id": 65807,
+      "name": "Chuwi Rzbook plus AMD Ryzen 5 3450U LAPTOP (2 YEARS WARRANTY)",
+      "sku": "CPU-NEW-CHUWI-RZBOOK-PLUS-AMD-RYZEN-5-3450U-LAPTOP",
+      "permalink": "https://pcbuilders.lk/chuwi-cpu-new-chuwi-rzbook-plus-amd-ryzen-5-3450u-laptop-256gb/",
+      "price_lkr": 148000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T160142.462.png",
+      "categories": "New Laptops"
     },
     {
       "id": 65792,
@@ -2941,7 +2956,7 @@
       "name": "AMD Ryzen 5 5600 Budget Gaming PC Build (RX 9050 8GB)",
       "sku": "GPU-NEW-AMD-RYZEN-5-5500-BUDGET-GAMING-PC-BUILD-RTX-3",
       "permalink": "https://pcbuilders.lk/amd-gpu-new-amd-ryzen-5-5500-budget-gaming-pc-build-rtx-3-6gb/",
-      "price_lkr": 314000,
+      "price_lkr": 360000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -2953,10 +2968,10 @@
     },
     {
       "id": 62195,
-      "name": "AMD Ryzen 5 3400G Budget Esports APU PC Build",
+      "name": "AMD Ryzen 5 5500GT Budget Esports APU PC Build (Radeon Graphics)",
       "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-BUDGET-ESPORTS-APU-PC-BUIL",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600gt-budget-esports-apu-pc-buil/",
-      "price_lkr": 179500,
+      "price_lkr": 202500,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -2968,10 +2983,10 @@
     },
     {
       "id": 62194,
-      "name": "Intel Core i9-14900K Flagship Gaming PC Build (RTX 5070 12GB)",
+      "name": "Intel Core i9-14900K Flagship Gaming PC Build (RTX 5070 Ti 16GB)",
       "sku": "GPU-NEW-INTEL-CORE-I7-14700K-FLAGSHIP-GAMING-PC-BUILD",
       "permalink": "https://pcbuilders.lk/intel-gpu-new-intel-core-i7-14700k-flagship-gaming-pc-build-12gb/",
-      "price_lkr": 906500,
+      "price_lkr": 1323000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -2986,7 +3001,7 @@
       "name": "Intel Core i9-14900K High-End Workstation PC Build (Intel UHD 770)",
       "sku": "CPU-NEW-INTEL-CORE-I7-14700-HIGH-END-WORKSTATION-PC-B",
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i7-14700-high-end-workstation-pc-b/",
-      "price_lkr": 566500,
+      "price_lkr": 615500,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -2998,10 +3013,10 @@
     },
     {
       "id": 62192,
-      "name": "Intel Core i5-14600K Mid-Range Gaming PC Build (RTX 5060 8GB)",
+      "name": "Intel Core i5-14400F Mid-Range Gaming PC Build (RTX 5060 Ti 8GB)",
       "sku": "GPU-NEW-INTEL-CORE-I5-14400F-MID-RANGE-GAMING-PC-BUIL",
       "permalink": "https://pcbuilders.lk/intel-gpu-new-intel-core-i5-14400f-mid-range-gaming-pc-buil-8gb/",
-      "price_lkr": 602000,
+      "price_lkr": 526000,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
@@ -3013,7 +3028,7 @@
     },
     {
       "id": 62191,
-      "name": "Intel Core i5-14600K Creator & Productivity PC Build (Intel UHD 770)",
+      "name": "AMD Ryzen 7 5700G 8-Core Creator & Productivity PC Build (Radeon Graphics)",
       "sku": "CPU-NEW-INTEL-CORE-I5-14400-CREATOR-PRODUCTIVITY-PC-B",
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400-creator-productivity-pc-b/",
       "price_lkr": 435000,
@@ -10495,21 +10510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67D1GAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
-      "id": 67628,
-      "name": "Lenovo 65W Slim Port AC Adapter – GX21G06610 (1 YEAR WARRANTY)",
-      "sku": "GX21G06610",
-      "permalink": "https://pcbuilders.lk/lenovo-gx21g06610/",
-      "price_lkr": 6160,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-gx21g06610-500x500.jpg",
-      "categories": "Cables &amp; Adapters, Chargers"
     },
     {
       "id": 67628,
