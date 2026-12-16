@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T06:35:43.092Z",
+  "scraped_at": "2026-12-16T06:37:36.691Z",
   "counts": {
-    "products": 1331,
-    "qty_known": 529,
+    "products": 1330,
+    "qty_known": 528,
     "qty_hidden": 42,
     "backorder": 760,
     "out_of_stock": 0,
-    "sum_qty": 1233,
-    "total_value": 34075890
+    "sum_qty": 1232,
+    "total_value": 34028890
   },
   "products": [
     {
@@ -6640,21 +6640,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-28T104427.979.png",
       "categories": "Mobile Cables, Mobile, Mobile Accessories"
-    },
-    {
-      "id": 37168,
-      "name": "Arctic Liquid Freezer III PRO 360 A-RGB Black Cooler (6 YEARS WARRANTY)",
-      "sku": "COOL-NEW-ARCTIC-LIQUID-FREEZER-III-PRO-360-A-RGB-",
-      "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-black/",
-      "price_lkr": 47000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-20T100744.680.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 36778,
