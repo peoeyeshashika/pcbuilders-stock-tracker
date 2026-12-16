@@ -5243,7 +5243,7 @@
   {
     "date": "2026-12-16",
     "compared_to": "2026-12-16 open",
-    "generated_at": "2026-12-16T11:33:56.076Z",
+    "generated_at": "2026-12-16T11:35:55.176Z",
     "decreases": [
       {
         "id": 33457,
@@ -5309,18 +5309,31 @@
         "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-20w-type-c-pd-fast-charger-mfi-ty/",
         "categories": "Chargers, Mobile, Mobile Accessories",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T110634.153.png"
+      },
+      {
+        "id": 27930,
+        "name": "C MOS BATTERY – COMPUTER",
+        "sku": "ACC-NEW-C-MOS-BATTERY&#8212;COMPUTER",
+        "from": 14,
+        "to": 13,
+        "delta": -1,
+        "price_lkr": 150,
+        "value": 150,
+        "permalink": "https://pcbuilders.lk/c/",
+        "categories": "",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-29-1.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 284700,
+      "decrease_value": 284850,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -284700
+      "net_units": -7,
+      "net_value": -284850
     }
   }
 ]
