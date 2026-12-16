@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T07:03:29.717Z",
+  "scraped_at": "2026-12-16T07:05:40.261Z",
   "counts": {
-    "products": 1330,
+    "products": 1329,
     "qty_known": 528,
     "qty_hidden": 42,
-    "backorder": 760,
+    "backorder": 759,
     "out_of_stock": 0,
     "sum_qty": 1232,
     "total_value": 34028890
@@ -14380,21 +14380,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png",
       "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 54211,
-      "name": "Lenovo Legion Pro 5 15IRX10 83LYDOH ALK Intel I9 14900HX | RTX 5070, 8GB GDDR6 | 16GB DDR5 5600MHz | 512GB M.2 NVMe SSD | 15.1″ Inch OLED WQXGA 165Hz 100% SRGB OLED Display | Windows 11 Home",
-      "sku": "LAP-NEW-LENOVO-LEGION-PRO-5-15IRX10-83LYDOH-ALK-",
-      "permalink": "https://pcbuilders.lk/lenovo-legion-pro-5-8gb/",
-      "price_lkr": 669000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T154550.111-Copy.png",
-      "categories": "Laptops, New Laptops"
     },
     {
       "id": 54120,
