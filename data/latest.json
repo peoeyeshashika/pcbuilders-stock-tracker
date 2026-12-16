@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T12:13:56.096Z",
+  "scraped_at": "2026-12-16T12:16:13.851Z",
   "counts": {
-    "products": 1329,
-    "qty_known": 531,
+    "products": 1330,
+    "qty_known": 532,
     "qty_hidden": 42,
     "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1229,
-    "total_value": 33883040
+    "sum_qty": 1230,
+    "total_value": 33894040
   },
   "products": [
     {
@@ -2215,6 +2215,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-06T104104.486.png",
       "categories": "Mouse"
+    },
+    {
+      "id": 62953,
+      "name": "SEASONIC FOCUS GM 850W POWER SUPPLY (3 MONTHS WARRANTY)",
+      "sku": "PSU-NEW-SEASONIC-FOCUS-GM-850W",
+      "permalink": "https://pcbuilders.lk/seasonic-psu-new-seasonic-focus-gm-850w/",
+      "price_lkr": 11000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-03T095340.021-500x450.png",
+      "categories": "Power Supplies"
     },
     {
       "id": 62949,
