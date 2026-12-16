@@ -1,14 +1,14 @@
 {
   "date": "2026-12-16",
-  "scraped_at": "2026-12-16T05:51:36.726Z",
+  "scraped_at": "2026-12-16T05:53:32.267Z",
   "counts": {
-    "products": 1329,
-    "qty_known": 528,
+    "products": 1330,
+    "qty_known": 529,
     "qty_hidden": 41,
     "backorder": 760,
     "out_of_stock": 0,
-    "sum_qty": 1233,
-    "total_value": 34241890
+    "sum_qty": 1235,
+    "total_value": 34355890
   },
   "products": [
     {
@@ -6520,6 +6520,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png",
       "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 38653,
+      "name": "Gigabyte B760M GAMING PLUS WIFI DDR4 Motherboard (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-GIGABYTE-B760M-GAMING-PLUS-WIFI-DDR4",
+      "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
+      "price_lkr": 57000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png",
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 38311,
