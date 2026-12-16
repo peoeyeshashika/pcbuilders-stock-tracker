@@ -5243,7 +5243,7 @@
   {
     "date": "2026-12-16",
     "compared_to": "2026-12-16 open",
-    "generated_at": "2026-12-16T09:27:55.191Z",
+    "generated_at": "2026-12-16T09:29:59.947Z",
     "decreases": [
       {
         "id": 33457,
@@ -5276,10 +5276,10 @@
         "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
         "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
         "from": 8,
-        "to": 7,
-        "delta": -1,
+        "to": 6,
+        "delta": -2,
         "price_lkr": 8500,
-        "value": 8500,
+        "value": 17000,
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
         "categories": "Laptop Coolers, Laptops",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
@@ -5302,12 +5302,12 @@
     "totals": {
       "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 267700,
+      "decrease_value": 276200,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -267700
+      "net_units": -5,
+      "net_value": -276200
     }
   }
 ]
