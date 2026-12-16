@@ -7102,5 +7102,21 @@
     "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-16T05:55:47.043Z",
+    "date": "2026-12-16",
+    "direction": "decrease",
+    "id": 33457,
+    "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
+    "sku": "0002842",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 223000,
+    "value": 223000,
+    "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-08-14T125908.827.png",
+    "categories": "Graphics Cards, PC Components"
   }
 ]
