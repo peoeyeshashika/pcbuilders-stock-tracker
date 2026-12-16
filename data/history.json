@@ -5243,8 +5243,21 @@
   {
     "date": "2026-12-16",
     "compared_to": "2026-12-16 open",
-    "generated_at": "2026-12-16T07:49:49.481Z",
+    "generated_at": "2026-12-16T07:51:52.564Z",
     "decreases": [
+      {
+        "id": 53797,
+        "name": "Chuwi CoreBook AIR Ultra 5 226V LAPTOP (2 YEARS WARRANTY)",
+        "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-ULTRA-5-226V-LAPTOP",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 259000,
+        "value": 259000,
+        "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-ultra-5-226v-laptop/",
+        "categories": "New Laptops, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T115939.440.png"
+      },
       {
         "id": 33457,
         "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
@@ -5272,6 +5285,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
       },
       {
+        "id": 31283,
+        "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+        "categories": "Laptop Coolers, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
+      },
+      {
         "id": 49797,
         "name": "UGREEN 20W Type-C PD Fast Charger With MFI Type-C to Lightning 1 Meter Cable Set – CD137 – 70297 (18 MONTHS Warranty)",
         "sku": "GEN-NEW-UGREEN-20W-TYPE-C-PD-FAST-CHARGER-MFI-TY",
@@ -5287,14 +5313,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 3,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 259200,
+      "decrease_value": 526700,
       "increase_value": 0,
-      "net_units": -3,
-      "net_value": -259200
+      "net_units": -5,
+      "net_value": -526700
     }
   }
 ]

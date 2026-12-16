@@ -7150,5 +7150,37 @@
     "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-20w-type-c-pd-fast-charger-mfi-ty/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T110634.153.png",
     "categories": "Chargers, Mobile, Mobile Accessories"
+  },
+  {
+    "at": "2026-12-16T07:51:52.512Z",
+    "date": "2026-12-16",
+    "direction": "decrease",
+    "id": 53797,
+    "name": "Chuwi CoreBook AIR Ultra 5 226V LAPTOP (2 YEARS WARRANTY)",
+    "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-ULTRA-5-226V-LAPTOP",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 259000,
+    "value": 259000,
+    "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-ultra-5-226v-laptop/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T115939.440.png",
+    "categories": "New Laptops, Laptops"
+  },
+  {
+    "at": "2026-12-16T07:51:52.512Z",
+    "date": "2026-12-16",
+    "direction": "decrease",
+    "id": 31283,
+    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+    "from": 8,
+    "to": 7,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
+    "categories": "Laptop Coolers, Laptops"
   }
 ]
