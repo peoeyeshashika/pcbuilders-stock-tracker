@@ -5243,7 +5243,7 @@
   {
     "date": "2026-12-16",
     "compared_to": "2026-12-16 open",
-    "generated_at": "2026-12-16T10:32:05.249Z",
+    "generated_at": "2026-12-16T10:34:00.592Z",
     "decreases": [
       {
         "id": 33457,
@@ -5285,6 +5285,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
       },
       {
+        "id": 67095,
+        "name": "LOVINGCOOL LC R600 BLACK CPU AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-R600-BLACK-CPU",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-r600-black-cpu-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b298e7a9-2d0b-460b-a19f-10cec9d2b248_removalai_preview.png"
+      },
+      {
         "id": 49797,
         "name": "UGREEN 20W Type-C PD Fast Charger With MFI Type-C to Lightning 1 Meter Cable Set – CD137 – 70297 (18 MONTHS Warranty)",
         "sku": "GEN-NEW-UGREEN-20W-TYPE-C-PD-FAST-CHARGER-MFI-TY",
@@ -5300,14 +5313,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 276200,
+      "decrease_value": 284700,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -276200
+      "net_units": -6,
+      "net_value": -284700
     }
   }
 ]
