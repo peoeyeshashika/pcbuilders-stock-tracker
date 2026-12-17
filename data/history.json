@@ -5353,20 +5353,20 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T10:05:58.230Z",
+    "generated_at": "2026-12-17T10:07:59.095Z",
     "decreases": [
       {
-        "id": 48600,
-        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
-        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 96000,
-        "value": 96000,
-        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
-        "categories": "Desktop RAM, Memory, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+        "id": 25096,
+        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+        "from": 9,
+        "to": 6,
+        "delta": -3,
+        "price_lkr": 36500,
+        "value": 109500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
       },
       {
         "id": 67197,
@@ -5382,17 +5382,17 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x417.png"
       },
       {
-        "id": 25096,
-        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
-        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+        "id": 64859,
+        "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
+        "sku": "0003390",
         "from": 9,
         "to": 7,
         "delta": -2,
-        "price_lkr": 36500,
-        "value": 73000,
-        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
-        "categories": "NVMe SSD, PC Components, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
+        "price_lkr": 21500,
+        "value": 43000,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
       },
       {
         "id": 53364,
@@ -5432,19 +5432,6 @@
         "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
         "categories": "PC Components, Power Supplies",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
-      },
-      {
-        "id": 64859,
-        "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
-        "sku": "0003390",
-        "from": 9,
-        "to": 8,
-        "delta": -1,
-        "price_lkr": 21500,
-        "value": 21500,
-        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
-        "categories": "PC Cases",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
       },
       {
         "id": 27606,
@@ -5514,14 +5501,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 11,
       "increase_items": 0,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 0,
-      "decrease_value": 384500,
+      "decrease_value": 346500,
       "increase_value": 0,
-      "net_units": -13,
-      "net_value": -384500
+      "net_units": -14,
+      "net_value": -346500
     }
   }
 ]
