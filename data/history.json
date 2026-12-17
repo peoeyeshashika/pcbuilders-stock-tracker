@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T05:41:55.315Z",
+    "generated_at": "2026-12-17T05:43:58.555Z",
     "decreases": [
       {
         "id": 48600,
@@ -5432,18 +5432,31 @@
         "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-4-port-usb3-0-5gbps-hub-with-type-c-po/",
         "categories": "USB Hubs",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T112050.110.png"
+      },
+      {
+        "id": 62499,
+        "name": "VERBATIM 64GB PinStripe USB 3.2 Gen 1 Flash Drive (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-VERBATIM-64GB-PINSTRIPE-USB-3-2-GEN-1-FLASH-D",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/verbatim-ssd-new-verbatim-high-speed-pen-drive-32gb-usb-3-2-ge-2-32gb/",
+        "categories": "USB Flash Drives",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 201500,
+      "decrease_value": 206000,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -201500
+      "net_units": -7,
+      "net_value": -206000
     }
   }
 ]

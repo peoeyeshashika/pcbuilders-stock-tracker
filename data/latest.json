@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "scraped_at": "2026-12-17T05:41:55.269Z",
+  "scraped_at": "2026-12-17T05:43:58.483Z",
   "counts": {
     "products": 1326,
-    "qty_known": 529,
+    "qty_known": 528,
     "qty_hidden": 42,
-    "backorder": 755,
+    "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1222,
-    "total_value": 33569040
+    "sum_qty": 1220,
+    "total_value": 33557540
   },
   "products": [
     {
@@ -2688,8 +2688,8 @@
       "permalink": "https://pcbuilders.lk/verbatim-ssd-new-verbatim-high-speed-pen-drive-32gb-usb-3-2-ge-2-32gb/",
       "price_lkr": 4500,
       "is_in_stock": true,
-      "stock_text": "8 in stock",
-      "qty": 8,
+      "stock_text": "7 in stock",
+      "qty": 7,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -3190,21 +3190,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x500.png",
       "categories": "Gaming Peripherals, Webcams"
-    },
-    {
-      "id": 61218,
-      "name": "MEETION CP5050 Flagship RGB Turbo Laptop Cooling Pad (1 YEAR WARRANTY)",
-      "sku": "COOL-NEW-MEETION-CP5050-RGB-FLAGSHIP-COOLING-PAD",
-      "permalink": "https://pcbuilders.lk/meetion-cool-new-meetion-cp5050-rgb-flagship-cooling-pad/",
-      "price_lkr": 7000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-cp5050-genuine-transparent.png",
-      "categories": "Laptop Coolers"
     },
     {
       "id": 61216,
@@ -19512,6 +19497,21 @@
       "categories": "PC Cases, PC Components"
     },
     {
+      "id": 20727,
+      "name": "THERMALTAKE VIEW 51 TG ARGB FULL-TOWER BLACK GAMING (03 ARGB FANS)",
+      "sku": "CASE-NEW-THERMALTAKE-VIEW-51-TG-ARGB-FULL-TOWER-B",
+      "permalink": "https://pcbuilders.lk/thermaltake-case-new-thermaltake-view-51-tg-argb-full-tower-b-black/",
+      "price_lkr": 66000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/image-removebg-preview-2023-10-04T014833.830.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 20703,
       "name": "THERMALTAKE THE TOWER 500 MID-TOWER SNOW WHITE GAMING",
       "sku": "CASE-NEW-THERMALTAKE-TOWER-500-MID-TOWER-SNOW-WHI",
@@ -19905,5 +19905,5 @@
   "baseline": false,
   "previous_date": "2026-12-17 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
