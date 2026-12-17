@@ -7246,5 +7246,21 @@
     "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png",
     "categories": "Monitor Arms"
+  },
+  {
+    "at": "2026-12-17T04:33:58.538Z",
+    "date": "2026-12-17",
+    "direction": "decrease",
+    "id": 27606,
+    "name": "ANTEC CX300 RGB BLACK CASING (1 YEAR WARRANTY)",
+    "sku": "CASE-NEW-ANTEC-CX300-RGB-BLACK",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 19000,
+    "value": 19000,
+    "permalink": "https://pcbuilders.lk/antec-case-new-antec-cx300-rgb-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-34-1.png",
+    "categories": "PC Cases, PC Components"
   }
 ]
