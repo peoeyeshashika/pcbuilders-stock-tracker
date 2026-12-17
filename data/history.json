@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T12:10:12.773Z",
+    "generated_at": "2026-12-17T12:12:17.600Z",
     "decreases": [
       {
         "id": 25096,
@@ -5460,6 +5460,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
       },
       {
+        "id": 35639,
+        "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-ANKER-A3959H11-SOUNDCORE-R50I-NC-TRUE-WI",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
+        "categories": "Earbuds, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
+      {
         "id": 65435,
         "name": "UGREEN 4-Port USB3.0 5Gbps Hub with Type-C Power Port – CM219 – 50985 (18 Months Warranty)",
         "sku": "ACC-NEW-UGREEN-4-PORT-USB3-0-5GBPS-HUB-WITH-TYPE-C-PO",
@@ -5514,14 +5527,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 0,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 0,
-      "decrease_value": 346700,
+      "decrease_value": 355200,
       "increase_value": 0,
-      "net_units": -15,
-      "net_value": -346700
+      "net_units": -16,
+      "net_value": -355200
     }
   }
 ]
