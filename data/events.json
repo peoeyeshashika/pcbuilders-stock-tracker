@@ -7358,5 +7358,21 @@
     "permalink": "https://pcbuilders.lk/verbatim-ssd-new-verbatim-high-speed-pen-drive-32gb-usb-3-2-ge-2-32gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png",
     "categories": "USB Flash Drives"
+  },
+  {
+    "at": "2026-12-17T08:37:57.256Z",
+    "date": "2026-12-17",
+    "direction": "decrease",
+    "id": 19481,
+    "name": "FANTECH LUMINOUS C30 WEBCAM",
+    "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 10000,
+    "value": 10000,
+    "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png",
+    "categories": "Gaming Peripherals, Webcams"
   }
 ]

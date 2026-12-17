@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T08:35:59.551Z",
+    "generated_at": "2026-12-17T08:37:57.325Z",
     "decreases": [
       {
         "id": 48600,
@@ -5421,6 +5421,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-34-1.png"
       },
       {
+        "id": 19481,
+        "name": "FANTECH LUMINOUS C30 WEBCAM",
+        "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
+        "categories": "Gaming Peripherals, Webcams",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
+      },
+      {
         "id": 65435,
         "name": "UGREEN 4-Port USB3.0 5Gbps Hub with Type-C Power Port – CM219 – 50985 (18 Months Warranty)",
         "sku": "ACC-NEW-UGREEN-4-PORT-USB3-0-5GBPS-HUB-WITH-TYPE-C-PO",
@@ -5449,14 +5462,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 206000,
+      "decrease_value": 216000,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -206000
+      "net_units": -8,
+      "net_value": -216000
     }
   }
 ]
