@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T12:14:14.680Z",
+    "generated_at": "2026-12-17T12:16:14.129Z",
     "decreases": [
       {
         "id": 25096,
@@ -5525,16 +5525,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2026-03-07T122522.135.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 2,
+        "to": 3,
+        "delta": 1,
+        "price_lkr": 96000,
+        "value": 96000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      }
+    ],
     "totals": {
       "decrease_items": 13,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 16,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 355200,
-      "increase_value": 0,
-      "net_units": -16,
-      "net_value": -355200
+      "increase_value": 96000,
+      "net_units": -15,
+      "net_value": -259200
     }
   }
 ]
