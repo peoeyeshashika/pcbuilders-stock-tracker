@@ -7326,5 +7326,21 @@
     "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
     "categories": "NVMe SSD, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-17T05:07:59.210Z",
+    "date": "2026-12-17",
+    "direction": "decrease",
+    "id": 65435,
+    "name": "UGREEN 4-Port USB3.0 5Gbps Hub with Type-C Power Port – CM219 – 50985 (18 Months Warranty)",
+    "sku": "ACC-NEW-UGREEN-4-PORT-USB3-0-5GBPS-HUB-WITH-TYPE-C-PO",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 4500,
+    "value": 4500,
+    "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-4-port-usb3-0-5gbps-hub-with-type-c-po/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T112050.110.png",
+    "categories": "USB Hubs"
   }
 ]

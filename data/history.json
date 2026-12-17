@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T05:05:58.086Z",
+    "generated_at": "2026-12-17T05:07:59.259Z",
     "decreases": [
       {
         "id": 48600,
@@ -5419,18 +5419,31 @@
         "permalink": "https://pcbuilders.lk/antec-case-new-antec-cx300-rgb-black-black/",
         "categories": "PC Cases, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-34-1.png"
+      },
+      {
+        "id": 65435,
+        "name": "UGREEN 4-Port USB3.0 5Gbps Hub with Type-C Power Port – CM219 – 50985 (18 Months Warranty)",
+        "sku": "ACC-NEW-UGREEN-4-PORT-USB3-0-5GBPS-HUB-WITH-TYPE-C-PO",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4500,
+        "value": 4500,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-4-port-usb3-0-5gbps-hub-with-type-c-po/",
+        "categories": "USB Hubs",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-11T112050.110.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 197000,
+      "decrease_value": 201500,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -197000
+      "net_units": -6,
+      "net_value": -201500
     }
   }
 ]
