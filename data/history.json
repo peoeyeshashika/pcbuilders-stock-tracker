@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T09:16:00.044Z",
+    "generated_at": "2026-12-17T09:17:57.924Z",
     "decreases": [
       {
         "id": 48600,
@@ -5386,13 +5386,39 @@
         "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
         "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
         "from": 9,
-        "to": 8,
-        "delta": -1,
+        "to": 7,
+        "delta": -2,
         "price_lkr": 36500,
-        "value": 36500,
+        "value": 73000,
         "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
         "categories": "NVMe SSD, PC Components, Storage",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
+      },
+      {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
+      },
+      {
+        "id": 66601,
+        "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-NO-TITLE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 25500,
+        "value": 25500,
+        "permalink": "https://pcbuilders.lk/no/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
       },
       {
         "id": 54724,
@@ -5475,14 +5501,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 11,
       "increase_items": 0,
-      "decrease_units": 9,
+      "decrease_units": 12,
       "increase_units": 0,
-      "decrease_value": 295000,
+      "decrease_value": 384000,
       "increase_value": 0,
-      "net_units": -9,
-      "net_value": -295000
+      "net_units": -12,
+      "net_value": -384000
     }
   }
 ]
