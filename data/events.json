@@ -7486,5 +7486,21 @@
     "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
     "categories": "NVMe SSD, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-17T10:55:58.309Z",
+    "date": "2026-12-17",
+    "direction": "decrease",
+    "id": 31245,
+    "name": "COMPUTER SATA CABLE",
+    "sku": "ACC-NEW-COMPUTER-SATA-CABLE",
+    "from": 43,
+    "to": 42,
+    "delta": -1,
+    "price_lkr": 200,
+    "value": 200,
+    "permalink": "https://pcbuilders.lk/computer-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2026-03-07T122522.135.png",
+    "categories": "Other Cables, Cables &amp; Adapters"
   }
 ]

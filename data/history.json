@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T10:53:58.419Z",
+    "generated_at": "2026-12-17T10:55:58.341Z",
     "decreases": [
       {
         "id": 25096,
@@ -5497,18 +5497,31 @@
         "permalink": "https://pcbuilders.lk/ethernet-cable-new-ethernet-patch-internet-white-cable-cat-6-1-5-white/",
         "categories": "Network Cables, Cables &amp; Adapters",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T100721.293-500x454.png"
+      },
+      {
+        "id": 31245,
+        "name": "COMPUTER SATA CABLE",
+        "sku": "ACC-NEW-COMPUTER-SATA-CABLE",
+        "from": 43,
+        "to": 42,
+        "delta": -1,
+        "price_lkr": 200,
+        "value": 200,
+        "permalink": "https://pcbuilders.lk/computer-2/",
+        "categories": "Other Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2026-03-07T122522.135.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 0,
-      "decrease_units": 14,
+      "decrease_units": 15,
       "increase_units": 0,
-      "decrease_value": 346500,
+      "decrease_value": 346700,
       "increase_value": 0,
-      "net_units": -14,
-      "net_value": -346500
+      "net_units": -15,
+      "net_value": -346700
     }
   }
 ]
