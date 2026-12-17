@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T09:25:59.540Z",
+    "generated_at": "2026-12-17T09:27:59.085Z",
     "decreases": [
       {
         "id": 48600,
@@ -5497,18 +5497,31 @@
         "permalink": "https://pcbuilders.lk/verbatim-ssd-new-verbatim-high-speed-pen-drive-32gb-usb-3-2-ge-2-32gb/",
         "categories": "USB Flash Drives",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T123933.770.png"
+      },
+      {
+        "id": 65585,
+        "name": "Ethernet Patch Internet White Cable Cat 6 – 1.5M",
+        "sku": "CABLE-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT-6-1-5",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/ethernet-cable-new-ethernet-patch-internet-white-cable-cat-6-1-5-white/",
+        "categories": "Network Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T100721.293-500x454.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 0,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 0,
-      "decrease_value": 384000,
+      "decrease_value": 384500,
       "increase_value": 0,
-      "net_units": -12,
-      "net_value": -384000
+      "net_units": -13,
+      "net_value": -384500
     }
   }
 ]

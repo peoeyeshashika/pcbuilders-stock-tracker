@@ -7438,5 +7438,21 @@
     "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
     "categories": "NVMe SSD, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-17T09:27:59.016Z",
+    "date": "2026-12-17",
+    "direction": "decrease",
+    "id": 65585,
+    "name": "Ethernet Patch Internet White Cable Cat 6 – 1.5M",
+    "sku": "CABLE-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT-6-1-5",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/ethernet-cable-new-ethernet-patch-internet-white-cable-cat-6-1-5-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-04T100721.293-500x454.png",
+    "categories": "Network Cables, Cables &amp; Adapters"
   }
 ]
