@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "scraped_at": "2026-12-17T04:53:56.283Z",
+  "scraped_at": "2026-12-17T04:55:56.294Z",
   "counts": {
-    "products": 1330,
-    "qty_known": 532,
+    "products": 1327,
+    "qty_known": 529,
     "qty_hidden": 42,
     "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1230,
-    "total_value": 33933040
+    "sum_qty": 1223,
+    "total_value": 33573540
   },
   "products": [
     {
@@ -1953,8 +1953,8 @@
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
       "price_lkr": 21500,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4293,8 +4293,8 @@
       "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
       "price_lkr": 24000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -5208,8 +5208,8 @@
       "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
       "price_lkr": 96000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6357,21 +6357,6 @@
       "categories": "PC Cases, PC Components"
     },
     {
-      "id": 39897,
-      "name": "Gamdias Aura GL360 Digital ARGB 360MM Cpu Liquid Cooler (3 YEARS WARRANTY)",
-      "sku": "0002960",
-      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-aura-gl360-digital-argb-360mm/",
-      "price_lkr": 26000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-08T154733.046.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
       "id": 39777,
       "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-TARY",
@@ -6925,21 +6910,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3785-removebg-preview-1.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 34909,
-      "name": "ASUS B650M-AYW WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASUS-B650M-AYW-WIFI",
-      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-b650m-ayw-wifi/",
-      "price_lkr": 57500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-1.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 34879,
@@ -7653,8 +7623,8 @@
       "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
       "price_lkr": 36500,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8335,21 +8305,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-500x500.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 18890,
-      "name": "AMD RYZEN 7 7800X3D PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-AMD-RYZEN-7-7800X3D",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7800x3d/",
-      "price_lkr": 98000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/1728141-amd-ryzen-3d-vcache-7-right-1260x709-1-500x281.webp",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 18888,
@@ -19965,5 +19920,5 @@
   "baseline": false,
   "previous_date": "2026-12-17 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 4
 }

@@ -5353,8 +5353,60 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T04:53:56.334Z",
+    "generated_at": "2026-12-17T04:55:56.341Z",
     "decreases": [
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 96000,
+        "value": 96000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 25096,
+        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 36500,
+        "value": 36500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
+      },
+      {
+        "id": 54724,
+        "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-750W",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 24000,
+        "value": 24000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
+      },
+      {
+        "id": 64859,
+        "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
+        "sku": "0003390",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 21500,
+        "value": 21500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
+      },
       {
         "id": 27606,
         "name": "ANTEC CX300 RGB BLACK CASING (1 YEAR WARRANTY)",
@@ -5371,14 +5423,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 19000,
+      "decrease_value": 197000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -19000
+      "net_units": -5,
+      "net_value": -197000
     }
   }
 ]
