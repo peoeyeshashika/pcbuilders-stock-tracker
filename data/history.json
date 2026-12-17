@@ -5353,33 +5353,46 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T12:17:58.837Z",
+    "generated_at": "2026-12-17T12:20:06.185Z",
     "decreases": [
-      {
-        "id": 25096,
-        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
-        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
-        "from": 9,
-        "to": 6,
-        "delta": -3,
-        "price_lkr": 36500,
-        "value": 109500,
-        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
-        "categories": "NVMe SSD, PC Components, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
-      },
       {
         "id": 67197,
         "name": "ASROCK B850 PRO-A WIFI MOTHERBOARD (3 YEARS WARRANTY)",
         "sku": "MB-NEW-ASROCK-B850-PRO-A-WIFI",
         "from": 4,
-        "to": 3,
-        "delta": -1,
+        "to": 2,
+        "delta": -2,
         "price_lkr": 79000,
-        "value": 79000,
+        "value": 158000,
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b850-pro-a-wifi/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x417.png"
+      },
+      {
+        "id": 25096,
+        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+        "from": 9,
+        "to": 5,
+        "delta": -4,
+        "price_lkr": 36500,
+        "value": 146000,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
+      },
+      {
+        "id": 54724,
+        "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-750W",
+        "from": 3,
+        "to": 1,
+        "delta": -2,
+        "price_lkr": 24000,
+        "value": 48000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
         "id": 64859,
@@ -5393,6 +5406,32 @@
         "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
+      },
+      {
+        "id": 48427,
+        "name": "MSI Pro MP243L E14 24.5″ Inch 144Hz 1ms FHD IPS Productivity Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-MSI-PRO-MP243L-E14-24-5-INCH-144HZ-1MS-F",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 35000,
+        "value": 35000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp243l/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T144709.770.png"
+      },
+      {
+        "id": 66616,
+        "name": "ANTEC LUNA 360 ARGB AIO LIQUID COOLER  (3 YEAR WARRANTY)",
+        "sku": "COOL-NEW-ANTEC-LUNA-360-ARGB-AIO",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 32000,
+        "value": 32000,
+        "permalink": "https://pcbuilders.lk/antec-cool-new-antec-luna-360-argb-aio/",
+        "categories": "Liquid Coolers",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-8.png"
       },
       {
         "id": 53364,
@@ -5419,19 +5458,6 @@
         "permalink": "https://pcbuilders.lk/no/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
-      },
-      {
-        "id": 54724,
-        "name": "THERMALTAKE SMART BX3 Pro 750W 80 PLUS BRONZE POWER SUPPLY (5 YEARS WARRANTY)",
-        "sku": "PSU-NEW-THERMALTAKE-SMART-BX3-PRO-750W",
-        "from": 3,
-        "to": 2,
-        "delta": -1,
-        "price_lkr": 24000,
-        "value": 24000,
-        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx3-pro-750w/",
-        "categories": "PC Components, Power Supplies",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png"
       },
       {
         "id": 27606,
@@ -5525,30 +5551,16 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2026-03-07T122522.135.png"
       }
     ],
-    "increases": [
-      {
-        "id": 48600,
-        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
-        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
-        "from": 2,
-        "to": 3,
-        "delta": 1,
-        "price_lkr": 96000,
-        "value": 96000,
-        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
-        "categories": "Desktop RAM, Memory, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
-      }
-    ],
+    "increases": [],
     "totals": {
-      "decrease_items": 13,
-      "increase_items": 1,
-      "decrease_units": 16,
-      "increase_units": 1,
-      "decrease_value": 355200,
-      "increase_value": 96000,
-      "net_units": -15,
-      "net_value": -259200
+      "decrease_items": 15,
+      "increase_items": 0,
+      "decrease_units": 21,
+      "increase_units": 0,
+      "decrease_value": 561700,
+      "increase_value": 0,
+      "net_units": -21,
+      "net_value": -561700
     }
   }
 ]
