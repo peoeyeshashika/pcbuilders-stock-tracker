@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "scraped_at": "2026-12-17T10:47:57.599Z",
+  "scraped_at": "2026-12-17T10:50:05.121Z",
   "counts": {
     "products": 1321,
-    "qty_known": 521,
+    "qty_known": 520,
     "qty_hidden": 42,
-    "backorder": 758,
+    "backorder": 759,
     "out_of_stock": 0,
-    "sum_qty": 1205,
-    "total_value": 32752940
+    "sum_qty": 1204,
+    "total_value": 32695940
   },
   "products": [
     {
@@ -6012,21 +6012,6 @@
       "categories": "Case Fans, PC Components"
     },
     {
-      "id": 42276,
-      "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
-      "price_lkr": 57000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 42265,
       "name": "ASUS TUF GAMING Z790 – PRO WIFI DDR5 MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-ASUS-TUF-GAMING-Z790&#8212;PRO-WIFI-DDR5",
@@ -11199,6 +11184,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/furgle-f041a-15jt-black-red.png",
+      "categories": "Gaming Chairs, Gaming &amp; Desk Setup"
+    },
+    {
+      "id": 66243,
+      "name": "FURGLE F-041A-JT GAMING CHAIR – PINK + WHITE (6 MONTHS WARRANTY)",
+      "sku": "CHAIR-NEW-FURGLE-F041A-JT-PNK-WHT",
+      "permalink": "https://pcbuilders.lk/furgle-f-041a-jt-pink-white/",
+      "price_lkr": 42000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/furgle-f041a-jt-pink-white.png",
       "categories": "Gaming Chairs, Gaming &amp; Desk Setup"
     },
     {
