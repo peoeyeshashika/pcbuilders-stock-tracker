@@ -5353,7 +5353,7 @@
   {
     "date": "2026-12-17",
     "compared_to": "2026-12-17 open",
-    "generated_at": "2026-12-17T08:47:55.422Z",
+    "generated_at": "2026-12-17T08:49:55.947Z",
     "decreases": [
       {
         "id": 48600,
@@ -5367,6 +5367,19 @@
         "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
         "categories": "Desktop RAM, Memory, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 67197,
+        "name": "ASROCK B850 PRO-A WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B850-PRO-A-WIFI",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 79000,
+        "value": 79000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b850-pro-a-wifi/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x417.png"
       },
       {
         "id": 25096,
@@ -5462,14 +5475,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 216000,
+      "decrease_value": 295000,
       "increase_value": 0,
-      "net_units": -8,
-      "net_value": -216000
+      "net_units": -9,
+      "net_value": -295000
     }
   }
 ]
