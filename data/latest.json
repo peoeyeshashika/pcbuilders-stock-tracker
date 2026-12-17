@@ -1,14 +1,14 @@
 {
   "date": "2026-12-17",
-  "scraped_at": "2026-12-17T09:04:00.733Z",
+  "scraped_at": "2026-12-17T09:06:06.496Z",
   "counts": {
-    "products": 1326,
-    "qty_known": 528,
+    "products": 1325,
+    "qty_known": 527,
     "qty_hidden": 42,
     "backorder": 756,
     "out_of_stock": 0,
-    "sum_qty": 1218,
-    "total_value": 33468540
+    "sum_qty": 1217,
+    "total_value": 33464440
   },
   "products": [
     {
@@ -6759,21 +6759,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-39-1.png",
-      "categories": "Converters, Networking &amp; Connectivity"
-    },
-    {
-      "id": 35509,
-      "name": "Ugreen 60561 USB 3.0 to SATA Hard Drive Converter with DC 5.5mm port power adapter (1 YEARS WARRANTY)",
-      "sku": "GEN-NEW-UGREEN-60561-USB-3-0-TO-SATA-HARD-DRIVE-",
-      "permalink": "https://pcbuilders.lk/ugreen-60561/",
-      "price_lkr": 4100,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-36.png",
       "categories": "Converters, Networking &amp; Connectivity"
     },
     {
