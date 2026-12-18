@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T05:24:00.243Z",
+    "generated_at": "2026-12-18T05:26:00.066Z",
     "decreases": [
       {
         "id": 54197,
@@ -5593,6 +5593,19 @@
         "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-ikey-c210-keyboard-mouse-combo/",
         "categories": "Combo Kits",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T161235.252.png"
+      },
+      {
+        "id": 67095,
+        "name": "LOVINGCOOL LC R600 BLACK CPU AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-R600-BLACK-CPU",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-r600-black-cpu-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b298e7a9-2d0b-460b-a19f-10cec9d2b248_removalai_preview.png"
       },
       {
         "id": 35639,
@@ -5662,14 +5675,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 0,
-      "decrease_value": 64200,
+      "decrease_value": 72700,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -64200
+      "net_units": -8,
+      "net_value": -72700
     }
   }
 ]
