@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T03:25:58.838Z",
+    "generated_at": "2026-12-18T03:27:59.247Z",
     "decreases": [
       {
         "id": 26408,
@@ -5580,18 +5580,31 @@
         "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom81-mk875v2-mechanical/",
         "categories": "Gaming Peripherals, Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-48.png"
+      },
+      {
+        "id": 47362,
+        "name": "UGREEN AX900 Wi-Fi 6 (USB Dual-Band) Adapter – CM762 – 35264 – (18 months Warranty)",
+        "sku": "GEN-NEW-UGREEN-AX900-WI-FI-6-USB-DUAL-BAND-ADAPT",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 4400,
+        "value": 4400,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
+        "categories": "WiFi Adapters, Networking &amp; Connectivity",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 7800,
+      "decrease_value": 12200,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -7800
+      "net_units": -2,
+      "net_value": -12200
     }
   }
 ]
