@@ -5566,8 +5566,21 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T04:29:59.876Z",
+    "generated_at": "2026-12-18T04:32:00.168Z",
     "decreases": [
+      {
+        "id": 31283,
+        "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+        "categories": "Laptop Coolers, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png"
+      },
       {
         "id": 26408,
         "name": "FANTECH ATOM81 MK875V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
@@ -5593,18 +5606,31 @@
         "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
         "categories": "WiFi Adapters, Networking &amp; Connectivity",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png"
+      },
+      {
+        "id": 19534,
+        "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+        "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 12200,
+      "decrease_value": 24700,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -12200
+      "net_units": -4,
+      "net_value": -24700
     }
   }
 ]

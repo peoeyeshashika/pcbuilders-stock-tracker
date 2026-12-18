@@ -7646,5 +7646,37 @@
     "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png",
     "categories": "WiFi Adapters, Networking &amp; Connectivity"
+  },
+  {
+    "at": "2026-12-18T04:32:00.099Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 31283,
+    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-nc22-notebook-cooling-pad/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
+    "categories": "Laptop Coolers, Laptops"
+  },
+  {
+    "at": "2026-12-18T04:32:00.099Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 19534,
+    "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+    "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]
