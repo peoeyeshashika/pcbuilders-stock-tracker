@@ -5566,8 +5566,21 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T05:04:04.929Z",
+    "generated_at": "2026-12-18T05:06:01.460Z",
     "decreases": [
+      {
+        "id": 54197,
+        "name": "Raidmax INFINITAS LD360 360mm ARGB Liquid Cooler With Display (3 YEARS WARRANTY)",
+        "sku": "0003336",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 22000,
+        "value": 22000,
+        "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-infinitas-ld360-360mm-argb-displ/",
+        "categories": "CPU Cooling, Liquid Coolers, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T113554.781.png"
+      },
       {
         "id": 65325,
         "name": "MEETION IKEY C210  KEYBOARD & MOUSE COMBO (1 YEARS WARRANTY)",
@@ -5649,14 +5662,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 42200,
+      "decrease_value": 64200,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -42200
+      "net_units": -7,
+      "net_value": -64200
     }
   }
 ]
