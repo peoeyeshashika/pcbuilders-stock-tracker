@@ -5566,18 +5566,32 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T01:05:59.087Z",
-    "decreases": [],
+    "generated_at": "2026-12-18T01:08:00.135Z",
+    "decreases": [
+      {
+        "id": 26408,
+        "name": "FANTECH ATOM81 MK875V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM81-MK875V2-MECHANICAL",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 7800,
+        "value": 7800,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom81-mk875v2-mechanical/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-48.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 7800,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -7800
     }
   }
 ]
