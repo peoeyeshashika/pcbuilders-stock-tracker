@@ -7758,5 +7758,37 @@
     "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-black-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
     "categories": "Liquid Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-18T09:20:08.885Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 47954,
+    "name": "LOVINGCOOL LC AP400 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-AP-400-BLACK",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 7300,
+    "value": 7300,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-ap-400-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-18T09:20:08.885Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 18881,
+    "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "0002570",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 47000,
+    "value": 47000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]

@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T09:18:08.535Z",
+    "generated_at": "2026-12-18T09:20:08.910Z",
     "decreases": [
       {
         "id": 32693,
@@ -5699,6 +5699,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-48.png"
       },
       {
+        "id": 47954,
+        "name": "LOVINGCOOL LC AP400 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-AP-400-BLACK",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 7300,
+        "value": 7300,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-ap-400-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png"
+      },
+      {
         "id": 47362,
         "name": "UGREEN AX900 Wi-Fi 6 (USB Dual-Band) Adapter – CM762 – 35264 – (18 months Warranty)",
         "sku": "GEN-NEW-UGREEN-AX900-WI-FI-6-USB-DUAL-BAND-ADAPT",
@@ -5741,14 +5754,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 2,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 2,
-      "decrease_value": 148200,
+      "decrease_value": 155500,
       "increase_value": 89000,
-      "net_units": -10,
-      "net_value": -59200
+      "net_units": -11,
+      "net_value": -66500
     }
   }
 ]
