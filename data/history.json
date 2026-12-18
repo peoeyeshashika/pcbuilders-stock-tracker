@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T09:30:05.607Z",
+    "generated_at": "2026-12-18T09:32:06.851Z",
     "decreases": [
       {
         "id": 32693,
@@ -5606,6 +5606,19 @@
         "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-infinitas-ld360-360mm-argb-displ/",
         "categories": "CPU Cooling, Liquid Coolers, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T113554.781.png"
+      },
+      {
+        "id": 66275,
+        "name": "NB-A5C ERGONOMIC DUAL DESK 17″-32″ MONITOR ARM (1 YEARS WARRANTY)",
+        "sku": "MON-NEW-NB-A5C-ERGONOMIC-DUAL-DESK-17-32-MONITOR-ARM",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 19500,
+        "value": 19500,
+        "permalink": "https://pcbuilders.lk/nb-mon-new-nb-a5c-ergonomic-dual-desk-17-32-monitor-arm/",
+        "categories": "Monitor Arms",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
       },
       {
         "id": 61044,
@@ -5723,6 +5736,19 @@
         "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
         "categories": "WiFi Adapters, Networking &amp; Connectivity",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png"
+      },
+      {
+        "id": 41137,
+        "name": "4 pro black pwm casing fans",
+        "sku": "COOL-NEW-4-PRO-BLACK-PWM-CASING-FANS",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 1800,
+        "value": 1800,
+        "permalink": "https://pcbuilders.lk/4-cool-new-4-pro-black-pwm-casing-fans-black/",
+        "categories": "Case Fans, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T132522.314.png"
       }
     ],
     "increases": [
@@ -5754,14 +5780,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 14,
       "increase_items": 2,
-      "decrease_units": 13,
+      "decrease_units": 15,
       "increase_units": 2,
-      "decrease_value": 155500,
+      "decrease_value": 176800,
       "increase_value": 89000,
-      "net_units": -11,
-      "net_value": -66500
+      "net_units": -13,
+      "net_value": -87800
     }
   }
 ]
