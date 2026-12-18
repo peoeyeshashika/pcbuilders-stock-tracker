@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T06:22:10.159Z",
+    "generated_at": "2026-12-18T06:24:05.155Z",
     "decreases": [
       {
         "id": 54197,
@@ -5580,6 +5580,19 @@
         "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-infinitas-ld360-360mm-argb-displ/",
         "categories": "CPU Cooling, Liquid Coolers, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-10T113554.781.png"
+      },
+      {
+        "id": 61044,
+        "name": "FANTECH LEVIOSA WAVE WMCX01 WIRELESS CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
+        "sku": "MIC-NEW-FANTECH-LEVIOSA-WAVE-WMCX01-WIRELESS-MI",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 11000,
+        "value": 11000,
+        "permalink": "https://pcbuilders.lk/fantech-mic-new-fantech-leviosa-air-wmcx01-wireless-mi/",
+        "categories": "Gaming Peripherals, Microphones",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/wmcx01-official.png"
       },
       {
         "id": 65325,
@@ -5675,14 +5688,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 72700,
+      "decrease_value": 83700,
       "increase_value": 0,
-      "net_units": -8,
-      "net_value": -72700
+      "net_units": -9,
+      "net_value": -83700
     }
   }
 ]
