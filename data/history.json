@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T10:36:09.314Z",
+    "generated_at": "2026-12-18T10:38:09.292Z",
     "decreases": [
       {
         "id": 32693,
@@ -5621,6 +5621,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T113417.900-500x470.png"
       },
       {
+        "id": 65325,
+        "name": "MEETION IKEY C210  KEYBOARD & MOUSE COMBO (1 YEARS WARRANTY)",
+        "sku": "GEN-NEW-MEETION-IKEY-C210-KEYBOARD-MOUSE-COMBO",
+        "from": 4,
+        "to": 2,
+        "delta": -2,
+        "price_lkr": 9000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-ikey-c210-keyboard-mouse-combo/",
+        "categories": "Combo Kits",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T161235.252.png"
+      },
+      {
         "id": 61044,
         "name": "FANTECH LEVIOSA WAVE WMCX01 WIRELESS CONDENSER MICROPHONE (6 MONTHS WARRANTY)",
         "sku": "MIC-NEW-FANTECH-LEVIOSA-WAVE-WMCX01-WIRELESS-MI",
@@ -5632,19 +5645,6 @@
         "permalink": "https://pcbuilders.lk/fantech-mic-new-fantech-leviosa-air-wmcx01-wireless-mi/",
         "categories": "Gaming Peripherals, Microphones",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/wmcx01-official.png"
-      },
-      {
-        "id": 65325,
-        "name": "MEETION IKEY C210  KEYBOARD & MOUSE COMBO (1 YEARS WARRANTY)",
-        "sku": "GEN-NEW-MEETION-IKEY-C210-KEYBOARD-MOUSE-COMBO",
-        "from": 4,
-        "to": 3,
-        "delta": -1,
-        "price_lkr": 9000,
-        "value": 9000,
-        "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-ikey-c210-keyboard-mouse-combo/",
-        "categories": "Combo Kits",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T161235.252.png"
       },
       {
         "id": 67095,
@@ -5782,12 +5782,12 @@
     "totals": {
       "decrease_items": 14,
       "increase_items": 2,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 2,
-      "decrease_value": 176800,
+      "decrease_value": 185800,
       "increase_value": 89000,
-      "net_units": -13,
-      "net_value": -87800
+      "net_units": -14,
+      "net_value": -96800
     }
   }
 ]
