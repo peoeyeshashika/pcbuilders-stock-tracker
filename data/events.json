@@ -7710,5 +7710,53 @@
     "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-18T08:56:09.531Z",
+    "date": "2026-12-18",
+    "direction": "increase",
+    "id": 66616,
+    "name": "ANTEC LUNA 360 ARGB AIO LIQUID COOLER  (3 YEAR WARRANTY)",
+    "sku": "COOL-NEW-ANTEC-LUNA-360-ARGB-AIO",
+    "from": 2,
+    "to": 3,
+    "delta": 1,
+    "price_lkr": 32000,
+    "value": 32000,
+    "permalink": "https://pcbuilders.lk/antec-cool-new-antec-luna-360-argb-aio/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-8.png",
+    "categories": "Liquid Coolers"
+  },
+  {
+    "at": "2026-12-18T08:56:09.531Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 65515,
+    "name": "MSI MAG Forge 321R ARGB Mid-Tower Case (2 Years Warranty)",
+    "sku": "0002575",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 26000,
+    "value": 26000,
+    "permalink": "https://pcbuilders.lk/msi-case-new-msi-mag-forge-320r-mid-tower-case-copy/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-03T115720.037.png",
+    "categories": "PC Cases, PC Components"
+  },
+  {
+    "at": "2026-12-18T08:56:09.531Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 32693,
+    "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (3 YEARS WARRANTY)",
+    "sku": "0002636",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 34500,
+    "value": 34500,
+    "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
+    "categories": "Liquid Coolers, CPU Cooling, PC Components"
   }
 ]

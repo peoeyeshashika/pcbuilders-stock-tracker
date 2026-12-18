@@ -5566,8 +5566,34 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T08:54:09.609Z",
+    "generated_at": "2026-12-18T08:56:09.592Z",
     "decreases": [
+      {
+        "id": 32693,
+        "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (3 YEARS WARRANTY)",
+        "sku": "0002636",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 34500,
+        "value": 34500,
+        "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-black-black/",
+        "categories": "Liquid Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png"
+      },
+      {
+        "id": 65515,
+        "name": "MSI MAG Forge 321R ARGB Mid-Tower Case (2 Years Warranty)",
+        "sku": "0002575",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 26000,
+        "value": 26000,
+        "permalink": "https://pcbuilders.lk/msi-case-new-msi-mag-forge-320r-mid-tower-case-copy/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-03T115720.037.png"
+      },
       {
         "id": 54197,
         "name": "Raidmax INFINITAS LD360 360mm ARGB Liquid Cooler With Display (3 YEARS WARRANTY)",
@@ -5699,17 +5725,30 @@
         "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png"
+      },
+      {
+        "id": 66616,
+        "name": "ANTEC LUNA 360 ARGB AIO LIQUID COOLER  (3 YEAR WARRANTY)",
+        "sku": "COOL-NEW-ANTEC-LUNA-360-ARGB-AIO",
+        "from": 2,
+        "to": 3,
+        "delta": 1,
+        "price_lkr": 32000,
+        "value": 32000,
+        "permalink": "https://pcbuilders.lk/antec-cool-new-antec-luna-360-argb-aio/",
+        "categories": "Liquid Coolers",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-8.png"
       }
     ],
     "totals": {
-      "decrease_items": 9,
-      "increase_items": 1,
-      "decrease_units": 10,
-      "increase_units": 1,
-      "decrease_value": 87700,
-      "increase_value": 57000,
-      "net_units": -9,
-      "net_value": -30700
+      "decrease_items": 11,
+      "increase_items": 2,
+      "decrease_units": 12,
+      "increase_units": 2,
+      "decrease_value": 148200,
+      "increase_value": 89000,
+      "net_units": -10,
+      "net_value": -59200
     }
   }
 ]
