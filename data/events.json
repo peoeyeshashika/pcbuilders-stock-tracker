@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-18T10:56:19.125Z",
-    "date": "2026-11-18",
-    "direction": "decrease",
-    "id": 19871,
-    "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
-    "sku": "MB-NEW-MSI-A520M-A-PRO",
-    "from": 4,
-    "to": 3,
-    "delta": -1,
-    "price_lkr": 27000,
-    "value": 27000,
-    "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
-    "categories": "PC Components, Motherboards"
-  },
-  {
     "at": "2026-11-18T12:30:59.330Z",
     "date": "2026-11-18",
     "direction": "increase",
@@ -7726,5 +7710,21 @@
     "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-ikey-c210-keyboard-mouse-combo/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T161235.252.png",
     "categories": "Combo Kits"
+  },
+  {
+    "at": "2026-12-18T12:04:08.275Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 47531,
+    "name": "FANTECH ATOM61 MK211 MECHANICAL KEYBOARD (6 MONTHS WARRANTY)",
+    "sku": "KB-NEW-FANTECH-ATOM61-MK211-MECHANICAL",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 7500,
+    "value": 7500,
+    "permalink": "https://pcbuilders.lk/fantech-atom61/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-14T104042.194.png",
+    "categories": "Gaming Peripherals, Keyboards"
   }
 ]

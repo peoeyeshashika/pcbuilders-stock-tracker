@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T12:02:19.723Z",
+    "generated_at": "2026-12-18T12:04:08.326Z",
     "decreases": [
       {
         "id": 32693,
@@ -5712,6 +5712,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-48.png"
       },
       {
+        "id": 47531,
+        "name": "FANTECH ATOM61 MK211 MECHANICAL KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM61-MK211-MECHANICAL",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 7500,
+        "value": 7500,
+        "permalink": "https://pcbuilders.lk/fantech-atom61/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-14T104042.194.png"
+      },
+      {
         "id": 47954,
         "name": "LOVINGCOOL LC AP400 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-AP-400-BLACK",
@@ -5780,14 +5793,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 2,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 2,
-      "decrease_value": 185800,
+      "decrease_value": 193300,
       "increase_value": 89000,
-      "net_units": -14,
-      "net_value": -96800
+      "net_units": -15,
+      "net_value": -104300
     }
   }
 ]
