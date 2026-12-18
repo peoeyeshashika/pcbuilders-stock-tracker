@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-18T06:40:42.404Z",
-    "date": "2026-11-18",
-    "direction": "decrease",
-    "id": 49876,
-    "name": "PWM & ARGB LED CONTROLLER HUB 9 PORTS (6 MONTHS WARRANTY)",
-    "sku": "GEN-NEW-PWM-ARGB-LED-HUB-9-PORTS",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 3000,
-    "value": 3000,
-    "permalink": "https://pcbuilders.lk/pwm-gen-new-pwm-argb-led-hub-9-ports/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-09T162931.469.png",
-    "categories": "ARGB Controllers, PC Components, PC Lighting"
-  },
-  {
-    "at": "2026-11-18T06:40:42.404Z",
-    "date": "2026-11-18",
-    "direction": "decrease",
-    "id": 20380,
-    "name": "PROLINK UPS PRO1201SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
-    "sku": "GEN-NEW-PROLINK-UPS-PRO1201SFC-2-YEARS-BOARD-1-Y",
-    "from": 5,
-    "to": 4,
-    "delta": -1,
-    "price_lkr": 23000,
-    "value": 23000,
-    "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png",
-    "categories": "PC Components, UPS"
-  },
-  {
     "at": "2026-11-18T07:10:38.945Z",
     "date": "2026-11-18",
     "direction": "decrease",
@@ -7726,5 +7694,21 @@
     "permalink": "https://pcbuilders.lk/fantech-mic-new-fantech-leviosa-air-wmcx01-wireless-mi/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/wmcx01-official.png",
     "categories": "Gaming Peripherals, Microphones"
+  },
+  {
+    "at": "2026-12-18T06:44:08.428Z",
+    "date": "2026-12-18",
+    "direction": "increase",
+    "id": 38653,
+    "name": "Gigabyte B760M GAMING PLUS WIFI DDR4 Motherboard (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-GIGABYTE-B760M-GAMING-PLUS-WIFI-DDR4",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 57000,
+    "value": 57000,
+    "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png",
+    "categories": "Motherboards, PC Components"
   }
 ]

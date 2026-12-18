@@ -5566,7 +5566,7 @@
   {
     "date": "2026-12-18",
     "compared_to": "2026-12-18 open",
-    "generated_at": "2026-12-18T06:42:07.063Z",
+    "generated_at": "2026-12-18T06:44:08.475Z",
     "decreases": [
       {
         "id": 54197,
@@ -5686,16 +5686,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 38653,
+        "name": "Gigabyte B760M GAMING PLUS WIFI DDR4 Motherboard (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-GIGABYTE-B760M-GAMING-PLUS-WIFI-DDR4",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 57000,
+        "value": 57000,
+        "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png"
+      }
+    ],
     "totals": {
       "decrease_items": 9,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 9,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 83700,
-      "increase_value": 0,
-      "net_units": -9,
-      "net_value": -83700
+      "increase_value": 57000,
+      "net_units": -8,
+      "net_value": -26700
     }
   }
 ]
