@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-18T07:10:38.945Z",
-    "date": "2026-11-18",
-    "direction": "decrease",
-    "id": 37548,
-    "name": "UGREEN Type-C to Lightning 1 Meter 20w PD fast charging 3A Max white – US171 – 10493 (1 YEARS WARRANTY)",
-    "sku": "GEN-NEW-UGREEN-TYPE-C-TO-LIGHTNING-1-METER-20W-P",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 4500,
-    "value": 4500,
-    "permalink": "https://pcbuilders.lk/ugreen-to-lightning-1-white/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-28T164654.097.png",
-    "categories": "Mobile Cables, Mobile, Mobile Accessories"
-  },
-  {
     "at": "2026-11-18T09:25:54.220Z",
     "date": "2026-11-18",
     "direction": "decrease",
@@ -7710,5 +7694,21 @@
     "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b760m-gaming-plus-wifi-ddr4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/1000-1-500x500.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-18T08:24:03.267Z",
+    "date": "2026-12-18",
+    "direction": "decrease",
+    "id": 19534,
+    "name": "FANTECH VX6 PHANTOM II GAMING MOUSE (6 MONTHS WARRANTY)",
+    "sku": "MOU-NEW-FANTECH-VX6-PHANTOM-II",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-vx6-phantom-ii/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/e814bd9a-500x500.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]
