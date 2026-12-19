@@ -1,14 +1,14 @@
 {
   "date": "2026-12-19",
-  "scraped_at": "2026-12-19T05:16:04.837Z",
+  "scraped_at": "2026-12-19T05:18:05.444Z",
   "counts": {
     "products": 1321,
-    "qty_known": 516,
+    "qty_known": 515,
     "qty_hidden": 41,
-    "backorder": 764,
+    "backorder": 765,
     "out_of_stock": 0,
-    "sum_qty": 1182,
-    "total_value": 32104440
+    "sum_qty": 1181,
+    "total_value": 31977440
   },
   "products": [
     {
@@ -55,21 +55,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/a9028a24-75ef-483e-b29c-a66291b91ac7_removalai_preview-500x375.png",
       "categories": "Desktop RAM"
-    },
-    {
-      "id": 67462,
-      "name": "WD RED Plus 8TB Desktop/NAS Internal Hard Drive (3 YEARS WARRANTY)",
-      "sku": "0003476",
-      "permalink": "https://pcbuilders.lk/wd-red-plus-8tb-8tb-red/",
-      "price_lkr": 127000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003476-1-nobg.png",
-      "categories": "Hard Drives, PC Components, Storage"
     },
     {
       "id": 67423,
@@ -10615,6 +10600,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003540-1-nobg.png",
       "categories": "Hard Drives, PC Components, Storage"
+    },
+    {
+      "id": 67462,
+      "name": "WD RED Plus 8TB Desktop/NAS Internal Hard Drive (3 YEARS WARRANTY)",
+      "sku": "0003476",
+      "permalink": "https://pcbuilders.lk/wd-red-plus-8tb-8tb-red/",
+      "price_lkr": 127000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003476-1-nobg.png",
+      "categories": "PC Components, Storage, Hard Drives"
     },
     {
       "id": 67458,
