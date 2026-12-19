@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-19T09:51:05.244Z",
-    "date": "2026-11-19",
-    "direction": "decrease",
-    "id": 51651,
-    "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
-    "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
-    "from": 10,
-    "to": 9,
-    "delta": -1,
-    "price_lkr": 8500,
-    "value": 8500,
-    "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
-    "categories": "Keyboards, Gaming Peripherals"
-  },
-  {
     "at": "2026-11-19T12:16:16.247Z",
     "date": "2026-11-19",
     "direction": "increase",
@@ -7662,5 +7646,21 @@
     "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png",
     "categories": "New Laptops, Laptops"
+  },
+  {
+    "at": "2026-12-19T10:04:05.519Z",
+    "date": "2026-12-19",
+    "direction": "decrease",
+    "id": 62793,
+    "name": "UGREEN Noise-Cancelling RGB 7-Light USB Desktop Microphone – CM581 – 65629 (1 Year Warranty)",
+    "sku": "MIC-NEW-UGREEN-NOISE-CANCELLING-RGB-7-LIGHT-USB-DESKT",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 13900,
+    "value": 13900,
+    "permalink": "https://pcbuilders.lk/auto-13/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T134606.026.png",
+    "categories": "Microphones"
   }
 ]
