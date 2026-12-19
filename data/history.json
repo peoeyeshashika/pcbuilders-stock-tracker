@@ -5806,7 +5806,7 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T09:44:04.306Z",
+    "generated_at": "2026-12-19T09:46:07.829Z",
     "decreases": [
       {
         "id": 67230,
@@ -5820,6 +5820,19 @@
         "permalink": "https://pcbuilders.lk/asus-rtx-5060-ti-16gb/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/aLcVfmrkTKgKHaKgvIms4kGbmSBPPQLydHKm5bsr-500x500.png"
+      },
+      {
+        "id": 53808,
+        "name": "Chuwi CoreBook Air PLUS-H Ryzen 7 H 255 LAPTOP (2 YEARS WARRANTY)",
+        "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-PLUS-H-RYZEN-7-H-255-",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 235000,
+        "value": 235000,
+        "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
+        "categories": "New Laptops, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png"
       },
       {
         "id": 62622,
@@ -5863,14 +5876,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 595250,
+      "decrease_value": 830250,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -595250
+      "net_units": -5,
+      "net_value": -830250
     }
   }
 ]
