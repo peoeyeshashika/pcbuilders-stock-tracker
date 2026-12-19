@@ -5806,8 +5806,21 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T06:50:06.568Z",
+    "generated_at": "2026-12-19T06:52:07.176Z",
     "decreases": [
+      {
+        "id": 67230,
+        "name": "ASUS Dual GeForce RTX 5060 TI 16GB GDDR7 OC Graphics Card (3 YEARS WARRANTY)",
+        "sku": "GPU-NEW-ASUS-DUAL-GEFORCE-RTX-5060-TI-16GB-GDDR7-OC",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 380000,
+        "value": 380000,
+        "permalink": "https://pcbuilders.lk/asus-rtx-5060-ti-16gb/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/aLcVfmrkTKgKHaKgvIms4kGbmSBPPQLydHKm5bsr-500x500.png"
+      },
       {
         "id": 43832,
         "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
@@ -5824,14 +5837,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 97000,
+      "decrease_value": 477000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -97000
+      "net_units": -2,
+      "net_value": -477000
     }
   }
 ]
