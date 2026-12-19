@@ -5806,7 +5806,7 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T09:38:06.741Z",
+    "generated_at": "2026-12-19T09:40:08.618Z",
     "decreases": [
       {
         "id": 67230,
@@ -5822,6 +5822,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/aLcVfmrkTKgKHaKgvIms4kGbmSBPPQLydHKm5bsr-500x500.png"
       },
       {
+        "id": 62622,
+        "name": "Lexar NQ790 2TB M.2 2280 PCIe Gen4x4 NVMe SSD (3 years warranty)",
+        "sku": "SSD-NEW-LEXAR-NQ790-2TB-M-2-2280-PCIE-GEN4X4-NVME-SSD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 107500,
+        "value": 107500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nq790-2tb-m-2-2280-pcie-gen4x4-nvme-ssd-2tb/",
+        "categories": "Storage, NVMe SSD",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-25T110641.359.png"
+      },
+      {
         "id": 43832,
         "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
         "sku": "0002968",
@@ -5833,18 +5846,31 @@
         "permalink": "https://pcbuilders.lk/msi-mag-325qf/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/8816.jpg"
+      },
+      {
+        "id": 49794,
+        "name": "UGREEN HD 1080P 30FPS Webcam – CM678 – 15728 (1 Year Warranty)",
+        "sku": "GEN-NEW-UGREEN-HD-1080P-30FPS-WEBCAM-CM678-15728",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 10750,
+        "value": 10750,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-hd-1080p-30fps-webcam-cm678-15728/",
+        "categories": "Webcams, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T104822.079.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 477000,
+      "decrease_value": 595250,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -477000
+      "net_units": -4,
+      "net_value": -595250
     }
   }
 ]
