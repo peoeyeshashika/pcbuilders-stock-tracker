@@ -7694,5 +7694,21 @@
     "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
     "categories": "Keyboards, Gaming Peripherals"
+  },
+  {
+    "at": "2026-12-19T12:02:07.469Z",
+    "date": "2026-12-19",
+    "direction": "decrease",
+    "id": 41453,
+    "name": "casing fans – 4 pro black – pwm ( REVERSE )",
+    "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
+    "from": 12,
+    "to": 10,
+    "delta": -2,
+    "price_lkr": 1800,
+    "value": 3600,
+    "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png",
+    "categories": "Case Fans, PC Components"
   }
 ]

@@ -5806,7 +5806,7 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T12:00:13.378Z",
+    "generated_at": "2026-12-19T12:02:07.515Z",
     "decreases": [
       {
         "id": 67230,
@@ -5898,18 +5898,31 @@
         "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
         "categories": "Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
+      },
+      {
+        "id": 41453,
+        "name": "casing fans – 4 pro black – pwm ( REVERSE )",
+        "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
+        "from": 12,
+        "to": 10,
+        "delta": -2,
+        "price_lkr": 1800,
+        "value": 3600,
+        "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
+        "categories": "Case Fans, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 844350,
+      "decrease_value": 847950,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -844350
+      "net_units": -9,
+      "net_value": -847950
     }
   }
 ]
