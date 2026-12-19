@@ -5806,7 +5806,7 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T11:30:09.122Z",
+    "generated_at": "2026-12-19T11:32:10.349Z",
     "decreases": [
       {
         "id": 67230,
@@ -5874,6 +5874,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T104822.079.png"
       },
       {
+        "id": 51651,
+        "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      },
+      {
         "id": 66285,
         "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
         "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
@@ -5889,14 +5902,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 835850,
+      "decrease_value": 844350,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -835850
+      "net_units": -7,
+      "net_value": -844350
     }
   }
 ]
