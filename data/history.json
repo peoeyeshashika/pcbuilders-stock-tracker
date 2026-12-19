@@ -5806,7 +5806,7 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T10:06:02.373Z",
+    "generated_at": "2026-12-19T10:08:05.007Z",
     "decreases": [
       {
         "id": 67230,
@@ -5861,19 +5861,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/8816.jpg"
       },
       {
-        "id": 62793,
-        "name": "UGREEN Noise-Cancelling RGB 7-Light USB Desktop Microphone – CM581 – 65629 (1 Year Warranty)",
-        "sku": "MIC-NEW-UGREEN-NOISE-CANCELLING-RGB-7-LIGHT-USB-DESKT",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 13900,
-        "value": 13900,
-        "permalink": "https://pcbuilders.lk/auto-13/",
-        "categories": "Microphones",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T134606.026.png"
-      },
-      {
         "id": 49794,
         "name": "UGREEN HD 1080P 30FPS Webcam – CM678 – 15728 (1 Year Warranty)",
         "sku": "GEN-NEW-UGREEN-HD-1080P-30FPS-WEBCAM-CM678-15728",
@@ -5889,14 +5876,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 844150,
+      "decrease_value": 830250,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -844150
+      "net_units": -5,
+      "net_value": -830250
     }
   }
 ]
