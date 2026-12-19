@@ -7662,5 +7662,21 @@
     "permalink": "https://pcbuilders.lk/auto-13/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T134606.026.png",
     "categories": "Microphones"
+  },
+  {
+    "at": "2026-12-19T10:12:08.338Z",
+    "date": "2026-12-19",
+    "direction": "decrease",
+    "id": 66285,
+    "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
+    "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 5600,
+    "value": 5600,
+    "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png",
+    "categories": "Keyboards"
   }
 ]
