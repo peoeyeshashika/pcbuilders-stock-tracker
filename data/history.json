@@ -5806,18 +5806,32 @@
   {
     "date": "2026-12-19",
     "compared_to": "2026-12-19 open",
-    "generated_at": "2026-12-19T04:20:04.636Z",
-    "decreases": [],
+    "generated_at": "2026-12-19T04:22:03.412Z",
+    "decreases": [
+      {
+        "id": 43832,
+        "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
+        "sku": "0002968",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 97000,
+        "value": 97000,
+        "permalink": "https://pcbuilders.lk/msi-mag-325qf/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/8816.jpg"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 97000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -97000
     }
   }
 ]

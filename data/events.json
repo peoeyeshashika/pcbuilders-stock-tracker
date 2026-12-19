@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-18T12:30:59.330Z",
-    "date": "2026-11-18",
-    "direction": "increase",
-    "id": 23085,
-    "name": "ASUS PRIME H510M – A MOTHERBOARD (USED ITEM)",
-    "sku": "MB-USED-ASUS-PRIME-H510M-A",
-    "from": 1,
-    "to": 2,
-    "delta": 1,
-    "price_lkr": 20000,
-    "value": 20000,
-    "permalink": "https://pcbuilders.lk/used-asus-mb-used-asus-prime-h510m-a/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2024/08/p1.png",
-    "categories": "PC Components, Motherboards"
-  },
-  {
     "at": "2026-11-19T05:16:19.258Z",
     "date": "2026-11-19",
     "direction": "decrease",
@@ -7726,5 +7710,21 @@
     "permalink": "https://pcbuilders.lk/fantech-atom61/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-14T104042.194.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2026-12-19T04:22:03.384Z",
+    "date": "2026-12-19",
+    "direction": "decrease",
+    "id": 43832,
+    "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
+    "sku": "0002968",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 97000,
+    "value": 97000,
+    "permalink": "https://pcbuilders.lk/msi-mag-325qf/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/8816.jpg",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
