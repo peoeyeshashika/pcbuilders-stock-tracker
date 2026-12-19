@@ -1,14 +1,14 @@
 {
   "date": "2026-12-19",
-  "scraped_at": "2026-12-19T06:44:11.028Z",
+  "scraped_at": "2026-12-19T06:46:08.901Z",
   "counts": {
-    "products": 1320,
-    "qty_known": 515,
+    "products": 1321,
+    "qty_known": 516,
     "qty_hidden": 41,
     "backorder": 764,
     "out_of_stock": 0,
-    "sum_qty": 1181,
-    "total_value": 31977440
+    "sum_qty": 1182,
+    "total_value": 32431440
   },
   "products": [
     {
@@ -6715,6 +6715,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-15T140112.963.png",
       "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 34831,
+      "name": "MSI GEFORCE RTX 5070 VENTUS OC 2X 12GB GDDR7X GRAPHIC CARD (3 YEARS WARRANTY)",
+      "sku": "0002627",
+      "permalink": "https://pcbuilders.lk/msi-rtx-5070-12gb/",
+      "price_lkr": 454000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-14T131753.208.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 34812,
