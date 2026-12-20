@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T05:56:03.863Z",
+  "scraped_at": "2026-12-20T05:58:06.704Z",
   "counts": {
     "products": 1327,
     "qty_known": 510,
@@ -8279,8 +8279,8 @@
     {
       "id": 69107,
       "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (USED ITEM)",
-      "sku": "COOL-NEW-MSI-MAG-CORELIQUID-ARGB-A13-360MM-CPU-BLACK",
-      "permalink": "https://pcbuilders.lk/used-msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-cpu-black-c-black/",
+      "sku": "COOL-USED-MSI-MAG-CORELIQUID-ARGB-A13-360MM-CPU-BLACK",
+      "permalink": "https://pcbuilders.lk/used-msi-cool-new-msi-mag-coreliquid-argb-a13-360mm-cpu-black-black/",
       "price_lkr": 24000,
       "is_in_stock": true,
       "stock_text": "",
