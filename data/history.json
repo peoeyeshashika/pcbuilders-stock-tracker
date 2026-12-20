@@ -5928,8 +5928,21 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T07:32:04.569Z",
+    "generated_at": "2026-12-20T07:34:04.904Z",
     "decreases": [
+      {
+        "id": 66902,
+        "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B550M-WIFI-DDR4",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 49500,
+        "value": 49500,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png"
+      },
       {
         "id": 43564,
         "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
@@ -5942,6 +5955,19 @@
         "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
         "categories": "SIM RACING, Steering Wheels",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
+      },
+      {
+        "id": 53887,
+        "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 43500,
+        "value": 43500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png"
       },
       {
         "id": 23023,
@@ -6076,14 +6102,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 13,
       "increase_items": 0,
-      "decrease_units": 11,
+      "decrease_units": 13,
       "increase_units": 0,
-      "decrease_value": 199100,
+      "decrease_value": 292100,
       "increase_value": 0,
-      "net_units": -11,
-      "net_value": -199100
+      "net_units": -13,
+      "net_value": -292100
     }
   }
 ]

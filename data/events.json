@@ -7838,5 +7838,37 @@
     "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png",
     "categories": "PC Components, UPS"
+  },
+  {
+    "at": "2026-12-20T07:34:04.857Z",
+    "date": "2026-12-20",
+    "direction": "decrease",
+    "id": 66902,
+    "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-B550M-WIFI-DDR4",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 49500,
+    "value": 49500,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png",
+    "categories": "Motherboards"
+  },
+  {
+    "at": "2026-12-20T07:34:04.857Z",
+    "date": "2026-12-20",
+    "direction": "decrease",
+    "id": 53887,
+    "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 43500,
+    "value": 43500,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
