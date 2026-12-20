@@ -7870,5 +7870,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-20T08:22:01.940Z",
+    "date": "2026-12-20",
+    "direction": "decrease",
+    "id": 24694,
+    "name": "COMPUTER CABLE – POWER CABLE",
+    "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/computer-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
+    "categories": "Power Cables, Cables &amp; Adapters"
   }
 ]

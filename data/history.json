@@ -5928,7 +5928,7 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T08:20:13.874Z",
+    "generated_at": "2026-12-20T08:22:01.987Z",
     "decreases": [
       {
         "id": 66902,
@@ -6098,18 +6098,31 @@
         "permalink": "https://pcbuilders.lk/bluetooth-led-mouse-6/",
         "categories": "Mouse, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-17T121351.044.png"
+      },
+      {
+        "id": 24694,
+        "name": "COMPUTER CABLE – POWER CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/computer-4/",
+        "categories": "Power Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 0,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 0,
-      "decrease_value": 292100,
+      "decrease_value": 292600,
       "increase_value": 0,
-      "net_units": -13,
-      "net_value": -292100
+      "net_units": -14,
+      "net_value": -292600
     }
   }
 ]
