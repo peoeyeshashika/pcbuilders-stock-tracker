@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T09:30:08.509Z",
+  "scraped_at": "2026-12-20T09:32:05.857Z",
   "counts": {
     "products": 1319,
-    "qty_known": 503,
+    "qty_known": 502,
     "qty_hidden": 41,
-    "backorder": 775,
+    "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1146,
-    "total_value": 30911790
+    "sum_qty": 1145,
+    "total_value": 30880790
   },
   "products": [
     {
@@ -340,21 +340,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-4-500x353.png",
       "categories": "Webcams"
-    },
-    {
-      "id": 67063,
-      "name": "Jungle Leopard Pro Flow 360 SE LIQUID COOLER – WHITE (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-JUNGLE-LEOPARD-PRO-FLOW-360-SE-WHITE",
-      "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-pro-flow-360-se-black-copy-black/",
-      "price_lkr": 31000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/71k-w0alUXL._SX522_-500x500.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 67003,
@@ -18010,6 +17995,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-20.png",
       "categories": "PC Components, Power Supplies"
+    },
+    {
+      "id": 28058,
+      "name": "MSI MPG CORELIQUID ARGB D360 360MM CPU LIQUID COOLER (5 YEARS WARRATY)",
+      "sku": "COOL-NEW-MSI-MPG-CORELIQUID-ARGB-D360-360MM-5-YEA",
+      "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mpg-coreliquid-argb-d360-360mm-5-yea/",
+      "price_lkr": 114500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-26.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
       "id": 27792,
