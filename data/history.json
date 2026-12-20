@@ -5928,21 +5928,8 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T07:30:08.172Z",
+    "generated_at": "2026-12-20T07:32:04.569Z",
     "decreases": [
-      {
-        "id": 20380,
-        "name": "PROLINK UPS PRO1201SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
-        "sku": "GEN-NEW-PROLINK-UPS-PRO1201SFC-2-YEARS-BOARD-1-Y",
-        "from": 3,
-        "to": 1,
-        "delta": -2,
-        "price_lkr": 23000,
-        "value": 46000,
-        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
-        "categories": "PC Components, UPS",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png"
-      },
       {
         "id": 43564,
         "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
@@ -5981,6 +5968,19 @@
         "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png"
+      },
+      {
+        "id": 20380,
+        "name": "PROLINK UPS PRO1201SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
+        "sku": "GEN-NEW-PROLINK-UPS-PRO1201SFC-2-YEARS-BOARD-1-Y",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 23000,
+        "value": 23000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
+        "categories": "PC Components, UPS",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png"
       },
       {
         "id": 28030,
@@ -6078,12 +6078,12 @@
     "totals": {
       "decrease_items": 11,
       "increase_items": 0,
-      "decrease_units": 12,
+      "decrease_units": 11,
       "increase_units": 0,
-      "decrease_value": 222100,
+      "decrease_value": 199100,
       "increase_value": 0,
-      "net_units": -12,
-      "net_value": -222100
+      "net_units": -11,
+      "net_value": -199100
     }
   }
 ]
