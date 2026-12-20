@@ -5928,8 +5928,21 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T06:46:05.479Z",
+    "generated_at": "2026-12-20T06:48:08.065Z",
     "decreases": [
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
+      },
       {
         "id": 61137,
         "name": "MEETION BTM008 Ergonomic Dual-Mode Wireless Mouse (1 YEAR WARRANTY)",
@@ -5972,14 +5985,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 3,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 12700,
+      "decrease_value": 57700,
       "increase_value": 0,
-      "net_units": -3,
-      "net_value": -12700
+      "net_units": -4,
+      "net_value": -57700
     }
   }
 ]
