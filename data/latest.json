@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T09:28:04.766Z",
+  "scraped_at": "2026-12-20T09:30:08.509Z",
   "counts": {
-    "products": 1320,
+    "products": 1319,
     "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 776,
+    "backorder": 775,
     "out_of_stock": 0,
     "sum_qty": 1146,
     "total_value": 30911790
@@ -18010,21 +18010,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-20.png",
       "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 28058,
-      "name": "MSI MPG CORELIQUID ARGB D360 360MM CPU LIQUID COOLER (5 YEARS WARRATY)",
-      "sku": "COOL-NEW-MSI-MPG-CORELIQUID-ARGB-D360-360MM-5-YEA",
-      "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mpg-coreliquid-argb-d360-360mm-5-yea/",
-      "price_lkr": 114500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-26.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
       "id": 27792,
