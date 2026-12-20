@@ -1,16 +1,31 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T09:12:09.022Z",
+  "scraped_at": "2026-12-20T09:14:05.147Z",
   "counts": {
     "products": 1320,
-    "qty_known": 502,
+    "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 777,
+    "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1145,
-    "total_value": 30876790
+    "sum_qty": 1146,
+    "total_value": 30911790
   },
   "products": [
+    {
+      "id": 68879,
+      "name": "PNY GTX 1650 4GB GDDR6 Dual Fan GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-NEW-PNY-GTX-1650-4GB-GDDR6-DUAL-FAN",
+      "permalink": "https://pcbuilders.lk/used-pny-gtx-1650-4gb/",
+      "price_lkr": 35000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5-pny-graphics-cards-gtx-1650-top-1-500x500.png",
+      "categories": "Graphics Cards"
+    },
     {
       "id": 68871,
       "name": "ASROCK B650M PG Lightning WIFI MOTHERBOARD (3 YEARS WARRANTY)",
@@ -10494,21 +10509,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0003269-1-nobg.png",
-      "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 67475,
-      "name": "Corsair MP700 Pro 1TB M.2 Gen5 Solid State Drive (5 YEARS WARRANTY)",
-      "sku": "0001954",
-      "permalink": "https://pcbuilders.lk/corsair-mp700-1tb/",
-      "price_lkr": 99000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/0001954-1-nobg.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
