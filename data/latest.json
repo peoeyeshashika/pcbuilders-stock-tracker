@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T05:44:04.622Z",
+  "scraped_at": "2026-12-20T05:46:05.697Z",
   "counts": {
-    "products": 1327,
-    "qty_known": 511,
+    "products": 1326,
+    "qty_known": 510,
     "qty_hidden": 41,
     "backorder": 775,
     "out_of_stock": 0,
-    "sum_qty": 1166,
-    "total_value": 31354190
+    "sum_qty": 1165,
+    "total_value": 31349690
   },
   "products": [
     {
@@ -6400,21 +6400,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/4068.jpg",
       "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 37548,
-      "name": "UGREEN Type-C to Lightning 1 Meter 20w PD fast charging 3A Max white – US171 – 10493 (1 YEARS WARRANTY)",
-      "sku": "GEN-NEW-UGREEN-TYPE-C-TO-LIGHTNING-1-METER-20W-P",
-      "permalink": "https://pcbuilders.lk/ugreen-to-lightning-1-white/",
-      "price_lkr": 4500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-28T164654.097.png",
-      "categories": "Mobile Cables, Mobile, Mobile Accessories"
     },
     {
       "id": 37525,
