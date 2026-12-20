@@ -6141,18 +6141,32 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-20T20:44:08.131Z",
-    "decreases": [],
+    "generated_at": "2026-12-20T20:46:11.321Z",
+    "decreases": [
+      {
+        "id": 41811,
+        "name": "Thermaltake Toughpower GT 750w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-750W",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-750w-gold/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 33000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -33000
     }
   }
 ]
