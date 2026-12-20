@@ -5928,18 +5928,32 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T03:56:08.124Z",
-    "decreases": [],
+    "generated_at": "2026-12-20T03:58:05.185Z",
+    "decreases": [
+      {
+        "id": 67155,
+        "name": "Snowman A40 Dual 8-Pin (6+2) GPU Extension ARGB Cable – Black",
+        "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-8-PIN-6-2-GPU-EXTENSION-ARGB",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-8-pin-6-2-gpu-extension-argb-black/",
+        "categories": "Extension Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5ba0c920-8306-4e96-bb0b-7d71fc1867f7-500x500.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 5000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -5000
     }
   }
 ]
