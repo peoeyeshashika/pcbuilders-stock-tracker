@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-20T04:41:10.400Z",
-    "date": "2026-11-20",
-    "direction": "decrease",
-    "id": 61557,
-    "name": "AWP AID1200 1200VA LINE INTERACTIVE UPS (UNIT 5Y / BATTERY 2Y)",
-    "sku": "GEN-NEW-AWP-AID1200-1200VA-LINE-INTERACTIVE-UPS",
-    "from": 5,
-    "to": 4,
-    "delta": -1,
-    "price_lkr": 21900,
-    "value": 21900,
-    "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid1200-1200va-line-interactive-ups/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png",
-    "categories": "UPS, PC Components"
-  },
-  {
     "at": "2026-11-20T12:06:01.174Z",
     "date": "2026-11-20",
     "direction": "decrease",
@@ -7678,5 +7662,21 @@
     "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-8-pin-6-2-gpu-extension-argb-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5ba0c920-8306-4e96-bb0b-7d71fc1867f7-500x500.png",
     "categories": "Extension Cables"
+  },
+  {
+    "at": "2026-12-20T04:56:07.417Z",
+    "date": "2026-12-20",
+    "direction": "decrease",
+    "id": 61137,
+    "name": "MEETION BTM008 Ergonomic Dual-Mode Wireless Mouse (1 YEAR WARRANTY)",
+    "sku": "MOU-NEW-MEETION-BTM008-DUAL-MODE-ERGO",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 5200,
+    "value": 5200,
+    "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-btm008-dual-mode-ergo/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/btm008-meetion-official.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]

@@ -5928,8 +5928,21 @@
   {
     "date": "2026-12-20",
     "compared_to": "2026-12-20 open",
-    "generated_at": "2026-12-20T04:54:05.732Z",
+    "generated_at": "2026-12-20T04:56:07.446Z",
     "decreases": [
+      {
+        "id": 61137,
+        "name": "MEETION BTM008 Ergonomic Dual-Mode Wireless Mouse (1 YEAR WARRANTY)",
+        "sku": "MOU-NEW-MEETION-BTM008-DUAL-MODE-ERGO",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5200,
+        "value": 5200,
+        "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-btm008-dual-mode-ergo/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/btm008-meetion-official.png"
+      },
       {
         "id": 67155,
         "name": "Snowman A40 Dual 8-Pin (6+2) GPU Extension ARGB Cable – Black",
@@ -5946,14 +5959,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 5000,
+      "decrease_value": 10200,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -5000
+      "net_units": -2,
+      "net_value": -10200
     }
   }
 ]

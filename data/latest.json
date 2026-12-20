@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T04:54:05.649Z",
+  "scraped_at": "2026-12-20T04:56:07.417Z",
   "counts": {
     "products": 1326,
     "qty_known": 510,
     "qty_hidden": 41,
     "backorder": 775,
     "out_of_stock": 0,
-    "sum_qty": 1166,
-    "total_value": 31254390
+    "sum_qty": 1165,
+    "total_value": 31249190
   },
   "products": [
     {
@@ -3228,8 +3228,8 @@
       "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-btm008-dual-mode-ergo/",
       "price_lkr": 5200,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -19905,5 +19905,5 @@
   "baseline": false,
   "previous_date": "2026-12-20 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
