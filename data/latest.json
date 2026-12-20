@@ -1,14 +1,14 @@
 {
   "date": "2026-12-20",
-  "scraped_at": "2026-12-20T09:04:02.840Z",
+  "scraped_at": "2026-12-20T09:06:06.994Z",
   "counts": {
-    "products": 1320,
-    "qty_known": 503,
+    "products": 1318,
+    "qty_known": 501,
     "qty_hidden": 41,
     "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1146,
-    "total_value": 30825790
+    "sum_qty": 1144,
+    "total_value": 30819790
   },
   "products": [
     {
@@ -3717,21 +3717,6 @@
       "categories": "Action Figures"
     },
     {
-      "id": 55409,
-      "name": "MUIKU NAKANO ACTION FIGURE – 18cm",
-      "sku": "ACC-NEW-MUIKU-NAKANO-ACTION-FIGURE&#8212;18CM",
-      "permalink": "https://pcbuilders.lk/muiku-action-figure-18cm/",
-      "price_lkr": 3000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-15T115718.093.png",
-      "categories": "Action Figures"
-    },
-    {
       "id": 55406,
       "name": "SAILOR MERCURY ACTION FIGURE – 20cm",
       "sku": "ACC-NEW-SAILOR-MERCURY-ACTION-FIGURE&#8212;20CM",
@@ -3999,21 +3984,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-14T145810.817.png",
-      "categories": "Action Figures"
-    },
-    {
-      "id": 55305,
-      "name": "SUPER SAIYUN BLUE VEGITO ACTION FIGURE – 18cm",
-      "sku": "ACC-NEW-SUPER-SAIYUN-BLUE-VEGITO-ACTION-FIGURE&#8211;",
-      "permalink": "https://pcbuilders.lk/super-action-figure-18cm-blue-2/",
-      "price_lkr": 3000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-14T144358.133.png",
       "categories": "Action Figures"
     },
     {
