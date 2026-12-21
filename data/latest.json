@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T04:36:11.134Z",
+  "scraped_at": "2026-12-21T04:38:13.456Z",
   "counts": {
     "products": 1319,
     "qty_known": 502,
     "qty_hidden": 41,
     "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1144,
-    "total_value": 30880090
+    "sum_qty": 1143,
+    "total_value": 30875590
   },
   "products": [
     {
@@ -4953,8 +4953,8 @@
       "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k200-black-black/",
       "price_lkr": 4500,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -19800,5 +19800,5 @@
   "baseline": false,
   "previous_date": "2026-12-21 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
