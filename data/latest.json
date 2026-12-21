@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T07:52:14.241Z",
+  "scraped_at": "2026-12-21T07:54:12.608Z",
   "counts": {
-    "products": 1317,
+    "products": 1313,
     "qty_known": 501,
     "qty_hidden": 41,
-    "backorder": 775,
+    "backorder": 771,
     "out_of_stock": 0,
     "sum_qty": 1141,
     "total_value": 30845590
@@ -16512,66 +16512,6 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
-      "id": 37072,
-      "name": "ANTEC SF850X 850W ATX3.1 80+ GOLD Power Supply (7 YEARS WARRANTY)",
-      "sku": "PSU-NEW-ANTEC-SF850X-850W-ATX3-1-80-GOLD",
-      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-sf850x-850w-atx3-1-80-gold-gold/",
-      "price_lkr": 45000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-18T165105.044.png",
-      "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 37069,
-      "name": "ANTEC HCG 1200W PRO PCIe 5.1 ATX3.1 80+ PLATINUM Full Modular Power Supply (10 YEARS WARRANTY)",
-      "sku": "PSU-NEW-ANTEC-HCG-1200W-PRO-5-1-ATX3-1-80-PLATIN",
-      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-hcg-1200w-pro-5-1-atx3-1-80-platin/",
-      "price_lkr": 84500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/r2PpVeQC6Uy9tI4rWVDGzWyCwW9yItSG1rS2pikB-removebg-preview.png",
-      "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 37065,
-      "name": "ANTEC HCG 1000W PRO PCIe 5 ATX3.1 80+ PLATINUM Full Modular Power supply (10 YEARS WARRANTY)",
-      "sku": "PSU-NEW-ANTEC-HCG-1000W-PRO-5-ATX3-1-80-PLATINUM",
-      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-hcg-1000w-pro-5-atx3-1-80-platinum/",
-      "price_lkr": 74500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/i7BtyEyqXsmjMkl5A6yv7N4WZMOfzfol2e76mGUB-removebg-preview.png",
-      "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 37059,
-      "name": "KOORUI 32″ S3241XO 4K OLED True Black 240Hz MONITORS (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-KOORUI-32-S3241XO-4K-OLED-TRUE-BLACK-240",
-      "permalink": "https://pcbuilders.lk/koorui-32-black/",
-      "price_lkr": 320000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-18T134710.600.png",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
       "id": 36746,
       "name": "KOORUI G2711P 27 Inch FHD Gaming Monitor (3 YEARS WARRANTY)",
       "sku": "MON-NEW-KOORUI-G2711P-27-INCH-FHD",
@@ -18072,21 +18012,6 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
-      "id": 26101,
-      "name": "SAMSUNG 990 PRO 2TB PCIE 4.0 NVME M.2 SSD (3 YEARS WARRANTY)",
-      "sku": "SSD-NEW-SAMSUNG-990-PRO-2TB-4-0-NVME-2",
-      "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-2tb-4-0-nvme-2-2tb/",
-      "price_lkr": 158500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-11-1-500x375.png",
-      "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
       "id": 26030,
       "name": "DELL LATITUDE 7470 14.0″ INTEL CORE I5 6TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
       "sku": "GEN-USED-DELL-LATITUDE-E7470-LAPTOP",
@@ -19285,6 +19210,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-11-18T123137.067.png",
       "categories": "PC Components, Power Supplies"
+    },
+    {
+      "id": 18881,
+      "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "0002570",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
+      "price_lkr": 47000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
+      "categories": "PC Components, Processors, AMD"
     },
     {
       "id": 18880,
