@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-21T11:56:25.597Z",
-    "date": "2026-11-21",
-    "direction": "decrease",
-    "id": 19627,
-    "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
-    "sku": "PSU-NEW-GAMDIAS-KRATOS-M1-600B-RGB-600-WATT-BRON",
-    "from": 5,
-    "to": 4,
-    "delta": -1,
-    "price_lkr": 13500,
-    "value": 13500,
-    "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-kratos-m1-600b-rgb-600-watt-bron/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
-    "categories": "PC Components, Power Supplies"
-  },
-  {
-    "at": "2026-11-21T12:01:32.694Z",
-    "date": "2026-11-21",
-    "direction": "decrease",
-    "id": 47537,
-    "name": "FANTECH SHIKARI S K515S Wired Gaming KEYBOARD (6 MONTHS WARRANTY)",
-    "sku": "KB-NEW-FANTECH-SHIKARI-S-K515S-WIRED",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 3500,
-    "value": 3500,
-    "permalink": "https://pcbuilders.lk/fantech-shikari-s-k515s/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-14T105351.182.png",
-    "categories": "Gaming Peripherals, Keyboards"
-  },
-  {
     "at": "2026-11-21T12:46:32.498Z",
     "date": "2026-11-21",
     "direction": "decrease",
@@ -8030,5 +7998,21 @@
     "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png",
     "categories": "Desktop RAM, Memory, PC Components"
+  },
+  {
+    "at": "2026-12-21T12:40:17.461Z",
+    "date": "2026-12-21",
+    "direction": "decrease",
+    "id": 41117,
+    "name": "FANTECH WHG05 STELLAR Wireless Headset Black (6 MONTHS WARRANTY)",
+    "sku": "HS-NEW-FANTECH-WHG05-STELLAR-WIRELESS-HEADSET-B",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 10000,
+    "value": 10000,
+    "permalink": "https://pcbuilders.lk/fantech-whg05-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T100049.348.png",
+    "categories": "Headsets, Gaming Peripherals"
   }
 ]

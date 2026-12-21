@@ -6141,7 +6141,7 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T12:38:13.828Z",
+    "generated_at": "2026-12-21T12:40:17.507Z",
     "decreases": [
       {
         "id": 53808,
@@ -6274,6 +6274,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png"
       },
       {
+        "id": 41117,
+        "name": "FANTECH WHG05 STELLAR Wireless Headset Black (6 MONTHS WARRANTY)",
+        "sku": "HS-NEW-FANTECH-WHG05-STELLAR-WIRELESS-HEADSET-B",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/fantech-whg05-black/",
+        "categories": "Headsets, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-26T100049.348.png"
+      },
+      {
         "id": 66824,
         "name": "Fantech ATOM104S MK878S YORU EDITION RGB Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
         "sku": "KB-NEW-FANTECH-ATOM104S-MK878S-YORU-EDITION-RGB-MECH",
@@ -6354,14 +6367,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 16,
+      "decrease_items": 17,
       "increase_items": 0,
-      "decrease_units": 16,
+      "decrease_units": 17,
       "increase_units": 0,
-      "decrease_value": 638100,
+      "decrease_value": 648100,
       "increase_value": 0,
-      "net_units": -16,
-      "net_value": -638100
+      "net_units": -17,
+      "net_value": -648100
     }
   }
 ]
