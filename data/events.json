@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-21T04:41:35.115Z",
-    "date": "2026-11-21",
-    "direction": "decrease",
-    "id": 66089,
-    "name": "AORUS Z690 AORUS PRO GAMING MOTHERBOARD (USED ITEM)",
-    "sku": "MB-NEW-AORUS-Z690-AORUS-PRO-GAMING",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 65000,
-    "value": 65000,
-    "permalink": "https://pcbuilders.lk/used-aorus-mb-new-aorus-z690-aorus-pro-gaming/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-21T094438.141-500x491.png",
-    "categories": "Motherboards"
-  },
-  {
     "at": "2026-11-21T06:31:45.531Z",
     "date": "2026-11-21",
     "direction": "decrease",
@@ -7934,5 +7918,21 @@
     "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-k200-black-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T121022.533-500x491.png",
     "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-21T04:54:15.609Z",
+    "date": "2026-12-21",
+    "direction": "decrease",
+    "id": 52319,
+    "name": "FANTECH NOVA II WGP16 D Wireless Bluetooth Game Controller (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-NOVA-II-WGP16-D-WIRELESS-BLUETOO",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 15000,
+    "value": 15000,
+    "permalink": "https://pcbuilders.lk/fantech-nova-ii-wgp16-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T122637.375.png",
+    "categories": "Game Controllers, Gaming Peripherals"
   }
 ]
