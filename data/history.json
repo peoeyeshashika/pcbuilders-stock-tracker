@@ -6141,8 +6141,21 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T11:10:17.234Z",
+    "generated_at": "2026-12-21T11:12:14.153Z",
     "decreases": [
+      {
+        "id": 53808,
+        "name": "Chuwi CoreBook Air PLUS-H Ryzen 7 H 255 LAPTOP (2 YEARS WARRANTY)",
+        "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-PLUS-H-RYZEN-7-H-255-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 235000,
+        "value": 235000,
+        "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
+        "categories": "New Laptops, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png"
+      },
       {
         "id": 55915,
         "name": "MSI H610M S Pro (WIFI) DDR4 Motherboard (3 Years Warranty)",
@@ -6315,14 +6328,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 0,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 0,
-      "decrease_value": 218100,
+      "decrease_value": 453100,
       "increase_value": 0,
-      "net_units": -13,
-      "net_value": -218100
+      "net_units": -14,
+      "net_value": -453100
     }
   }
 ]
