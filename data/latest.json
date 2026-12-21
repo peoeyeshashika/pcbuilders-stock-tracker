@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T06:48:15.449Z",
+  "scraped_at": "2026-12-21T06:50:22.041Z",
   "counts": {
-    "products": 1319,
-    "qty_known": 503,
+    "products": 1317,
+    "qty_known": 502,
     "qty_hidden": 41,
-    "backorder": 775,
+    "backorder": 774,
     "out_of_stock": 0,
-    "sum_qty": 1143,
-    "total_value": 30908090
+    "sum_qty": 1142,
+    "total_value": 30860590
   },
   "products": [
     {
@@ -5005,21 +5005,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-05-26T113709.597.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 48443,
-      "name": "MSI Pro MP273 E14A 27 Inch 144Hz 1ms FHD IPS Productivity Monitors Monitor (3 YEARS WARRANTY)",
-      "sku": "0003171",
-      "permalink": "https://pcbuilders.lk/msi-pro-mp273/",
-      "price_lkr": 47500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-28T160029.959.png",
-      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 48384,
@@ -13525,21 +13510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
       "categories": "Laptop RAM, Laptops, Memory, PC Components"
-    },
-    {
-      "id": 55574,
-      "name": "T-CREATE EXPERT DDR5 48GB (24×2) 6000MT/s DESKTOP RAM (10 YEARS WARRANTY)",
-      "sku": "RAM-NEW-T-CREATE-EXPERT-DDR5-48GB-24X2-6000MT-S-",
-      "permalink": "https://pcbuilders.lk/t-ram-new-t-create-expert-ddr5-48gb-24x2-6000mt-s-48gb/",
-      "price_lkr": 250000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T114949.889.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 55565,
