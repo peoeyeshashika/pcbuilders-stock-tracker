@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T05:06:14.038Z",
+  "scraped_at": "2026-12-21T05:08:13.136Z",
   "counts": {
     "products": 1319,
-    "qty_known": 502,
+    "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 776,
+    "backorder": 775,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 30860590
+    "sum_qty": 1143,
+    "total_value": 30867090
   },
   "products": [
     {
@@ -3055,6 +3055,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-Photoroom-22-500x500.png",
       "categories": "Gaming Peripherals, Webcams"
+    },
+    {
+      "id": 61225,
+      "name": "MEETION MC16 Touch Control Studio Gaming Microphone black(1 YEAR WARRANTY)",
+      "sku": "ACC-NEW-MEETION-MC16-TOUCH-CONTROL-STUDIO-GAMING-MICR",
+      "permalink": "https://pcbuilders.lk/meetion-mic-new-meetion-mc16-studio-white-white/",
+      "price_lkr": 6500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-white-genuine-transparent.png",
+      "categories": "Gaming Peripherals"
     },
     {
       "id": 61216,
@@ -12384,21 +12399,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mc20-meetion-official.png",
-      "categories": "Gaming Peripherals"
-    },
-    {
-      "id": 61225,
-      "name": "MEETION MC16 Touch Control Studio Gaming Microphone White (1 YEAR WARRANTY)",
-      "sku": "MIC-NEW-MEETION-MC16-STUDIO-WHITE",
-      "permalink": "https://pcbuilders.lk/meetion-mc16-touch-control-studio-gaming-microphone-white-1-year-warranty/",
-      "price_lkr": 6500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/meetion-mc16-white-genuine-transparent.png",
       "categories": "Gaming Peripherals"
     },
     {
