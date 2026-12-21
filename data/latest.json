@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T04:24:12.648Z",
+  "scraped_at": "2026-12-21T04:26:13.334Z",
   "counts": {
-    "products": 1318,
-    "qty_known": 501,
+    "products": 1319,
+    "qty_known": 502,
     "qty_hidden": 41,
     "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1141,
-    "total_value": 30625090
+    "sum_qty": 1144,
+    "total_value": 30880090
   },
   "products": [
     {
@@ -5710,6 +5710,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview.png",
       "categories": "Case Fans, PC Components"
+    },
+    {
+      "id": 43037,
+      "name": "SAMSUNG 990 PRO PCIe 4.0 NVMe SSD 1TB (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-SAMSUNG-990-PRO-4-0-1TB",
+      "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-4-0-1tb-1tb/",
+      "price_lkr": 85000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/eI6GXeGCn7etNm5vHhEB4EDcYGXJnbxRRMWVUBRC-500x500.webp",
+      "categories": "Storage, NVMe SSD, PC Components"
     },
     {
       "id": 42977,
