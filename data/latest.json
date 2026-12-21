@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T06:50:22.041Z",
+  "scraped_at": "2026-12-21T06:52:18.261Z",
   "counts": {
     "products": 1317,
-    "qty_known": 502,
+    "qty_known": 501,
     "qty_hidden": 41,
-    "backorder": 774,
+    "backorder": 775,
     "out_of_stock": 0,
-    "sum_qty": 1142,
-    "total_value": 30860590
+    "sum_qty": 1141,
+    "total_value": 30845590
   },
   "products": [
     {
@@ -4900,21 +4900,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 48693,
-      "name": "Jungle Leopard GALAXY V2 DGT FORWARD 3 in 1 FAN WHITE KIT (6 MONTHS WARRANTY)",
-      "sku": "COOL-NEW-JUNGLE-LEOPARD-GALAXY-V2-DGT-FORWARD-3-I-2",
-      "permalink": "https://pcbuilders.lk/jungle-cool-new-jungle-leopard-galaxy-v2-dgt-forward-3-i-2-white/",
-      "price_lkr": 15000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T152354.735-500x491.png",
-      "categories": "Case Fans, PC Components"
     },
     {
       "id": 48688,
@@ -13510,6 +13495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T154147.550.png",
       "categories": "Laptop RAM, Laptops, Memory, PC Components"
+    },
+    {
+      "id": 55574,
+      "name": "T-CREATE EXPERT DDR5 48GB (24×2) 6000MT/s DESKTOP RAM (10 YEARS WARRANTY)",
+      "sku": "RAM-NEW-T-CREATE-EXPERT-DDR5-48GB-24X2-6000MT-S-",
+      "permalink": "https://pcbuilders.lk/t-ram-new-t-create-expert-ddr5-48gb-24x2-6000mt-s-48gb/",
+      "price_lkr": 250000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-19T114949.889.png",
+      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 55565,
