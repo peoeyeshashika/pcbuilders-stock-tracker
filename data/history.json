@@ -6141,7 +6141,7 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T10:04:23.259Z",
+    "generated_at": "2026-12-21T10:06:22.006Z",
     "decreases": [
       {
         "id": 62628,
@@ -6235,6 +6235,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x500.png"
       },
       {
+        "id": 49804,
+        "name": "UGREEN 20W Type-C Fast Charger Set With Type-C to Type-C 1 Meter Cable – CD137 – 45438 (18 Months Warranty)",
+        "sku": "GEN-NEW-UGREEN-20W-TYPE-C-FAST-CHARGER-SET-TYPE-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5700,
+        "value": 5700,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-20w-type-c-fast-charger-set-type/",
+        "categories": "Chargers, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-08T112615.187.png"
+      },
+      {
         "id": 66285,
         "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
         "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
@@ -6263,14 +6276,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 10,
       "increase_items": 0,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 0,
-      "decrease_value": 159900,
+      "decrease_value": 165600,
       "increase_value": 0,
-      "net_units": -9,
-      "net_value": -159900
+      "net_units": -10,
+      "net_value": -165600
     }
   }
 ]
