@@ -7998,5 +7998,37 @@
     "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png",
     "categories": "New Laptops, Laptops"
+  },
+  {
+    "at": "2026-12-21T11:20:15.498Z",
+    "date": "2026-12-21",
+    "direction": "decrease",
+    "id": 66885,
+    "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 89000,
+    "value": 89000,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x417.png",
+    "categories": "Motherboards"
+  },
+  {
+    "at": "2026-12-21T11:20:15.498Z",
+    "date": "2026-12-21",
+    "direction": "decrease",
+    "id": 48600,
+    "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+    "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 96000,
+    "value": 96000,
+    "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png",
+    "categories": "Desktop RAM, Memory, PC Components"
   }
 ]

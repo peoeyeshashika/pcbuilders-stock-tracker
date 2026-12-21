@@ -6141,7 +6141,7 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T11:18:14.477Z",
+    "generated_at": "2026-12-21T11:20:15.550Z",
     "decreases": [
       {
         "id": 53808,
@@ -6155,6 +6155,32 @@
         "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
         "categories": "New Laptops, Laptops",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png"
+      },
+      {
+        "id": 48600,
+        "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 96000,
+        "value": 96000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png"
+      },
+      {
+        "id": 66885,
+        "name": "ASROCK B850 Challenger WiFi White MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B850-CHALLENGER-WIFI-WHITE",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 89000,
+        "value": 89000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi-copy/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Challenger-WiFi-WhiteL1-1-500x417.png"
       },
       {
         "id": 55915,
@@ -6328,14 +6354,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 16,
       "increase_items": 0,
-      "decrease_units": 14,
+      "decrease_units": 16,
       "increase_units": 0,
-      "decrease_value": 453100,
+      "decrease_value": 638100,
       "increase_value": 0,
-      "net_units": -14,
-      "net_value": -453100
+      "net_units": -16,
+      "net_value": -638100
     }
   }
 ]
