@@ -6141,8 +6141,21 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T10:48:15.181Z",
+    "generated_at": "2026-12-21T10:50:18.968Z",
     "decreases": [
+      {
+        "id": 55915,
+        "name": "MSI H610M S Pro (WIFI) DDR4 Motherboard (3 Years Warranty)",
+        "sku": "MB-NEW-MSI-H610M-S-PRO-WIFI-DDR4",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 38500,
+        "value": 38500,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h610m-s-pro-wifi-ddr4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-25T120458.473.png"
+      },
       {
         "id": 62628,
         "name": "AOC 24B30H2 23.8″ FHD IPS 120Hz MONITOR (3 YEARS WARRANTY)",
@@ -6222,6 +6235,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png"
       },
       {
+        "id": 66824,
+        "name": "Fantech ATOM104S MK878S YORU EDITION RGB Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM104S-MK878S-YORU-EDITION-RGB-MECH",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 9000,
+        "value": 9000,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom104s-mk878s-yoru-edition-rgb-mech/",
+        "categories": "Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x500.png"
+      },
+      {
         "id": 67134,
         "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
@@ -6289,14 +6315,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 13,
       "increase_items": 0,
-      "decrease_units": 11,
+      "decrease_units": 13,
       "increase_units": 0,
-      "decrease_value": 170600,
+      "decrease_value": 218100,
       "increase_value": 0,
-      "net_units": -11,
-      "net_value": -170600
+      "net_units": -13,
+      "net_value": -218100
     }
   }
 ]
