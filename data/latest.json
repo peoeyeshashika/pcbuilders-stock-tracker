@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T12:28:18.197Z",
+  "scraped_at": "2026-12-21T12:30:19.650Z",
   "counts": {
     "products": 1310,
     "qty_known": 493,
@@ -17926,9 +17926,9 @@
       "name": "Intel Core Ultra 9 Processor 285K (24 Threads , 24 Cores ) Processor (TRAY) (3 YEARS WARRANTY)",
       "sku": "0002657",
       "permalink": "https://pcbuilders.lk/intel-ultra-9/",
-      "price_lkr": 192000,
+      "price_lkr": 192500,
       "is_in_stock": true,
-      "stock_text": "",
+      "stock_text": "Available on backorder",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
