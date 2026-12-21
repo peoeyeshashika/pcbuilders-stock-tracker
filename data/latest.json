@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T07:54:12.608Z",
+  "scraped_at": "2026-12-21T07:56:21.040Z",
   "counts": {
     "products": 1313,
-    "qty_known": 501,
+    "qty_known": 496,
     "qty_hidden": 41,
-    "backorder": 771,
+    "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1141,
-    "total_value": 30845590
+    "sum_qty": 1130,
+    "total_value": 30551190
   },
   "products": [
     {
@@ -100,21 +100,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-08T113602.800.png",
       "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 67248,
-      "name": "MSI RX 6600 XT MECH 2X 8GB OC GRAPHIC CARD (USED ITEM)",
-      "sku": "GPU-USED-MSI-RX-6600-XT-MECH-2X-8GB-OC",
-      "permalink": "https://pcbuilders.lk/used-msi-rx-6600-xt-8gb/",
-      "price_lkr": 80000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/product_16276104188b8e1e4ebf019790c2005b1f5603f29e-500x400.png",
-      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 67243,
@@ -258,8 +243,8 @@
       "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-black/",
       "price_lkr": 6800,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -993,8 +978,8 @@
       "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
       "price_lkr": 5600,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -1878,8 +1863,8 @@
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc103m-argb-micro-tower-case/",
       "price_lkr": 12500,
       "is_in_stock": true,
-      "stock_text": "9 in stock",
-      "qty": 9,
+      "stock_text": "8 in stock",
+      "qty": 8,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -2283,8 +2268,8 @@
       "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
       "price_lkr": 33000,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -3327,21 +3312,6 @@
       "categories": "Gaming Peripherals, Microphones"
     },
     {
-      "id": 61040,
-      "name": "FANTECH YARI E WG14E WIRELESS GAMING MOUSE (6 MONTHS WARRANTY)",
-      "sku": "MOU-NEW-FANTECH-YARI-E-WG14E-WIRELESS-GAMING",
-      "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-yari-e-wg14e-wireless-gaming/",
-      "price_lkr": 9500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/5qG1QjE969UvDF7ddsxo47kK3mpP3nsSfXVEC80X.webp",
-      "categories": "Gaming Peripherals, Mouse"
-    },
-    {
       "id": 60999,
       "name": "KINGSTON 16GB FURY DDR4-2666 MT/s CL18 KF426C16BB/16 (1 YEARS WARRANTY)",
       "sku": "RAM-NEW-KINGSTON-16GB-FURY-DDR4-2666-MT-S-CL18-KF426C",
@@ -4368,8 +4338,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
       "price_lkr": 27000,
       "is_in_stock": true,
-      "stock_text": "7 in stock",
-      "qty": 7,
+      "stock_text": "6 in stock",
+      "qty": 6,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -5545,21 +5515,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/Gemini_Generated_Image_qmtlxaqmtlxaqmtl-500x333.png",
       "categories": "Action Figures"
-    },
-    {
-      "id": 43919,
-      "name": "256GB NVME (USED ITEM)",
-      "sku": "SSD-USED-256GB-NVME",
-      "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-nvme-256gb/",
-      "price_lkr": 12500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-27T204701.730-500x375.png",
-      "categories": "NVMe SSD, PC Components, Storage"
     },
     {
       "id": 43832,
@@ -6963,8 +6918,8 @@
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
       "price_lkr": 22500,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7405,21 +7360,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-2026-08-04T155417.626.png",
       "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 23023,
-      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (USED ITEM)",
-      "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR4-320",
-      "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
-      "price_lkr": 38000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
-      "categories": "Desktop RAM, Memory, PC Components"
     },
     {
       "id": 22723,
@@ -7884,21 +7824,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/ASROCK-FM2A68M-DG3-Motherboard-1.png",
-      "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 18881,
-      "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "0002570",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
-      "price_lkr": 47000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
       "categories": "AMD, PC Components, Processors"
     },
     {
@@ -16512,6 +16437,66 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
+      "id": 37072,
+      "name": "ANTEC SF850X 850W ATX3.1 80+ GOLD Power Supply (7 YEARS WARRANTY)",
+      "sku": "PSU-NEW-ANTEC-SF850X-850W-ATX3-1-80-GOLD",
+      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-sf850x-850w-atx3-1-80-gold-gold/",
+      "price_lkr": 45000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-18T165105.044.png",
+      "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 37069,
+      "name": "ANTEC HCG 1200W PRO PCIe 5.1 ATX3.1 80+ PLATINUM Full Modular Power Supply (10 YEARS WARRANTY)",
+      "sku": "PSU-NEW-ANTEC-HCG-1200W-PRO-5-1-ATX3-1-80-PLATIN",
+      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-hcg-1200w-pro-5-1-atx3-1-80-platin/",
+      "price_lkr": 84500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/r2PpVeQC6Uy9tI4rWVDGzWyCwW9yItSG1rS2pikB-removebg-preview.png",
+      "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 37065,
+      "name": "ANTEC HCG 1000W PRO PCIe 5 ATX3.1 80+ PLATINUM Full Modular Power supply (10 YEARS WARRANTY)",
+      "sku": "PSU-NEW-ANTEC-HCG-1000W-PRO-5-ATX3-1-80-PLATINUM",
+      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-hcg-1000w-pro-5-atx3-1-80-platinum/",
+      "price_lkr": 74500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/i7BtyEyqXsmjMkl5A6yv7N4WZMOfzfol2e76mGUB-removebg-preview.png",
+      "categories": "Power Supplies, PC Components"
+    },
+    {
+      "id": 37059,
+      "name": "KOORUI 32″ S3241XO 4K OLED True Black 240Hz MONITORS (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-KOORUI-32-S3241XO-4K-OLED-TRUE-BLACK-240",
+      "permalink": "https://pcbuilders.lk/koorui-32-black/",
+      "price_lkr": 320000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-18T134710.600.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 36746,
       "name": "KOORUI G2711P 27 Inch FHD Gaming Monitor (3 YEARS WARRANTY)",
       "sku": "MON-NEW-KOORUI-G2711P-27-INCH-FHD",
@@ -18012,6 +17997,21 @@
       "categories": "AMD, PC Components, Processors"
     },
     {
+      "id": 26101,
+      "name": "SAMSUNG 990 PRO 2TB PCIE 4.0 NVME M.2 SSD (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-SAMSUNG-990-PRO-2TB-4-0-NVME-2",
+      "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-2tb-4-0-nvme-2-2tb/",
+      "price_lkr": 158500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-11-1-500x375.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
+    {
       "id": 26030,
       "name": "DELL LATITUDE 7470 14.0″ INTEL CORE I5 6TH GEN 16GB RAM 256GB NVME SSD LAPTOP (USED ITEM) (1 MONTH WARRANTY)",
       "sku": "GEN-USED-DELL-LATITUDE-E7470-LAPTOP",
@@ -19224,7 +19224,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
-      "categories": "PC Components, Processors, AMD"
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 18880,
@@ -19710,5 +19710,5 @@
   "baseline": false,
   "previous_date": "2026-12-21 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 6
 }

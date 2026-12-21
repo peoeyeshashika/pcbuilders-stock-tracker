@@ -6141,8 +6141,21 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T07:54:12.654Z",
+    "generated_at": "2026-12-21T07:56:21.085Z",
     "decreases": [
+      {
+        "id": 62628,
+        "name": "AOC 24B30H2 23.8″ FHD IPS 120Hz MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-AOC-24B30H2",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png"
+      },
       {
         "id": 41811,
         "name": "Thermaltake Toughpower GT 750w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
@@ -6157,6 +6170,32 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
       },
       {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
+      },
+      {
+        "id": 28030,
+        "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "0001897",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png"
+      },
+      {
         "id": 52319,
         "name": "FANTECH NOVA II WGP16 D Wireless Bluetooth Game Controller (6 MONTHS WARRANTY)",
         "sku": "GEN-NEW-FANTECH-NOVA-II-WGP16-D-WIRELESS-BLUETOO",
@@ -6168,6 +6207,45 @@
         "permalink": "https://pcbuilders.lk/fantech-nova-ii-wgp16-2/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T122637.375.png"
+      },
+      {
+        "id": 64855,
+        "name": "Gamdias Aura GC103M ARGB Micro-Tower Case",
+        "sku": "0003391",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc103m-argb-micro-tower-case/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png"
+      },
+      {
+        "id": 67134,
+        "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 6800,
+        "value": 6800,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/8670e444-5182-4fca-878c-9255ec65b8e7_removalai_preview-500x500.png"
+      },
+      {
+        "id": 66285,
+        "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
+        "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5600,
+        "value": 5600,
+        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
+        "categories": "Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
       },
       {
         "id": 48636,
@@ -6185,14 +6263,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 3,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 52500,
+      "decrease_value": 159900,
       "increase_value": 0,
-      "net_units": -3,
-      "net_value": -52500
+      "net_units": -9,
+      "net_value": -159900
     }
   }
 ]
