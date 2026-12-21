@@ -6141,7 +6141,7 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T17:34:13.079Z",
+    "generated_at": "2026-12-21T17:36:15.578Z",
     "decreases": [
       {
         "id": 53808,
@@ -6300,6 +6300,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/Fantech_ATOM104S_MK878S_YORU_EDITION_RGB_Mechanical_Gaming_Keyboard-500x500.png"
       },
       {
+        "id": 51651,
+        "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      },
+      {
         "id": 67134,
         "name": "LOVINGCOOL LC AP300 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK",
@@ -6367,14 +6380,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 18,
       "increase_items": 0,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 0,
-      "decrease_value": 648100,
+      "decrease_value": 656600,
       "increase_value": 0,
-      "net_units": -17,
-      "net_value": -648100
+      "net_units": -18,
+      "net_value": -656600
     }
   }
 ]
