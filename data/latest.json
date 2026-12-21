@@ -1,14 +1,14 @@
 {
   "date": "2026-12-21",
-  "scraped_at": "2026-12-21T10:06:21.954Z",
+  "scraped_at": "2026-12-21T10:08:15.975Z",
   "counts": {
     "products": 1313,
     "qty_known": 496,
     "qty_hidden": 41,
     "backorder": 776,
     "out_of_stock": 0,
-    "sum_qty": 1129,
-    "total_value": 30545490
+    "sum_qty": 1128,
+    "total_value": 30540490
   },
   "products": [
     {
@@ -303,8 +303,8 @@
       "permalink": "https://pcbuilders.lk/r8-hs-new-r8-headset-h06-wired-gaming-headset/",
       "price_lkr": 5000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,

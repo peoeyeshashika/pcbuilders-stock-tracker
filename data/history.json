@@ -6141,7 +6141,7 @@
   {
     "date": "2026-12-21",
     "compared_to": "2026-12-21 open",
-    "generated_at": "2026-12-21T10:06:22.006Z",
+    "generated_at": "2026-12-21T10:08:16.010Z",
     "decreases": [
       {
         "id": 62628,
@@ -6261,6 +6261,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
       },
       {
+        "id": 67071,
+        "name": "R8 HEADSET – H06 wired gaming headset (6 MONTHS WARRANTY)",
+        "sku": "HS-NEW-R8-HEADSET-H06-WIRED-GAMING-HEADSET",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/r8-hs-new-r8-headset-h06-wired-gaming-headset/",
+        "categories": "Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/R8-h06-wired-gaming-headset-–-rgb-surround-sound-mic-50mm-drivers-2m-cable-3-5mm-usb-500x500.png"
+      },
+      {
         "id": 48636,
         "name": "Jungle Leopard K200 CPU Cooler BLACK (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-JUNGLE-LEOPARD-K200-BLACK",
@@ -6276,14 +6289,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 0,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 0,
-      "decrease_value": 165600,
+      "decrease_value": 170600,
       "increase_value": 0,
-      "net_units": -10,
-      "net_value": -165600
+      "net_units": -11,
+      "net_value": -170600
     }
   }
 ]
