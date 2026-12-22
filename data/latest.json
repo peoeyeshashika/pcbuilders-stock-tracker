@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T11:06:29.834Z",
+  "scraped_at": "2026-12-22T11:08:20.395Z",
   "counts": {
-    "products": 1337,
-    "qty_known": 498,
+    "products": 1336,
+    "qty_known": 497,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1117,
-    "total_value": 30929290
+    "sum_qty": 1116,
+    "total_value": 30913290
   },
   "products": [
     {
@@ -7330,21 +7330,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/09/image-removebg-preview-2024-09-30T170638.653.png",
       "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 24180,
-      "name": "ANTEC SYMPHONY 360 ARGB AIO LIQUID CPU COOLER – WHITE (USED ITEM)",
-      "sku": "COOL-USED-ANTEC-SYMPHONY-360-ARGB-AIO-LIQUID&#8212;WHI",
-      "permalink": "https://pcbuilders.lk/used-antec-cool-used-antec-symphony-360-argb-aio-liquid-whi-white/",
-      "price_lkr": 16000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3-removebg-preview-500x383.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
       "id": 24085,
