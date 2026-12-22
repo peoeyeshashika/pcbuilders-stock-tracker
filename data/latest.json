@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T07:33:57.443Z",
+  "scraped_at": "2026-12-22T07:35:58.423Z",
   "counts": {
     "products": 1343,
-    "qty_known": 502,
+    "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 800,
+    "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1131,
-    "total_value": 31924890
+    "sum_qty": 1133,
+    "total_value": 31964890
   },
   "products": [
     {
@@ -7197,6 +7197,21 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 25478,
+      "name": "ADDLINK ADDGAME SPIDER 4 8GB DDR4-3200MHZ MEMORY (USED ITEM)",
+      "sku": "RAM-USED-ADDLINK-ADDGAME-SPIDER-4-8GB-DDR4-3200MH",
+      "permalink": "https://pcbuilders.lk/used-addlink-ram-used-addlink-addgame-spider-4-8gb-ddr4-3200mh-8gb/",
+      "price_lkr": 20000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.0.png",
+      "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
       "id": 25495,
       "name": "CABLE –  LAPTOP POWER CABLE",
       "sku": "ACC-NEW-CABLE&#8212;LAPTOP-POWER-CABLE",
@@ -8994,21 +9009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68230-1-500x500.png",
-      "categories": "Printers &amp; Supplies, Toners &amp; Inks"
-    },
-    {
-      "id": 68226,
-      "name": "Canon CL-741 Ink Cartridge",
-      "sku": "CANON-CL-741-INK-CARTRIDGE-COCTCNCL741",
-      "permalink": "https://pcbuilders.lk/canon-cl-741-ink-cartridge/",
-      "price_lkr": 12500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68226-1-500x500.png",
       "categories": "Printers &amp; Supplies, Toners &amp; Inks"
     },
     {
