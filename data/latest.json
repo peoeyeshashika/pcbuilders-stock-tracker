@@ -1,16 +1,31 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T12:20:36.239Z",
+  "scraped_at": "2026-12-22T12:22:17.404Z",
   "counts": {
     "products": 1336,
     "qty_known": 497,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1128,
-    "total_value": 31206590
+    "sum_qty": 1137,
+    "total_value": 31775590
   },
   "products": [
+    {
+      "id": 69257,
+      "name": "TEAM GROUP MP44Q M.2 PCIe 4.0 SSD (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-TEAM-GROUP-MP44Q-M-2-PCIE-4-0-SSD",
+      "permalink": "https://pcbuilders.lk/team-ssd-new-team-group-mp44q-m-2-pcie-4-0-ssd-1tb/",
+      "price_lkr": 59000,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1tb_01-500x500.png",
+      "categories": "NVMe SSD"
+    },
     {
       "id": 69227,
       "name": "PNY 3200MHz DDR4 Desktop Memory (5 YEARS WARRANTY)",
@@ -2995,21 +3010,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T154557.861.png",
       "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 61629,
-      "name": "THERMALRIGHT AQUA ELITE 240 WHITE COOLER (3 YEARS WARRANTY)",
-      "sku": "COOL-TR-AE-240-WH",
-      "permalink": "https://pcbuilders.lk/thermalright-aqua-elite-240-white-cooler/",
-      "price_lkr": 21000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-white-cooler-official-500x500.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 61629,
