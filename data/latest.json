@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T08:02:06.620Z",
+  "scraped_at": "2026-12-22T08:04:13.485Z",
   "counts": {
     "products": 1342,
-    "qty_known": 503,
+    "qty_known": 504,
     "qty_hidden": 41,
-    "backorder": 798,
+    "backorder": 797,
     "out_of_stock": 0,
-    "sum_qty": 1133,
-    "total_value": 31958890
+    "sum_qty": 1135,
+    "total_value": 31975890
   },
   "products": [
     {
@@ -360,7 +360,7 @@
       "id": 67024,
       "name": "R8 keyboard – 1901 Gaming Keyboard (6 months warranty)",
       "sku": "GEN-NEW-R8-KEYBOARD-1901",
-      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-1801-copy/",
+      "permalink": "https://pcbuilders.lk/r8-gen-new-r8-keyboard-1901/",
       "price_lkr": 2000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
@@ -6012,6 +6012,21 @@
       "categories": "Earbuds, Mobile, Mobile Accessories"
     },
     {
+      "id": 40535,
+      "name": "Baseus Bass BD1 TWS True Wireless Earbuds Starlight Off-White (1 YEAR WARRANTY)",
+      "sku": "GEN-NEW-BASEUS-BASS-BD1-TWS-TRUE-WIRELESS-EARBUD",
+      "permalink": "https://pcbuilders.lk/baseus-bass-bd1-white/",
+      "price_lkr": 8500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T101226.073.png",
+      "categories": "Earbuds, Mobile, Mobile Accessories"
+    },
+    {
       "id": 39918,
       "name": "Raidmax Infinita i803 ARGB Mid-Tower Gaming Case",
       "sku": "0003015",
@@ -8590,21 +8605,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX41C86982-500x500.png",
       "categories": "Laptops, New Laptops"
-    },
-    {
-      "id": 69107,
-      "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (USED ITEM)",
-      "sku": "COOL-USED-MSI-MAG-CORELIQUID-ARGB-A13-360MM-CPU-BLACK",
-      "permalink": "https://pcbuilders.lk/used-msi-cool-used-msi-mag-coreliquid-argb-a13-360mm-cpu-black-black/",
-      "price_lkr": 24000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
-      "categories": "Liquid Coolers, CPU Cooling"
     },
     {
       "id": 69092,
