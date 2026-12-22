@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T07:10:18.217Z",
+  "scraped_at": "2026-12-22T07:12:54.365Z",
   "counts": {
-    "products": 1341,
-    "qty_known": 501,
+    "products": 1342,
+    "qty_known": 502,
     "qty_hidden": 41,
     "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1130,
-    "total_value": 31715390
+    "sum_qty": 1131,
+    "total_value": 31815390
   },
   "products": [
     {
@@ -6700,6 +6700,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-57.png",
       "categories": "Speakers and Sound, Gaming Peripherals"
+    },
+    {
+      "id": 31914,
+      "name": "PALIT RTX 3060 TI 8GB GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-PALIT-RTX-3060-TI-8GB",
+      "permalink": "https://pcbuilders.lk/used-palit-rtx-3060-ti-8gb/",
+      "price_lkr": 100000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/p03875_bigimage_17145fa0c4602f661-500x322.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 31644,
