@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T05:00:41.328Z",
+  "scraped_at": "2026-12-22T05:02:33.320Z",
   "counts": {
     "products": 1335,
     "qty_known": 496,
@@ -8,7 +8,7 @@
     "backorder": 798,
     "out_of_stock": 0,
     "sum_qty": 1120,
-    "total_value": 30658890
+    "total_value": 30648890
   },
   "products": [
     {
@@ -2611,7 +2611,7 @@
       "name": "CORSAIR Vengeance RGB RS DDR5 16GB (2x8GB) 5200MHz MEMORY KIT (10 YEARS WARRANTY)",
       "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-RS DDR5-16GB-16X2-5200MHZ",
       "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-rs-ddr5-16gb-16x2-5200mhz-16gb/",
-      "price_lkr": 105000,
+      "price_lkr": 100000,
       "is_in_stock": true,
       "stock_text": "2 in stock",
       "qty": 2,
