@@ -6393,7 +6393,7 @@
   {
     "date": "2026-12-22",
     "compared_to": "2026-12-22 open",
-    "generated_at": "2026-12-22T06:55:49.304Z",
+    "generated_at": "2026-12-22T06:57:46.681Z",
     "decreases": [
       {
         "id": 25096,
@@ -6433,6 +6433,19 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
         "categories": "Motherboards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
+      },
+      {
+        "id": 52332,
+        "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
+        "sku": "GEN-NEW-FANTECH-ZENITH-PRO-WGP18-WIRELESS-GAME",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 13000,
+        "value": 13000,
+        "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
+        "categories": "Game Controllers, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x489.png"
       },
       {
         "id": 64855,
@@ -6516,14 +6529,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 1,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 1,
-      "decrease_value": 129000,
+      "decrease_value": 142000,
       "increase_value": 20000,
-      "net_units": -7,
-      "net_value": -109000
+      "net_units": -8,
+      "net_value": -122000
     }
   }
 ]
