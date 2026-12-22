@@ -8030,5 +8030,37 @@
     "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-x9-thor-wired-gaming-rgb-mouse/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-22T11:00:51.299Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 62628,
+    "name": "AOC 24B30H2 23.8″ FHD IPS 120Hz MONITOR (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-AOC-24B30H2",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 33000,
+    "value": 33000,
+    "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png",
+    "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-22T11:00:51.299Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 53887,
+    "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 43500,
+    "value": 43500,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
