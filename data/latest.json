@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T07:13:44.114Z",
+  "scraped_at": "2026-12-22T07:15:56.420Z",
   "counts": {
     "products": 1342,
     "qty_known": 502,
     "qty_hidden": 41,
     "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1132,
-    "total_value": 31925390
+    "sum_qty": 1131,
+    "total_value": 31924890
   },
   "products": [
     {
@@ -7308,8 +7308,8 @@
       "permalink": "https://pcbuilders.lk/computer-4/",
       "price_lkr": 500,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
