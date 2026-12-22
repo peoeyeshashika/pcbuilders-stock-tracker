@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T15:22:20.251Z",
+  "scraped_at": "2026-12-22T15:24:19.100Z",
   "counts": {
-    "products": 1340,
+    "products": 1341,
     "qty_known": 498,
     "qty_hidden": 41,
-    "backorder": 801,
+    "backorder": 802,
     "out_of_stock": 0,
     "sum_qty": 1139,
     "total_value": 31819090
@@ -8097,6 +8097,36 @@
       "categories": "Other Cables, Cables &amp; Adapters"
     },
     {
+      "id": 69271,
+      "name": "TEAM X1 USB 3.2 GEN1 DUAL DRIVE 256GB (3 YEARS WARRANTY)",
+      "sku": "GEN-NEW-TEAM-X1-USB-3-2-GEN1-DUAL-DRIVE-256GB",
+      "permalink": "https://pcbuilders.lk/team-x1-usb-3-2-gen1-dual-drive-256gb-3-years-warranty/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/team-x1-usb-3-2-gen1-dual-drive-256gb.png",
+      "categories": "USB Flash Drives, PC Components, Storage"
+    },
+    {
+      "id": 69267,
+      "name": "TEAM X1 USB 3.2 GEN1 DUAL DRIVE 128GB (3 YEARS WARRANTY)",
+      "sku": "GEN-NEW-TEAM-X1-USB-3-2-GEN1-DUAL-DRIVE-128GB",
+      "permalink": "https://pcbuilders.lk/team-x1-usb-3-2-gen1-dual-drive-128gb-3-years-warranty/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/team-x1-usb-3-2-gen1-dual-drive-128gb.png",
+      "categories": "USB Flash Drives, PC Components, Storage"
+    },
+    {
       "id": 69264,
       "name": "TEAMGROUP MP44L 500GB M.2 PCIe 4.0 NVMe SSD (3 YEARS WARRANTY)",
       "sku": "SSD-NEW-TEAMGROUP-MP44L-500GB-M2-PCIE4-NVME",
@@ -10494,21 +10524,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-68CEGACBMY-hero-500x500.jpg",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
-      "id": 67638,
-      "name": "Lenovo Legion Pro 34WD-10 34″ WQHD 240Hz Curved OLED Gaming Monitor – 67C9UAC1MY (3 YEARS WARRANTY)",
-      "sku": "67C9UAC1MY",
-      "permalink": "https://pcbuilders.lk/lenovo-67c9uac1my/",
-      "price_lkr": 363204,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-67C9UAC1MY-hero-500x500.jpg",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
