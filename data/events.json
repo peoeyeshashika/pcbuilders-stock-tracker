@@ -7902,5 +7902,21 @@
     "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-a-pro/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-22T06:07:16.302Z",
+    "date": "2026-12-22",
+    "direction": "increase",
+    "id": 69227,
+    "name": "PNY 3200MHz DDR4 Desktop Memory (5 YEARS WARRANTY)",
+    "sku": "RAM-NEW-PNY-3200MHZ-DDR4-DESKTOP-MEMORY",
+    "from": 1,
+    "to": 4,
+    "delta": 3,
+    "price_lkr": 45000,
+    "value": 135000,
+    "permalink": "https://pcbuilders.lk/pny-ram-new-pny-3200mhz-ddr4-desktop-memory/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/pny-performance-ddr4-desktop-memory-3200mhz-ra-1-500x500.png",
+    "categories": "Desktop RAM"
   }
 ]
