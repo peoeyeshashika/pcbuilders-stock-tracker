@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T07:52:04.214Z",
+  "scraped_at": "2026-12-22T07:54:17.787Z",
   "counts": {
     "products": 1343,
-    "qty_known": 503,
+    "qty_known": 504,
     "qty_hidden": 41,
-    "backorder": 799,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1133,
-    "total_value": 31964890
+    "sum_qty": 1134,
+    "total_value": 31966890
   },
   "products": [
     {
@@ -355,6 +355,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-4-500x353.png",
       "categories": "Webcams"
+    },
+    {
+      "id": 67024,
+      "name": "R8 keyboard – 1901 Gaming Keyboard (6 months warranty)",
+      "sku": "GEN-NEW-R8-KEYBOARD-1901",
+      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-1801-copy/",
+      "price_lkr": 2000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x530.png",
+      "categories": "Combo Kits"
     },
     {
       "id": 67003,
@@ -11260,21 +11275,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/images-500x500.png",
       "categories": "Keyboards"
-    },
-    {
-      "id": 67024,
-      "name": "R8 keyboard – 1901 Gaming Keyboard (6 months warranty)",
-      "sku": "GEN-NEW-R8-KEYBOARD-1901",
-      "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-1801-copy/",
-      "price_lkr": 2000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/download-1-1-500x530.png",
-      "categories": "Combo Kits"
     },
     {
       "id": 67017,
