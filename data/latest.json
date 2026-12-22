@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T05:19:29.065Z",
+  "scraped_at": "2026-12-22T05:23:00.496Z",
   "counts": {
     "products": 1340,
-    "qty_known": 496,
+    "qty_known": 501,
     "qty_hidden": 41,
-    "backorder": 803,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1120,
-    "total_value": 30648890
+    "sum_qty": 1126,
+    "total_value": 30856890
   },
   "products": [
     {
@@ -4992,6 +4992,21 @@
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
+      "id": 48321,
+      "name": "ASUS TUF GAMING GTX 1660 SUPER OC 6GB GDDR6 GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-ASUS-TUF-GAMING-GTX-1660-SUPER-OC-6GB",
+      "permalink": "https://pcbuilders.lk/used-asus-gtx-1660-super-6gb-3/",
+      "price_lkr": 53000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-27T161139.209.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
       "id": 48231,
       "name": "Raidmax Infinita i800 ARGB Mid-Tower Gaming Case White",
       "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-ARGB-WHITE",
@@ -6897,6 +6912,21 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 28619,
+      "name": "AMD RYZEN 7 5700X PROCESSOR (USED ITEM)",
+      "sku": "CPU-USED-AMD-RYZEN-7-5700X",
+      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-7-5700x/",
+      "price_lkr": 45000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4856__1_-removebg-preview.png",
+      "categories": "AMD, PC Components, Processors"
+    },
+    {
       "id": 28375,
       "name": "HYPERX FURY 8GB DDR4 2666MHZ DRAM (DESKTOP MEMORY) (USED ITEM)",
       "sku": "RAM-USED-HYPERX-FURY-8GB-DDR4-2666MHZ-DRAM",
@@ -7167,14 +7197,29 @@
       "categories": "Power Cables, Cables &amp; Adapters"
     },
     {
+      "id": 25287,
+      "name": "H310 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-H310",
+      "permalink": "https://pcbuilders.lk/used-h310-mb-used-h310/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-10-26T164648.946.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 25206,
       "name": "MSI A520M – A PRO MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-MSI-A520M-A-PRO",
       "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-a-pro/",
       "price_lkr": 20000,
       "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7255,6 +7300,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
       "categories": "Power Cables, Cables &amp; Adapters"
+    },
+    {
+      "id": 24539,
+      "name": "ASUS GTX 1060 6GB GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-ASUS-GTX-1060-6GB",
+      "permalink": "https://pcbuilders.lk/used-asus-gtx-1060-6gb/",
+      "price_lkr": 43000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-22T123159.962.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 24385,
@@ -7495,6 +7555,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png",
       "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 20892,
+      "name": "INTEL I7 8700 8TH GEN PROCESSOR (USED ITEM)",
+      "sku": "CPU-USED-INTEL-I7-8700-8TH-GEN",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-i7-8700-8th-gen/",
+      "price_lkr": 32000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-54.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 20839,
@@ -19512,81 +19587,6 @@
       "categories": "PC Cases, PC Components"
     },
     {
-      "id": 19180,
-      "name": "CORSAIR ICUE H100I ELITE CAPELLIX XT 240MM LIQUID COOLER (3 YEARS WARRANTY)",
-      "sku": "0001466",
-      "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-icue-h100i-elite-capellix-xt-240/",
-      "price_lkr": 44000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19171,
-      "name": "CORSAIR HS65 SURROUND WIRED GAMING HEADSET-CARBON (1 YEAR WARRANTY)",
-      "sku": "HS-NEW-CORSAIR-HS65-SURROUND-WIRED-GAMING-HEADS",
-      "permalink": "https://pcbuilders.lk/corsair-hs65/",
-      "price_lkr": 30000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-21T232702.332.png",
-      "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 19170,
-      "name": "CORSAIR HS55 SURROUND GAMING HEADSET-CARBON (2 YEAR WARRANTY)",
-      "sku": "0001563",
-      "permalink": "https://pcbuilders.lk/corsair-hs55/",
-      "price_lkr": 27500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-21T232150.122.png",
-      "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 19125,
-      "name": "CORSAIR CX750 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
-      "sku": "0001898",
-      "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx750-certified/",
-      "price_lkr": 25500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T165009.045.png",
-      "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 19118,
-      "name": "CORSAIR 3000D RGB AIRFLOW MID-TOWER ATX CASE (2 YEARS WARRANTY)",
-      "sku": "CASE-NEW-CORSAIR-3000D-RGB-AIRFLOW-MID-TOWER-ATX-",
-      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-3000d-rgb-airflow-mid-tower-atx/",
-      "price_lkr": 38000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-16T150348.302.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
       "id": 18955,
       "name": "ARCTIC P12 PWM PST A-RGB (BLACK) FAN (6 YEARS WARRANTY)",
       "sku": "COOL-NEW-ARCTIC-P12-PWM-PST-A-RGB-BLACK-FAN",
@@ -20115,5 +20115,5 @@
   "baseline": false,
   "previous_date": "2026-12-22 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

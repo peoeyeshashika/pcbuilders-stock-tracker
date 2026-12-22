@@ -6393,7 +6393,7 @@
   {
     "date": "2026-12-22",
     "compared_to": "2026-12-22 open",
-    "generated_at": "2026-12-22T05:19:29.132Z",
+    "generated_at": "2026-12-22T05:23:00.578Z",
     "decreases": [
       {
         "id": 35639,
@@ -6409,16 +6409,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 25206,
+        "name": "MSI A520M – A PRO MOTHERBOARD (USED ITEM)",
+        "sku": "MB-USED-MSI-A520M-A-PRO",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 20000,
+        "value": 20000,
+        "permalink": "https://pcbuilders.lk/used-msi-mb-used-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      }
+    ],
     "totals": {
       "decrease_items": 1,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 1,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 8500,
-      "increase_value": 0,
-      "net_units": -1,
-      "net_value": -8500
+      "increase_value": 20000,
+      "net_units": 0,
+      "net_value": 11500
     }
   }
 ]
