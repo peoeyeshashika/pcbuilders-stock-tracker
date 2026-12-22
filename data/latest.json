@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T12:18:19.191Z",
+  "scraped_at": "2026-12-22T12:20:36.239Z",
   "counts": {
-    "products": 1335,
-    "qty_known": 496,
+    "products": 1336,
+    "qty_known": 497,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1127,
-    "total_value": 31185590
+    "sum_qty": 1128,
+    "total_value": 31206590
   },
   "products": [
     {
@@ -2995,6 +2995,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-15T154557.861.png",
       "categories": "PC Components, Power Supplies"
+    },
+    {
+      "id": 61629,
+      "name": "THERMALRIGHT AQUA ELITE 240 WHITE COOLER (3 YEARS WARRANTY)",
+      "sku": "COOL-TR-AE-240-WH",
+      "permalink": "https://pcbuilders.lk/thermalright-aqua-elite-240-white-cooler/",
+      "price_lkr": 21000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-white-cooler-official-500x500.png",
+      "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 61629,
