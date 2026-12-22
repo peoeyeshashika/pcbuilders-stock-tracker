@@ -8062,5 +8062,21 @@
     "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-22T14:10:26.093Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 65308,
+    "name": "UGREEN HDMI USB/Type-C 2K 30Hz USB Video Capture Card – CM629 – 15389 (18 MONTHS Warranty)",
+    "sku": "CAPTURE-NEW-UGREEN-HDMI-USB-TYPE-C-2K-30HZ-USB-VIDEO-CAPT",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 9000,
+    "value": 9000,
+    "permalink": "https://pcbuilders.lk/ugreen-capture-new-ugreen-hdmi-usb-type-c-2k-30hz-usb-video-capt/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T121357.045.png",
+    "categories": "Capture Cards"
   }
 ]

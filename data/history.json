@@ -6393,7 +6393,7 @@
   {
     "date": "2026-12-22",
     "compared_to": "2026-12-22 open",
-    "generated_at": "2026-12-22T14:08:20.777Z",
+    "generated_at": "2026-12-22T14:10:26.140Z",
     "decreases": [
       {
         "id": 53887,
@@ -6539,6 +6539,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png"
       },
       {
+        "id": 65308,
+        "name": "UGREEN HDMI USB/Type-C 2K 30Hz USB Video Capture Card – CM629 – 15389 (18 MONTHS Warranty)",
+        "sku": "CAPTURE-NEW-UGREEN-HDMI-USB-TYPE-C-2K-30HZ-USB-VIDEO-CAPT",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 9000,
+        "value": 9000,
+        "permalink": "https://pcbuilders.lk/ugreen-capture-new-ugreen-hdmi-usb-type-c-2k-30hz-usb-video-capt/",
+        "categories": "Capture Cards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T121357.045.png"
+      },
+      {
         "id": 51651,
         "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
         "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
@@ -6619,14 +6632,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 18,
       "increase_items": 0,
-      "decrease_units": 21,
+      "decrease_units": 22,
       "increase_units": 0,
-      "decrease_value": 456300,
+      "decrease_value": 465300,
       "increase_value": 0,
-      "net_units": -21,
-      "net_value": -456300
+      "net_units": -22,
+      "net_value": -465300
     }
   }
 ]

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T14:08:20.728Z",
+  "scraped_at": "2026-12-22T14:10:26.093Z",
   "counts": {
     "products": 1336,
     "qty_known": 498,
     "qty_hidden": 41,
     "backorder": 797,
     "out_of_stock": 0,
-    "sum_qty": 1140,
-    "total_value": 31828090
+    "sum_qty": 1139,
+    "total_value": 31819090
   },
   "products": [
     {
@@ -1608,8 +1608,8 @@
       "permalink": "https://pcbuilders.lk/ugreen-capture-new-ugreen-hdmi-usb-type-c-2k-30hz-usb-video-capt/",
       "price_lkr": 9000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20055,5 +20055,5 @@
   "baseline": false,
   "previous_date": "2026-12-22 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
