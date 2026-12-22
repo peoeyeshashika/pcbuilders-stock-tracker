@@ -1,16 +1,46 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T06:02:06.286Z",
+  "scraped_at": "2026-12-22T06:03:57.030Z",
   "counts": {
-    "products": 1342,
-    "qty_known": 501,
+    "products": 1343,
+    "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 800,
+    "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1126,
-    "total_value": 30856890
+    "sum_qty": 1137,
+    "total_value": 31776890
   },
   "products": [
+    {
+      "id": 69227,
+      "name": "PNY 3200MHz DDR4 Desktop Memory (5 YEARS WARRANTY)",
+      "sku": "RAM-NEW-PNY-3200MHZ-DDR4-DESKTOP-MEMORY",
+      "permalink": "https://pcbuilders.lk/pny-ram-new-pny-3200mhz-ddr4-desktop-memory/",
+      "price_lkr": 45000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/pny-performance-ddr4-desktop-memory-3200mhz-ra-1-500x500.png",
+      "categories": "Desktop RAM"
+    },
+    {
+      "id": 69224,
+      "name": "PNY 5600MHz DDR5 Desktop Memory (5 YEARS WARRANTY)",
+      "sku": "RAM-NEW-PNY-5600MHZ-DDR5-DESKTOP-MEMORY",
+      "permalink": "https://pcbuilders.lk/auto/",
+      "price_lkr": 87500,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/01-pny-ddr5-desktop-low-profile-heatsink-1x-la-1-500x500.png",
+      "categories": "Desktop RAM"
+    },
     {
       "id": 68879,
       "name": "PNY GTX 1650 4GB GDDR6 Dual Fan GRAPHIC CARD (USED ITEM)",
@@ -13512,36 +13542,6 @@
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
     },
     {
-      "id": 55976,
-      "name": "RAIDMAX AM1204 Digital Display CPU Air Cooler",
-      "sku": "0003017",
-      "permalink": "https://pcbuilders.lk/raidmax-cool-new-raidmax-am1204-digital-display/",
-      "price_lkr": 10500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-26T114850.420.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 55970,
-      "name": "MSI MPG CORELIQUID P22 360mm CPU Liquid Cooler Black (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-MSI-MPG-CORELIQUID-P22-360MM-BLACK",
-      "permalink": "https://pcbuilders.lk/msi-cool-new-msi-mpg-coreliquid-p22-360mm-black-black/",
-      "price_lkr": 60500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-26T113033.571.png",
-      "categories": "Liquid Coolers, CPU Cooling, PC Components"
-    },
-    {
       "id": 55952,
       "name": "MSI PRO B760M P DDR4 Motherboard (3 YEARS WARRANTY)",
       "sku": "0002001",
@@ -17950,6 +17950,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T105228.008.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 32580,
+      "name": "GIGABYTE Radeon RX9060 XT GAMING 16GB Graphic Card (3 YEARS WARRANTY)",
+      "sku": "GPU-NEW-GIGABYTE-RADEON-RX9060-XT-GAMING-16GB",
+      "permalink": "https://pcbuilders.lk/gigabyte-rx-9060-xt-16gb/",
+      "price_lkr": 275000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2026-10-07T175953.194-500x447.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 32563,
