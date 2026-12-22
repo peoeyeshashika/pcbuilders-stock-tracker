@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T06:21:27.183Z",
+  "scraped_at": "2026-12-22T06:23:24.534Z",
   "counts": {
-    "products": 1344,
-    "qty_known": 504,
+    "products": 1343,
+    "qty_known": 503,
     "qty_hidden": 41,
     "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1141,
-    "total_value": 31922390
+    "sum_qty": 1140,
+    "total_value": 31911890
   },
   "products": [
     {
@@ -7195,21 +7195,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 25552,
-      "name": "FANTECH ALTO 7.1 HG26 RGB HEADSET GAMING (6 MONTHS WARRANTY)",
-      "sku": "HS-NEW-FANTECH-ALTO-7-1-HG26-RGB-HEADSET-GAMING",
-      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-7-1-hg26-rgb-headset-gaming/",
-      "price_lkr": 10500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-21.png",
-      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 25502,
