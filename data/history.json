@@ -6393,8 +6393,21 @@
   {
     "date": "2026-12-22",
     "compared_to": "2026-12-22 open",
-    "generated_at": "2026-12-22T12:12:20.183Z",
+    "generated_at": "2026-12-22T12:14:21.149Z",
     "decreases": [
+      {
+        "id": 53887,
+        "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+        "from": 3,
+        "to": 1,
+        "delta": -2,
+        "price_lkr": 43500,
+        "value": 87000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png"
+      },
       {
         "id": 50263,
         "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
@@ -6409,17 +6422,17 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
       },
       {
-        "id": 53887,
-        "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
-        "sku": "CPU-NEW-AMD-RYZEN-5-5600",
-        "from": 3,
-        "to": 2,
-        "delta": -1,
-        "price_lkr": 43500,
-        "value": 43500,
-        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
-        "categories": "AMD, PC Components, Processors",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png"
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 6,
+        "to": 4,
+        "delta": -2,
+        "price_lkr": 27000,
+        "value": 54000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
       },
       {
         "id": 39045,
@@ -6459,19 +6472,6 @@
         "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png"
-      },
-      {
-        "id": 53364,
-        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
-        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
-        "from": 6,
-        "to": 5,
-        "delta": -1,
-        "price_lkr": 27000,
-        "value": 27000,
-        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
-        "categories": "Motherboards, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
       },
       {
         "id": 66601,
@@ -6591,19 +6591,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-16T121110.002.png"
       },
       {
-        "id": 25900,
-        "name": "STOCK CPU COOLER – AMD",
-        "sku": "COOL-NEW-STOCK&#8212;AMD",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 4000,
-        "value": 4000,
-        "permalink": "https://pcbuilders.lk/stock/",
-        "categories": "Air Coolers, CPU Cooling, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png"
-      },
-      {
         "id": 19585,
         "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
         "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
@@ -6632,14 +6619,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 17,
       "increase_items": 0,
-      "decrease_units": 20,
+      "decrease_units": 21,
       "increase_units": 0,
-      "decrease_value": 389800,
+      "decrease_value": 456300,
       "increase_value": 0,
-      "net_units": -20,
-      "net_value": -389800
+      "net_units": -21,
+      "net_value": -456300
     }
   }
 ]

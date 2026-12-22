@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-22T11:30:52.129Z",
-    "date": "2026-11-22",
-    "direction": "increase",
-    "id": 61557,
-    "name": "AWP AID1200 1200VA LINE INTERACTIVE UPS (UNIT 5Y / BATTERY 2Y)",
-    "sku": "GEN-NEW-AWP-AID1200-1200VA-LINE-INTERACTIVE-UPS",
-    "from": 3,
-    "to": 4,
-    "delta": 1,
-    "price_lkr": 21900,
-    "value": 21900,
-    "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid1200-1200va-line-interactive-ups/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-7.png",
-    "categories": "UPS, PC Components"
-  },
-  {
-    "at": "2026-11-22T11:30:52.129Z",
-    "date": "2026-11-22",
-    "direction": "decrease",
-    "id": 20380,
-    "name": "PROLINK UPS PRO1201SFC (2 YEARS BOARD &#038; 1 YEARS BATTERY)",
-    "sku": "GEN-NEW-PROLINK-UPS-PRO1201SFC-2-YEARS-BOARD-1-Y",
-    "from": 4,
-    "to": 3,
-    "delta": -1,
-    "price_lkr": 23000,
-    "value": 23000,
-    "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png",
-    "categories": "PC Components, UPS"
-  },
-  {
     "at": "2026-11-23T21:35:51.610Z",
     "date": "2026-11-24",
     "direction": "decrease",
@@ -8062,5 +8030,37 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-22T12:14:21.100Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 53887,
+    "name": "AMD Ryzen 5 5600 Processor (TRAY) (3 Years Warranty)",
+    "sku": "CPU-NEW-AMD-RYZEN-5-5600",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 43500,
+    "value": 43500,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-22T12:14:21.100Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 53364,
+    "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 27000,
+    "value": 27000,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png",
+    "categories": "Motherboards, PC Components"
   }
 ]
