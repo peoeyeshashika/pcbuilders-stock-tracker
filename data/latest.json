@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T06:48:44.624Z",
+  "scraped_at": "2026-12-22T06:52:44.529Z",
   "counts": {
     "products": 1341,
     "qty_known": 501,
@@ -11583,7 +11583,7 @@
       "permalink": "https://pcbuilders.lk/auto-6/",
       "price_lkr": 28000,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
