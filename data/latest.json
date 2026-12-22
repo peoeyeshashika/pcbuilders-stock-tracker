@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T06:29:22.326Z",
+  "scraped_at": "2026-12-22T06:33:30.969Z",
   "counts": {
-    "products": 1343,
-    "qty_known": 503,
+    "products": 1341,
+    "qty_known": 501,
     "qty_hidden": 41,
     "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1140,
-    "total_value": 31911890
+    "sum_qty": 1132,
+    "total_value": 31736890
   },
   "products": [
     {
@@ -1893,8 +1893,8 @@
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc103m-argb-micro-tower-case/",
       "price_lkr": 12500,
       "is_in_stock": true,
-      "stock_text": "8 in stock",
-      "qty": 8,
+      "stock_text": "7 in stock",
+      "qty": 7,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -2649,21 +2649,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T135233.802.png",
-      "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 62312,
-      "name": "CORSAIR VENGEANCE LPX 16GB (8X2) DDR4 3200MHZ MEMORY KIT (3 YEARS WARRANTY)",
-      "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-8X2-DDR4-3200MHZ",
-      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-8x2-ddr4-3200mhz-16gb/",
-      "price_lkr": 53000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T132808.881-500x441.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -3513,8 +3498,8 @@
       "permalink": "https://pcbuilders.lk/verbatim-66630/",
       "price_lkr": 4000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4383,8 +4368,8 @@
       "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
       "price_lkr": 27000,
       "is_in_stock": true,
-      "stock_text": "6 in stock",
-      "qty": 6,
+      "stock_text": "5 in stock",
+      "qty": 5,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4608,8 +4593,8 @@
       "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
       "price_lkr": 28000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -4840,21 +4825,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-13T123912.546.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 49087,
-      "name": "ANTEC ATOM V450 450WPOWER SUPPLY(2 YEARS WARRANTY)",
-      "sku": "PSU-NEW-ANTEC-ATOM-V450-450WPOWER-SUPPLY",
-      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-atom-v450-450wpower-supply/",
-      "price_lkr": 10000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-12T150045.739-500x470.png",
-      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 48952,
@@ -7188,8 +7158,8 @@
       "permalink": "https://pcbuilders.lk/stock/",
       "price_lkr": 4000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7278,8 +7248,8 @@
       "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
       "price_lkr": 36500,
       "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
+      "stock_text": "4 in stock",
+      "qty": 4,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20160,5 +20130,5 @@
   "baseline": false,
   "previous_date": "2026-12-22 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 6
 }

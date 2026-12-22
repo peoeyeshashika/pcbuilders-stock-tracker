@@ -6393,8 +6393,60 @@
   {
     "date": "2026-12-22",
     "compared_to": "2026-12-22 open",
-    "generated_at": "2026-12-22T06:29:22.378Z",
+    "generated_at": "2026-12-22T06:33:31.018Z",
     "decreases": [
+      {
+        "id": 25096,
+        "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 36500,
+        "value": 36500,
+        "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png"
+      },
+      {
+        "id": 50263,
+        "name": "MSI Pro MP225 E12VL 21.5″ Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
+        "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 28000,
+        "value": 28000,
+        "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png"
+      },
+      {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
+      },
+      {
+        "id": 64855,
+        "name": "Gamdias Aura GC103M ARGB Micro-Tower Case",
+        "sku": "0003391",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc103m-argb-micro-tower-case/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png"
+      },
       {
         "id": 35639,
         "name": "Anker A3959H11 Soundcore R50i NC True Wireless Bluetooth Earbuds (18 MONTHS WARRANTY)",
@@ -6407,6 +6459,32 @@
         "permalink": "https://pcbuilders.lk/anker-gen-new-anker-a3959h11-soundcore-r50i-nc-true-wi/",
         "categories": "Earbuds, Mobile, Mobile Accessories",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-63.png"
+      },
+      {
+        "id": 55503,
+        "name": "VERBATIM 66630 Wired Keyboard & Mouse Combo (3 years warranty)",
+        "sku": "GEN-NEW-VERBATIM-66630-WIRED-COMBO",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/verbatim-66630/",
+        "categories": "Combo Kits, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-16T121110.002.png"
+      },
+      {
+        "id": 25900,
+        "name": "STOCK CPU COOLER – AMD",
+        "sku": "COOL-NEW-STOCK&#8212;AMD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/stock/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/1.2.2.png"
       }
     ],
     "increases": [
@@ -6425,14 +6503,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 7,
       "increase_items": 1,
-      "decrease_units": 1,
+      "decrease_units": 7,
       "increase_units": 1,
-      "decrease_value": 8500,
+      "decrease_value": 120500,
       "increase_value": 20000,
-      "net_units": 0,
-      "net_value": 11500
+      "net_units": -6,
+      "net_value": -100500
     }
   }
 ]
