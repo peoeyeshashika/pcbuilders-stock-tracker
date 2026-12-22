@@ -1,14 +1,14 @@
 {
   "date": "2026-12-22",
-  "scraped_at": "2026-12-22T10:04:16.787Z",
+  "scraped_at": "2026-12-22T10:06:22.444Z",
   "counts": {
-    "products": 1342,
-    "qty_known": 505,
+    "products": 1341,
+    "qty_known": 503,
     "qty_hidden": 41,
-    "backorder": 796,
+    "backorder": 797,
     "out_of_stock": 0,
-    "sum_qty": 1134,
-    "total_value": 32071190
+    "sum_qty": 1130,
+    "total_value": 31268690
   },
   "products": [
     {
@@ -798,8 +798,8 @@
       "permalink": "https://pcbuilders.lk/no/",
       "price_lkr": 25500,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -5817,21 +5817,6 @@
       "categories": "Case Fans, PC Components"
     },
     {
-      "id": 42276,
-      "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
-      "price_lkr": 57000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 42265,
       "name": "ASUS TUF GAMING Z790 – PRO WIFI DDR5 MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-ASUS-TUF-GAMING-Z790&#8212;PRO-WIFI-DDR5",
@@ -6228,8 +6213,8 @@
       "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
       "price_lkr": 40000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6880,21 +6865,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/image-removebg-preview-2026-02-08T104242.433.png",
       "categories": "PC Cases, PC Components"
-    },
-    {
-      "id": 29929,
-      "name": "MSI Geforce RTX 5070 TI Gaming Trio OC PLUS 16GB GDDR7X Graphics Card (3 YEARS WARRANTY)",
-      "sku": "GPU-NEW-MSI-RTX-5070-TI-GAMING-TRIO-OC-PLUS-16GB",
-      "permalink": "https://pcbuilders.lk/msi-rtx-5070-ti-16gb-2/",
-      "price_lkr": 680000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/1024-12-500x400.png",
-      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 29088,
@@ -16257,6 +16227,21 @@
       "categories": "GPU Holders &amp; Mounts, PC Components"
     },
     {
+      "id": 42276,
+      "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+      "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
+      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
+      "price_lkr": 57000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
+      "categories": "PC Components, Processors, INTEL"
+    },
+    {
       "id": 42257,
       "name": "ASUS Vivobook 15, X1504VAP-BQ5850W, 14th Gen Intel Core 5, 8GB RAM, 512GB SSD, Cool Silver (2 YEARS WARRANTY)",
       "sku": "LAP-NEW-ASUS-VIVOBOOK-15-X1504VAP-BQ5850W-14TH-G",
@@ -20145,5 +20130,5 @@
   "baseline": false,
   "previous_date": "2026-12-22 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 2
 }

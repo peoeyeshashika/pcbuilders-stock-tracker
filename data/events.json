@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-22T09:15:55.051Z",
-    "date": "2026-11-22",
-    "direction": "decrease",
-    "id": 49876,
-    "name": "PWM &#038; ARGB LED CONTROLLER HUB 9 PORTS (6 MONTHS WARRANTY)",
-    "sku": "GEN-NEW-PWM-ARGB-LED-HUB-9-PORTS",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 3000,
-    "value": 3000,
-    "permalink": "https://pcbuilders.lk/pwm-gen-new-pwm-argb-led-hub-9-ports/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-09T162931.469.png",
-    "categories": "ARGB Controllers, PC Components, PC Lighting"
-  },
-  {
     "at": "2026-11-22T10:15:48.040Z",
     "date": "2026-11-22",
     "direction": "decrease",
@@ -7934,5 +7918,37 @@
     "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-22T10:06:22.444Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 66601,
+    "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+    "sku": "CASE-NEW-NO-TITLE",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 25500,
+    "value": 25500,
+    "permalink": "https://pcbuilders.lk/no/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png",
+    "categories": "PC Cases"
+  },
+  {
+    "at": "2026-12-22T10:06:22.444Z",
+    "date": "2026-12-22",
+    "direction": "decrease",
+    "id": 39045,
+    "name": "Thermaltake Toughpower GT 850w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
+    "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-850W",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 40000,
+    "value": 40000,
+    "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-850w-gold/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-22T160206.706.png",
+    "categories": "Power Supplies, PC Components"
   }
 ]
