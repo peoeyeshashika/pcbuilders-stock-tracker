@@ -6645,8 +6645,21 @@
   {
     "date": "2026-12-23",
     "compared_to": "2026-12-23 open",
-    "generated_at": "2026-12-23T07:34:20.937Z",
+    "generated_at": "2026-12-23T07:36:28.914Z",
     "decreases": [
+      {
+        "id": 20380,
+        "name": "PROLINK UPS PRO1201SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
+        "sku": "GEN-NEW-PROLINK-UPS-PRO1201SFC-2-YEARS-BOARD-1-Y",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 23000,
+        "value": 23000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-pro1201sfc-2-years-board-1-y/",
+        "categories": "PC Components, UPS",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/1068-20230322063323-ups_3__1.png"
+      },
       {
         "id": 61050,
         "name": "FANTECH ATOM X83 MK612 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
@@ -6663,14 +6676,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 8500,
+      "decrease_value": 31500,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -8500
+      "net_units": -2,
+      "net_value": -31500
     }
   }
 ]
