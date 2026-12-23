@@ -6645,7 +6645,7 @@
   {
     "date": "2026-12-23",
     "compared_to": "2026-12-23 open",
-    "generated_at": "2026-12-23T13:12:25.670Z",
+    "generated_at": "2026-12-23T13:14:30.123Z",
     "decreases": [
       {
         "id": 20380,
@@ -6672,18 +6672,31 @@
         "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom-x83-mk612-mechanical-gamin/",
         "categories": "Gaming Peripherals, Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/mk612-official.png"
+      },
+      {
+        "id": 27908,
+        "name": "COMPACT PORTABLE LAPTOP STAND",
+        "sku": "GEN-NEW-COMPACT-PORTABLE-LAPTOP-STAND",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 1000,
+        "value": 1000,
+        "permalink": "https://pcbuilders.lk/compact-black-gray/",
+        "categories": "Laptop Coolers, Laptops",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-1.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 3,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 3,
       "increase_units": 0,
-      "decrease_value": 31500,
+      "decrease_value": 32500,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -31500
+      "net_units": -3,
+      "net_value": -32500
     }
   }
 ]
