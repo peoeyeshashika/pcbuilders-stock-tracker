@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "scraped_at": "2026-12-24T13:54:28.892Z",
+  "scraped_at": "2026-12-24T13:56:28.689Z",
   "counts": {
     "products": 1339,
     "qty_known": 493,
@@ -11283,7 +11283,7 @@
       "permalink": "https://pcbuilders.lk/furgle-f-041a-15jt-full-black/",
       "price_lkr": 42000,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
