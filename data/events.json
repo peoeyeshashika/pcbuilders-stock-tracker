@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-23T21:35:51.610Z",
-    "date": "2026-11-24",
-    "direction": "decrease",
-    "id": 62649,
-    "name": "RAE Heavy Duty Gas Spring Single Monitor Arm (3 YEARS WARRANTY)",
-    "sku": "MON-NEW-RAE-HEAVY-DUTY-GAS-SPRING-SINGLE-MONITOR-ARM",
-    "from": 8,
-    "to": 7,
-    "delta": -1,
-    "price_lkr": 26500,
-    "value": 26500,
-    "permalink": "https://pcbuilders.lk/auto-4/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-25T142858.828.png",
-    "categories": "Monitor Arms"
-  },
-  {
     "at": "2026-11-25T06:27:16.880Z",
     "date": "2026-11-25",
     "direction": "decrease",
@@ -8126,5 +8110,21 @@
     "permalink": "https://pcbuilders.lk/compact-black-gray/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-1.png",
     "categories": "Laptop Coolers, Laptops"
+  },
+  {
+    "at": "2026-12-24T02:54:25.152Z",
+    "date": "2026-12-24",
+    "direction": "decrease",
+    "id": 65764,
+    "name": "MARVEL SPIDERMAN (12.2cm)",
+    "sku": "FIGURE-NEW-MARVEL-SPIDERMAN-12-2CM",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/marvel-figure-new-marvel-war-machine-12-2cm-copy/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T123253.199.png",
+    "categories": "Action Figures"
   }
 ]
