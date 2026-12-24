@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "scraped_at": "2026-12-24T22:00:33.999Z",
+  "scraped_at": "2026-12-24T22:02:29.505Z",
   "counts": {
     "products": 1338,
     "qty_known": 493,
@@ -9684,21 +9684,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68039-clean2-500x500.png",
-      "categories": "Printers, Printers &amp; Supplies"
-    },
-    {
-      "id": 68035,
-      "name": "Canon PIXMA G1010 Refillable Ink Tank Printer – Print Only",
-      "sku": "CANON-PIXMA-G1010-PRINT-ONLY-REFILLABLE-INK-TANK",
-      "permalink": "https://pcbuilders.lk/canon-pixma-g1010-refillable-ink-tank-printer-print-only/",
-      "price_lkr": 47900,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68035-clean2-500x500.png",
       "categories": "Printers, Printers &amp; Supplies"
     },
     {
@@ -19510,6 +19495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 19171,
+      "name": "CORSAIR HS65 SURROUND WIRED GAMING HEADSET-CARBON (1 YEAR WARRANTY)",
+      "sku": "HS-NEW-CORSAIR-HS65-SURROUND-WIRED-GAMING-HEADS",
+      "permalink": "https://pcbuilders.lk/corsair-hs65/",
+      "price_lkr": 30000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-21T232702.332.png",
+      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 19170,
