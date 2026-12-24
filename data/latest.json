@@ -1,14 +1,14 @@
 {
   "date": "2026-12-24",
-  "scraped_at": "2026-12-24T05:34:30.499Z",
+  "scraped_at": "2026-12-24T05:36:30.888Z",
   "counts": {
-    "products": 1340,
-    "qty_known": 495,
+    "products": 1339,
+    "qty_known": 494,
     "qty_hidden": 41,
     "backorder": 804,
     "out_of_stock": 0,
-    "sum_qty": 1131,
-    "total_value": 31473290
+    "sum_qty": 1130,
+    "total_value": 31238290
   },
   "products": [
     {
@@ -4225,21 +4225,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3788-removebg-preview.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 53808,
-      "name": "Chuwi CoreBook Air PLUS-H Ryzen 7 H 255 LAPTOP (2 YEARS WARRANTY)",
-      "sku": "LAP-NEW-CHUWI-COREBOOK-AIR-PLUS-H-RYZEN-7-H-255-",
-      "permalink": "https://pcbuilders.lk/chuwi-lap-new-chuwi-corebook-air-plus-h-ryzen-7-h-255/",
-      "price_lkr": 235000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-25T122855.267.png",
-      "categories": "New Laptops, Laptops"
     },
     {
       "id": 53802,
