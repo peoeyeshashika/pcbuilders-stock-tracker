@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-24T11:11:07.994Z",
+  "scraped_at": "2026-12-24T11:26:47.943Z",
   "mode": "in_stock_smart",
   "pages_fetched": 196,
-  "duration_seconds": 637,
+  "duration_seconds": 676,
   "products": 3545,
   "in_stock": 3432,
   "sum_qty": 346162,
