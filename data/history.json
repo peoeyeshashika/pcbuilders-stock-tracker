@@ -6702,8 +6702,21 @@
   {
     "date": "2026-12-24",
     "compared_to": "2026-12-24 open",
-    "generated_at": "2026-12-24T07:54:28.026Z",
+    "generated_at": "2026-12-24T07:56:30.079Z",
     "decreases": [
+      {
+        "id": 55689,
+        "name": "Gamdias NOTUS M11203 120mm ARGB 3 Fan Pack (1 YEARS WARRANTY)",
+        "sku": "COOL-NEW-GAMDIAS-NOTUS-M11203-120MM-ARGB-3-FAN-PA",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 8000,
+        "value": 8000,
+        "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-notus-m11203-120mm-argb-3-fan-pa/",
+        "categories": "Case Fans, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-20T131326.716.png"
+      },
       {
         "id": 65764,
         "name": "MARVEL SPIDERMAN (12.2cm)",
@@ -6720,14 +6733,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 2500,
+      "decrease_value": 10500,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -2500
+      "net_units": -2,
+      "net_value": -10500
     }
   }
 ]
