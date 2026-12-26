@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T05:17:10.911Z",
+    "generated_at": "2026-12-26T05:19:13.503Z",
     "decreases": [
       {
         "id": 19481,
@@ -6777,18 +6777,31 @@
         "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
         "categories": "Gaming Peripherals, Webcams",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
+      },
+      {
+        "id": 21462,
+        "name": "COMPUTER AM5 CPU CONTACT FRAME",
+        "sku": "GEN-NEW-INTEL-COMPUTER-AM5-CONTACT-FRAME",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 3000,
+        "value": 3000,
+        "permalink": "https://pcbuilders.lk/intel-gen-new-intel-computer-am5-contact-frame/",
+        "categories": "CPU Contact Frames, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 10000,
+      "decrease_value": 13000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -10000
+      "net_units": -2,
+      "net_value": -13000
     }
   }
 ]

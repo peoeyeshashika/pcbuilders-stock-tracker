@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-26T04:46:58.390Z",
-    "date": "2026-11-26",
-    "direction": "increase",
-    "id": 49109,
-    "name": "GIGABYTE Z390 UD MOTHERBOARD (USED ITEM)",
-    "sku": "MB-USED-GIGABYTE-Z390-UD",
-    "from": 1,
-    "to": 2,
-    "delta": 1,
-    "price_lkr": 25000,
-    "value": 25000,
-    "permalink": "https://pcbuilders.lk/used-gigabyte-mb-used-gigabyte-z390-ud/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-13T123912.546.png",
-    "categories": "PC Components, Motherboards"
-  },
-  {
     "at": "2026-11-26T05:46:59.894Z",
     "date": "2026-11-26",
     "direction": "decrease",
@@ -7854,5 +7838,21 @@
     "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png",
     "categories": "Gaming Peripherals, Webcams"
+  },
+  {
+    "at": "2026-12-26T05:19:13.457Z",
+    "date": "2026-12-26",
+    "direction": "decrease",
+    "id": 21462,
+    "name": "COMPUTER AM5 CPU CONTACT FRAME",
+    "sku": "GEN-NEW-INTEL-COMPUTER-AM5-CONTACT-FRAME",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 3000,
+    "value": 3000,
+    "permalink": "https://pcbuilders.lk/intel-gen-new-intel-computer-am5-contact-frame/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png",
+    "categories": "CPU Contact Frames, CPU Cooling, PC Components"
   }
 ]
