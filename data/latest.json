@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T11:11:09.970Z",
+  "scraped_at": "2026-12-26T11:13:11.877Z",
   "counts": {
-    "products": 1341,
+    "products": 1340,
     "qty_known": 502,
     "qty_hidden": 41,
-    "backorder": 798,
+    "backorder": 797,
     "out_of_stock": 0,
     "sum_qty": 1156,
     "total_value": 32585640
@@ -19512,21 +19512,6 @@
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
-      "id": 19180,
-      "name": "CORSAIR ICUE H100I ELITE CAPELLIX XT 240MM LIQUID COOLER (3 YEARS WARRANTY)",
-      "sku": "0001466",
-      "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-icue-h100i-elite-capellix-xt-240/",
-      "price_lkr": 44000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
       "id": 19171,
       "name": "CORSAIR HS65 SURROUND WIRED GAMING HEADSET-CARBON (1 YEAR WARRANTY)",
       "sku": "HS-NEW-CORSAIR-HS65-SURROUND-WIRED-GAMING-HEADS",
@@ -20130,5 +20115,5 @@
   "baseline": false,
   "previous_date": "2026-12-26 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
