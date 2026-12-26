@@ -6763,8 +6763,21 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T06:17:34.753Z",
+    "generated_at": "2026-12-26T06:19:34.744Z",
     "decreases": [
+      {
+        "id": 41811,
+        "name": "Thermaltake Toughpower GT 750w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
+        "sku": "PSU-NEW-THERMALTAKE-TOUGHPOWER-GT-750W",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-toughpower-gt-750w-gold/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
+      },
       {
         "id": 49145,
         "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS & 6 MONTHS WARRANTY)",
@@ -6807,14 +6820,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 3,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 24000,
+      "decrease_value": 57000,
       "increase_value": 0,
-      "net_units": -3,
-      "net_value": -24000
+      "net_units": -4,
+      "net_value": -57000
     }
   }
 ]
