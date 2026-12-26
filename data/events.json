@@ -7854,5 +7854,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9900x3d-processor-with-box/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T125515.254.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-26T09:11:11.097Z",
+    "date": "2026-12-26",
+    "direction": "decrease",
+    "id": 66879,
+    "name": "ASROCK PG B850 Riptide WiFi MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-PG-B850-RIPTIDE-WIFI",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 92000,
+    "value": 92000,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x417.png",
+    "categories": "Motherboards"
   }
 ]

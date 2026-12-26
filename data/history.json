@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T09:09:11.507Z",
+    "generated_at": "2026-12-26T09:11:11.142Z",
     "decreases": [
       {
         "id": 62302,
@@ -6790,6 +6790,19 @@
         "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-rs-ddr5-16gb-16x2-5200mhz-16gb/",
         "categories": "Desktop RAM, Memory, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T135233.802.png"
+      },
+      {
+        "id": 66879,
+        "name": "ASROCK PG B850 Riptide WiFi MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-PG-B850-RIPTIDE-WIFI",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 92000,
+        "value": 92000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x417.png"
       },
       {
         "id": 67197,
@@ -6951,14 +6964,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 1,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 1,
-      "decrease_value": 619650,
+      "decrease_value": 711650,
       "increase_value": 25500,
-      "net_units": -12,
-      "net_value": -594150
+      "net_units": -13,
+      "net_value": -686150
     }
   }
 ]
