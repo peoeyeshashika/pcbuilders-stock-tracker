@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T13:03:11.706Z",
+    "generated_at": "2026-12-26T13:05:11.628Z",
     "decreases": [
       {
         "id": 62302,
@@ -6842,6 +6842,19 @@
         "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png"
+      },
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
       },
       {
         "id": 41811,
@@ -7042,14 +7055,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 18,
       "increase_items": 4,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 5,
-      "decrease_value": 730150,
+      "decrease_value": 775150,
       "increase_value": 125500,
-      "net_units": -12,
-      "net_value": -604650
+      "net_units": -13,
+      "net_value": -649650
     }
   }
 ]
