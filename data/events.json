@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-26T09:33:02.930Z",
-    "date": "2026-11-26",
-    "direction": "decrease",
-    "id": 66285,
-    "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
-    "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
-    "from": 3,
-    "to": 2,
-    "delta": -1,
-    "price_lkr": 5600,
-    "value": 5600,
-    "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png",
-    "categories": "Keyboards"
-  },
-  {
     "at": "2026-11-26T11:34:58.018Z",
     "date": "2026-11-26",
     "direction": "decrease",
@@ -7870,5 +7854,21 @@
     "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-pg-b850-riptide-wifi/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B850-Riptide-WiFiL1-1-500x417.png",
     "categories": "Motherboards"
+  },
+  {
+    "at": "2026-12-26T10:11:11.872Z",
+    "date": "2026-12-26",
+    "direction": "decrease",
+    "id": 67141,
+    "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
   }
 ]

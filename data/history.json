@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T10:09:12.544Z",
+    "generated_at": "2026-12-26T10:11:11.920Z",
     "decreases": [
       {
         "id": 62302,
@@ -6896,6 +6896,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
       },
       {
+        "id": 67141,
+        "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png"
+      },
+      {
         "id": 19585,
         "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
         "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
@@ -6977,14 +6990,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 2,
-      "decrease_units": 14,
+      "decrease_units": 15,
       "increase_units": 2,
-      "decrease_value": 711650,
+      "decrease_value": 716650,
       "increase_value": 52500,
-      "net_units": -12,
-      "net_value": -659150
+      "net_units": -13,
+      "net_value": -664150
     }
   }
 ]
