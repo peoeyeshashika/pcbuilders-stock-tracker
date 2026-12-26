@@ -6763,8 +6763,21 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T09:05:10.993Z",
+    "generated_at": "2026-12-26T09:07:17.760Z",
     "decreases": [
+      {
+        "id": 62302,
+        "name": "AMD RYZEN 9 9900X3D PROCESSOR WITH BOX (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-9-9900X3D-PROCESSOR-WITH-BOX",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 197000,
+        "value": 197000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9900x3d-processor-with-box/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T125515.254.png"
+      },
       {
         "id": 62317,
         "name": "CORSAIR Vengeance RGB RS DDR5 16GB (2x8GB) 5200MHz MEMORY KIT (10 YEARS WARRANTY)",
@@ -6938,14 +6951,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 1,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 1,
-      "decrease_value": 422650,
+      "decrease_value": 619650,
       "increase_value": 25500,
-      "net_units": -11,
-      "net_value": -397150
+      "net_units": -12,
+      "net_value": -594150
     }
   }
 ]

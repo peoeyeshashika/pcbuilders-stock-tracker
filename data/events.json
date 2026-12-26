@@ -7838,5 +7838,21 @@
     "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-x9-thor-wired-gaming-rgb-mouse/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png",
     "categories": "Gaming Peripherals, Mouse"
+  },
+  {
+    "at": "2026-12-26T09:07:17.720Z",
+    "date": "2026-12-26",
+    "direction": "decrease",
+    "id": 62302,
+    "name": "AMD RYZEN 9 9900X3D PROCESSOR WITH BOX (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-AMD-RYZEN-9-9900X3D-PROCESSOR-WITH-BOX",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 197000,
+    "value": 197000,
+    "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-9-9900x3d-processor-with-box/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T125515.254.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
