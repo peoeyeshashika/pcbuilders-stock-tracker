@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T15:07:09.556Z",
+  "scraped_at": "2026-12-26T15:09:12.579Z",
   "counts": {
     "products": 1341,
     "qty_known": 504,
@@ -6553,7 +6553,7 @@
     },
     {
       "id": 34831,
-      "name": "MSI GEFORCE RTX 5070 VENTUS OC 2X 12GB GDDR7X GRAPHIC CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5070 VENTUS OC 2X 12GB GDDR7 GRAPHIC CARD (3 YEARS WARRANTY)",
       "sku": "0002627",
       "permalink": "https://pcbuilders.lk/msi-rtx-5070-12gb/",
       "price_lkr": 475000,
@@ -6568,7 +6568,7 @@
     },
     {
       "id": 34807,
-      "name": "MSI GEFORCE RTX 5050 SHADOW 2X OC 8GB GDDR6X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5050 SHADOW 2X OC 8GB GDDR6 GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5050-SHADOW-2X-OC-8GB",
       "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb-2/",
       "price_lkr": 157500,
@@ -6748,7 +6748,7 @@
     },
     {
       "id": 31644,
-      "name": "MSI GEFORCE RTX 5060 TI GAMING TRIO OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5060 TI GAMING TRIO OC 8GB GDDR7 GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5060-TI-GAMING-TRIO-OC-8GB",
       "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb-3/",
       "price_lkr": 285000,
