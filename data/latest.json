@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T15:19:08.255Z",
+  "scraped_at": "2026-12-26T15:21:18.118Z",
   "counts": {
     "products": 1341,
     "qty_known": 504,
@@ -6028,7 +6028,7 @@
     },
     {
       "id": 39777,
-      "name": "AMD RYZEN 5 5600GT PROCESSOR (TARY) (3 YEARS WARRANTY)",
+      "name": "AMD RYZEN 5 5600GT PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-5600GT-TARY",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600gt-tary/",
       "price_lkr": 63000,
@@ -6898,7 +6898,7 @@
     },
     {
       "id": 29929,
-      "name": "MSI Geforce RTX 5070 TI Gaming Trio OC PLUS 16GB GDDR7X Graphics Card (3 YEARS WARRANTY)",
+      "name": "MSI Geforce RTX 5070 TI Gaming Trio OC PLUS 16GB GDDR7 Graphics Card (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5070-TI-GAMING-TRIO-OC-PLUS-16GB",
       "permalink": "https://pcbuilders.lk/msi-rtx-5070-ti-16gb-2/",
       "price_lkr": 680000,
@@ -18474,7 +18474,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-54.png",
-      "categories": "PC Components, Processors, AMD"
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 26101,
