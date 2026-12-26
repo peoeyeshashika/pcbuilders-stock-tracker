@@ -6763,8 +6763,21 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T06:57:08.724Z",
+    "generated_at": "2026-12-26T06:59:19.007Z",
     "decreases": [
+      {
+        "id": 49612,
+        "name": "TUF VG27AQ5A Gaming Monitor 27inch, QHD(2560×1440), 200Hz, Fast IPS MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-TUF-VG27AQ5A-27INCH-QHD-2560X1440-200HZ-",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 75000,
+        "value": 75000,
+        "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png"
+      },
       {
         "id": 41811,
         "name": "Thermaltake Toughpower GT 750w 80 Plus Gold Fully Modular (5 YEARS WARRANTY)",
@@ -6805,6 +6818,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
       },
       {
+        "id": 62753,
+        "name": "UGREEN 1.5 Meter 8K 60hz HDMI Cable Male to Male HD175 45431 (1 Year Warranty)",
+        "sku": "CABLE-NEW-UGREEN-1-5-METER-8K-60HZ-HDMI-CABLE-MALE-TO-M",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 3550,
+        "value": 3550,
+        "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-1-5-meter-8k-60hz-hdmi-cable-male-to-m/",
+        "categories": "HDMI Cables",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T100024.036.png"
+      },
+      {
         "id": 21462,
         "name": "COMPUTER AM5 CPU CONTACT FRAME",
         "sku": "GEN-NEW-INTEL-COMPUTER-AM5-CONTACT-FRAME",
@@ -6820,14 +6846,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 57000,
+      "decrease_value": 135550,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -57000
+      "net_units": -6,
+      "net_value": -135550
     }
   }
 ]
