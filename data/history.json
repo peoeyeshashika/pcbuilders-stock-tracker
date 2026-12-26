@@ -6763,18 +6763,32 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T04:37:09.922Z",
-    "decreases": [],
+    "generated_at": "2026-12-26T04:39:10.296Z",
+    "decreases": [
+      {
+        "id": 19481,
+        "name": "FANTECH LUMINOUS C30 WEBCAM",
+        "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 10000,
+        "value": 10000,
+        "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
+        "categories": "Gaming Peripherals, Webcams",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 10000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -10000
     }
   }
 ]
