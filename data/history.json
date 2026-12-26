@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T08:29:08.940Z",
+    "generated_at": "2026-12-26T08:31:14.713Z",
     "decreases": [
       {
         "id": 49612,
@@ -6818,6 +6818,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
       },
       {
+        "id": 65273,
+        "name": "UGREEN Bluetooth 6.0 Adapter Connecting Mouse/Keyboard/ Headset – CM748 – 75073 (18 months Warranty)",
+        "sku": "ACC-NEW-UGREEN-BLUETOOTH-6-0-ADAPTER-CONNECTING-MOUSE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 3600,
+        "value": 3600,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-bluetooth-6-0-adapter-connecting-mouse/",
+        "categories": "Bluetooth Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T150120.862.png"
+      },
+      {
         "id": 62753,
         "name": "UGREEN 1.5 Meter 8K 60hz HDMI Cable Male to Male HD175 45431 (1 Year Warranty)",
         "sku": "CABLE-NEW-UGREEN-1-5-METER-8K-60HZ-HDMI-CABLE-MALE-TO-M",
@@ -6846,14 +6859,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 7,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 135550,
+      "decrease_value": 139150,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -135550
+      "net_units": -7,
+      "net_value": -139150
     }
   }
 ]
