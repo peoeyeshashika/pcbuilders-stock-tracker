@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T08:59:09.349Z",
+  "scraped_at": "2026-12-26T09:01:11.227Z",
   "counts": {
     "products": 1337,
     "qty_known": 492,
@@ -16308,7 +16308,7 @@
       "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc5-elite-digital-display-a-2-white/",
       "price_lkr": 15000,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
