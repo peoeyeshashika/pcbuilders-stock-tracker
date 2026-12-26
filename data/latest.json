@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T11:13:11.877Z",
+  "scraped_at": "2026-12-26T11:15:13.145Z",
   "counts": {
     "products": 1340,
     "qty_known": 502,
@@ -13587,21 +13587,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 55851,
-      "name": "Intel Core Ultra 7 270K plus Processor (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-ULTRA-7-270K-PLUS",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-ultra-7-270k-plus/",
-      "price_lkr": 124000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-22T151658.456-500x449.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 55836,
       "name": "Raidmax Vector V159 ARGB Mid-Tower Gaming Case",
       "sku": "CASE-NEW-RAIDMAX-VECTOR-V159-ARGB",
@@ -19509,6 +19494,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T155409.651.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 19180,
+      "name": "CORSAIR ICUE H100I ELITE CAPELLIX XT 240MM LIQUID COOLER (3 YEARS WARRANTY)",
+      "sku": "0001466",
+      "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-icue-h100i-elite-capellix-xt-240/",
+      "price_lkr": 44000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
