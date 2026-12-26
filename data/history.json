@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T11:09:16.348Z",
+    "generated_at": "2026-12-26T11:11:09.994Z",
     "decreases": [
       {
         "id": 62302,
@@ -6989,6 +6989,19 @@
     ],
     "increases": [
       {
+        "id": 20821,
+        "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+        "from": 8,
+        "to": 10,
+        "delta": 2,
+        "price_lkr": 20000,
+        "value": 40000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
+      },
+      {
         "id": 20926,
         "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
         "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
@@ -7030,13 +7043,13 @@
     ],
     "totals": {
       "decrease_items": 17,
-      "increase_items": 3,
+      "increase_items": 4,
       "decrease_units": 17,
-      "increase_units": 3,
+      "increase_units": 5,
       "decrease_value": 730150,
-      "increase_value": 85500,
-      "net_units": -14,
-      "net_value": -644650
+      "increase_value": 125500,
+      "net_units": -12,
+      "net_value": -604650
     }
   }
 ]

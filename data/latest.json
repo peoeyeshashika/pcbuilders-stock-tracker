@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T11:09:16.312Z",
+  "scraped_at": "2026-12-26T11:11:09.970Z",
   "counts": {
     "products": 1341,
-    "qty_known": 500,
+    "qty_known": 502,
     "qty_hidden": 41,
-    "backorder": 800,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1152,
-    "total_value": 32417640
+    "sum_qty": 1156,
+    "total_value": 32585640
   },
   "products": [
     {
@@ -3055,6 +3055,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-black-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 61510,
+      "name": "ASUS Dual GeForce RTX 3050 OC Edition 8GB Graphic card (USED ITEM)",
+      "sku": "GPU-USED-ASUS-GEFORCE-RTX-3050-OC-EDITION-8GB",
+      "permalink": "https://pcbuilders.lk/used-asus-rtx-3050-8gb/",
+      "price_lkr": 88000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-06T105351.814.png",
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 61231,
@@ -7287,6 +7302,21 @@
       "categories": "Power Cables, Cables &amp; Adapters"
     },
     {
+      "id": 24527,
+      "name": "INTEL CORE I5 – 12400F PROCESSOR-TRAY (USED ITEM)",
+      "sku": "CPU-USED-INTEL-CORE-I5-12400F&#8211;",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-12400f/",
+      "price_lkr": 40000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4128-removebg-preview.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 24385,
       "name": "INTEL I7 6700 PROCESSOR (USED ITEM)",
       "sku": "CPU-USED-INTEL-I7-6700",
@@ -7548,8 +7578,8 @@
       "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
       "price_lkr": 20000,
       "is_in_stock": true,
-      "stock_text": "8 in stock",
-      "qty": 8,
+      "stock_text": "10 in stock",
+      "qty": 10,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -19480,36 +19510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T155409.651.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19180,
-      "name": "CORSAIR ICUE H100I ELITE CAPELLIX XT 240MM LIQUID COOLER (3 YEARS WARRANTY)",
-      "sku": "0001466",
-      "permalink": "https://pcbuilders.lk/corsair-cool-new-corsair-icue-h100i-elite-capellix-xt-240/",
-      "price_lkr": 44000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-18T154335.848.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19171,
-      "name": "CORSAIR HS65 SURROUND WIRED GAMING HEADSET-CARBON (1 YEAR WARRANTY)",
-      "sku": "HS-NEW-CORSAIR-HS65-SURROUND-WIRED-GAMING-HEADS",
-      "permalink": "https://pcbuilders.lk/corsair-hs65/",
-      "price_lkr": 30000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-21T232702.332.png",
-      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 19180,
