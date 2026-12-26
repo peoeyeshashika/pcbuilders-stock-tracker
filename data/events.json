@@ -7886,5 +7886,21 @@
     "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2026-12-26T10:55:10.501Z",
+    "date": "2026-12-26",
+    "direction": "decrease",
+    "id": 67155,
+    "name": "Snowman A40 Dual 8-Pin (6+2) GPU Extension ARGB Cable – Black",
+    "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-8-PIN-6-2-GPU-EXTENSION-ARGB",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/snowman-cable-new-snowman-a40-dual-8-pin-6-2-gpu-extension-argb-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/5ba0c920-8306-4e96-bb0b-7d71fc1867f7-500x500.png",
+    "categories": "Extension Cables"
   }
 ]
