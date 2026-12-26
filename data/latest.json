@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T09:35:13.487Z",
+  "scraped_at": "2026-12-26T09:37:11.438Z",
   "counts": {
-    "products": 1337,
+    "products": 1336,
     "qty_known": 492,
     "qty_hidden": 41,
-    "backorder": 804,
+    "backorder": 803,
     "out_of_stock": 0,
     "sum_qty": 1117,
     "total_value": 30973640
@@ -19255,21 +19255,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4125-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 19627,
-      "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
-      "sku": "0001723",
-      "permalink": "https://pcbuilders.lk/gamdias-psu-new-gamdias-kratos-m1-600b-rgb-600-watt-bron/",
-      "price_lkr": 13500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
-      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 19619,
