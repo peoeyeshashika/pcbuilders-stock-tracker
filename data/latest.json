@@ -1,14 +1,14 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T11:43:10.469Z",
+  "scraped_at": "2026-12-26T11:45:09.728Z",
   "counts": {
     "products": 1341,
-    "qty_known": 506,
+    "qty_known": 504,
     "qty_hidden": 41,
-    "backorder": 794,
+    "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1164,
-    "total_value": 32984540
+    "sum_qty": 1162,
+    "total_value": 32968040
   },
   "products": [
     {
@@ -5742,21 +5742,6 @@
       "categories": "Power Supplies, PC Components"
     },
     {
-      "id": 42915,
-      "name": "ECS H310CH5-M7 MOTHERBOARD (USED ITEM)",
-      "sku": "MB-USED-ECS-H310CH5-M7",
-      "permalink": "https://pcbuilders.lk/used-ecs-mb-used-ecs-h310ch5-m7/",
-      "price_lkr": 15000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-02T180459.065-500x349.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 42665,
       "name": "ARCTIC LIQUID FREEZER III ARGB 360 BLACK COOLER ( WITHOUT BOX ) (USED ITEM)",
       "sku": "COOL-USED-ARCTIC-LIQUID-FREEZER-III-ARGB-360-BLACK",
@@ -8202,21 +8187,6 @@
       "categories": "Other Cables, Cables &amp; Adapters"
     },
     {
-      "id": 18825,
-      "name": "1155/1150 INTEL CPU COOLER",
-      "sku": "COOL-USED-1155-1150-INTEL",
-      "permalink": "https://pcbuilders.lk/1155-cool-used-1155-1150-intel/",
-      "price_lkr": 1500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-50-90x90.png",
-      "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
       "id": 69271,
       "name": "TEAM X1 USB 3.2 GEN1 DUAL DRIVE 256GB (3 YEARS WARRANTY)",
       "sku": "GEN-NEW-TEAM-X1-USB-3-2-GEN1-DUAL-DRIVE-256GB",
@@ -10509,6 +10479,36 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01X00-hero-500x500.jpg",
+      "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 67654,
+      "name": "Lenovo ThinkBook 14x ILL Core Ultra 7 16GB RAM 512GB SSD DOS – 22BGA01Y00 (1 YEAR WARRANTY)",
+      "sku": "22BGA01Y00",
+      "permalink": "https://pcbuilders.lk/lenovo-22bga01y00-16gb/",
+      "price_lkr": 497016,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA01Y00-hero-500x500.jpg",
+      "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 67652,
+      "name": "Lenovo ThinkBook 14x ILL Core Ultra 5 16GB RAM 512GB SSD Windows 11 Pro – 22BGA02100 (3 YEARS WARRANTY)",
+      "sku": "22BGA02100",
+      "permalink": "https://pcbuilders.lk/lenovo-22bga02100-16gb/",
+      "price_lkr": 521230,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-22BGA02100-hero-500x500.jpg",
       "categories": "Laptops, New Laptops"
     },
     {
