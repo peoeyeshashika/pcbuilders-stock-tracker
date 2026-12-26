@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T15:31:11.351Z",
+  "scraped_at": "2026-12-26T15:33:07.072Z",
   "counts": {
     "products": 1341,
     "qty_known": 504,
@@ -2023,9 +2023,9 @@
     },
     {
       "id": 64404,
-      "name": "ASUS TUF Gaming A15, FA506NCG-HN332WS, AMD Ryzen 7 8845HS Processor, 16GB RAM, 512GB SSD, Graphite Black (2 YERAS WARRANTY)",
+      "name": "ASUS TUF Gaming A15, FA506NCG-HN332WS, AMD Ryzen 7 8845HS Processor, 16GB RAM, 512GB SSD, Graphite Black (2 YEARS WARRANTY)",
       "sku": "LAP-NEW-ASUS-TUF-GAMING-A15-FA506NCG-HN332WS-AMD-RYZE",
-      "permalink": "https://pcbuilders.lk/asus-lap-new-asus-tuf-gaming-a15-fa506ncg-hn332ws-amd-ryze-16gb-black/",
+      "permalink": "https://pcbuilders.lk/asus-lap-new-asus-tuf-gaming-a15-fa506ncg-hn332ws-amd-ryze-512gb-black/",
       "price_lkr": 425000,
       "is_in_stock": true,
       "stock_text": "2 in stock",
@@ -8259,7 +8259,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY50Z18990-500x500.jpg",
-      "categories": "Laptops, New Laptops"
+      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 69209,
@@ -8274,7 +8274,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GY50Z18986-500x500.jpg",
-      "categories": "Laptops, New Laptops"
+      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 69207,
@@ -8289,7 +8289,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX30M39649-500x500.jpg",
-      "categories": "Laptops, New Laptops"
+      "categories": "Combo Kits, Gaming Peripherals"
     },
     {
       "id": 69205,
@@ -8304,7 +8304,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX31L52655-500x500.jpg",
-      "categories": "Laptops, New Laptops"
+      "categories": "Combo Kits, Gaming Peripherals"
     },
     {
       "id": 69203,
@@ -8394,7 +8394,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GXD1Q65146-500x500.jpg",
-      "categories": "Laptops, New Laptops"
+      "categories": "Earbuds, Mobile, Mobile Accessories"
     },
     {
       "id": 69191,
@@ -8649,7 +8649,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX41C86982-500x500.png",
-      "categories": "Laptops, New Laptops"
+      "categories": "Laptop Bags, Laptops"
     },
     {
       "id": 69092,
