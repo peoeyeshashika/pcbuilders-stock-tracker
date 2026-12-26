@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T10:25:14.613Z",
+    "generated_at": "2026-12-26T10:27:10.891Z",
     "decreases": [
       {
         "id": 62302,
@@ -6896,6 +6896,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
       },
       {
+        "id": 26401,
+        "name": "FANTECH ATOM96 MK890V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM96-MK890V2-MECHANICAL",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png"
+      },
+      {
         "id": 67141,
         "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
@@ -6990,14 +7003,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 2,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 2,
-      "decrease_value": 716650,
+      "decrease_value": 725150,
       "increase_value": 52500,
-      "net_units": -13,
-      "net_value": -664150
+      "net_units": -14,
+      "net_value": -672650
     }
   }
 ]
