@@ -6763,8 +6763,47 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T08:51:15.778Z",
+    "generated_at": "2026-12-26T08:53:12.656Z",
     "decreases": [
+      {
+        "id": 62317,
+        "name": "CORSAIR Vengeance RGB RS DDR5 16GB (2x8GB) 5200MHz MEMORY KIT (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-CORSAIR-VENGEANCE-RGB-RS DDR5-16GB-16X2-5200MHZ",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 100000,
+        "value": 100000,
+        "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-rgb-rs-ddr5-16gb-16x2-5200mhz-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-17T135233.802.png"
+      },
+      {
+        "id": 67197,
+        "name": "ASROCK B850 PRO-A WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B850-PRO-A-WIFI",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 79000,
+        "value": 79000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b850-pro-a-wifi/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/WguOe01jkyxythkmbvdCPt2d9GtAj7jNaO2F8mBC-1-500x417.png"
+      },
+      {
+        "id": 18888,
+        "name": "AMD RYZEN 7 7700 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-7700",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 79000,
+        "value": 79000,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-7700/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png"
+      },
       {
         "id": 49612,
         "name": "TUF VG27AQ5A Gaming Monitor 27inch, QHD(2560×1440), 200Hz, Fast IPS MONITOR (3 YEARS WARRANTY)",
@@ -6792,6 +6831,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-14T094259.863.png"
       },
       {
+        "id": 64859,
+        "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
+        "sku": "0003390",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 21500,
+        "value": 21500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
+      },
+      {
         "id": 49145,
         "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS & 6 MONTHS WARRANTY)",
         "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
@@ -6816,6 +6868,19 @@
         "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
         "categories": "Gaming Peripherals, Webcams",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png"
+      },
+      {
+        "id": 19585,
+        "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
+        "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 4000,
+        "value": 4000,
+        "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-x9-thor-wired-gaming-rgb-mouse/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png"
       },
       {
         "id": 65273,
@@ -6857,16 +6922,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 66601,
+        "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-NO-TITLE",
+        "from": 3,
+        "to": 4,
+        "delta": 1,
+        "price_lkr": 25500,
+        "value": 25500,
+        "permalink": "https://pcbuilders.lk/no/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
+      }
+    ],
     "totals": {
-      "decrease_items": 7,
-      "increase_items": 0,
-      "decrease_units": 7,
-      "increase_units": 0,
-      "decrease_value": 139150,
-      "increase_value": 0,
-      "net_units": -7,
-      "net_value": -139150
+      "decrease_items": 12,
+      "increase_items": 1,
+      "decrease_units": 12,
+      "increase_units": 1,
+      "decrease_value": 422650,
+      "increase_value": 25500,
+      "net_units": -11,
+      "net_value": -397150
     }
   }
 ]
