@@ -1,16 +1,46 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T09:53:09.375Z",
+  "scraped_at": "2026-12-26T09:55:11.844Z",
   "counts": {
-    "products": 1336,
-    "qty_known": 492,
+    "products": 1341,
+    "qty_known": 502,
     "qty_hidden": 41,
-    "backorder": 803,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1117,
-    "total_value": 30973640
+    "sum_qty": 1156,
+    "total_value": 32459140
   },
   "products": [
+    {
+      "id": 69337,
+      "name": "MSI B550M GAMING PLUS WIFI6E MOTHERBOARD (3 Years Warranty)",
+      "sku": "MB-NEW-MSI-B550M-GAMING-PLUS-WIFI6E",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-b550m-gaming-plus-wifi6e/",
+      "price_lkr": 62000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/10514.png",
+      "categories": "Motherboards"
+    },
+    {
+      "id": 69331,
+      "name": "GAMIDIAS AURA GC12 ARGB MID-TOWER CASE",
+      "sku": "CASE-NEW-GAMIDIAS-AURA-GC12-ARGB-MID-TOWER-CASE",
+      "permalink": "https://pcbuilders.lk/gamidias-case-new-gamidias-aura-gc12-argb-mid-tower-case/",
+      "price_lkr": 18500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9428-1.png",
+      "categories": "PC Cases"
+    },
     {
       "id": 69257,
       "name": "TEAM GROUP MP44Q M.2 PCIe 4.0 SSD (3 YEARS WARRANTY)",
@@ -1884,6 +1914,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T131444.116.png",
+      "categories": "PC Cases"
+    },
+    {
+      "id": 64843,
+      "name": "Gamdias Aura GC101M ARGB Micro-Tower Case",
+      "sku": "0003389",
+      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc101m-argb-micro-tower-case/",
+      "price_lkr": 14000,
+      "is_in_stock": true,
+      "stock_text": "6 in stock",
+      "qty": 6,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T125459.984.png",
       "categories": "PC Cases"
     },
     {
@@ -5727,6 +5772,21 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 42564,
+      "name": "MSI B850M Gaming Plus (WIFI6E) DDR5 Motherboard (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-MSI-B850M-GAMING-PLUS-WIFI6E-DDR5",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-b850m-gaming-plus-wifi6e-ddr5/",
+      "price_lkr": 79500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-26T155635.712.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 42505,
       "name": "INTEL CORE I5-14600K PROCESSOR (USED ITEM)",
       "sku": "CPU-USED-INTEL-CORE-I5-14600K",
@@ -6702,6 +6762,21 @@
       "categories": "Graphics Cards, PC Components"
     },
     {
+      "id": 31627,
+      "name": "GAMDIAS AURA GC5 ELITE WITH DIGITAL DISPLAY ARGB MID-TOWER CASE BLACK",
+      "sku": "0002686",
+      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc5-elite-digital-display-a-black/",
+      "price_lkr": 14500,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-80.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 31615,
       "name": "RAIDMAX INFINITA I620 ARGB MID-TOWER GAMING CASE BLACK",
       "sku": "0002707",
@@ -7557,6 +7632,21 @@
       "categories": "Motherboards, PC Components"
     },
     {
+      "id": 20150,
+      "name": "MSI PRO B650M P DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "0001985",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b650m-p-ddr5/",
+      "price_lkr": 52000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/image-removebg-preview-2024-02-20T181220.396.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
       "id": 20031,
       "name": "MSI H610M-E PRO DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "0001770",
@@ -7584,6 +7674,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-5.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 19871,
+      "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "0000201",
+      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+      "price_lkr": 27000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
       "categories": "Motherboards, PC Components"
     },
     {
@@ -7615,6 +7720,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-8-300x300.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 19627,
+      "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+      "sku": "0001723",
+      "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+      "price_lkr": 13500,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
+      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 19577,
@@ -7689,6 +7809,36 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png",
+      "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 19254,
+      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR5 5600MHZ C40 MEMORY (10 YEARS WARRANTY)",
+      "sku": "0001676",
+      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-560-16gb/",
+      "price_lkr": 96000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T004442.594.png",
+      "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 19252,
+      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (10 YEARS WARRANTY)",
+      "sku": "0000119",
+      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
+      "price_lkr": 53000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
@@ -11589,21 +11739,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T142012.898.png",
-      "categories": "PC Cases"
-    },
-    {
-      "id": 64843,
-      "name": "Gamdias Aura GC101M ARGB Micro-Tower Case",
-      "sku": "0003389",
-      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc101m-argb-micro-tower-case/",
-      "price_lkr": 14000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T125459.984.png",
       "categories": "PC Cases"
     },
     {
@@ -17922,21 +18057,6 @@
       "categories": "New Laptops, Laptops"
     },
     {
-      "id": 31627,
-      "name": "GAMDIAS AURA GC5 ELITE WITH DIGITAL DISPLAY ARGB MID-TOWER CASE BLACK",
-      "sku": "0002686",
-      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc5-elite-digital-display-a-black/",
-      "price_lkr": 14500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-80.png",
-      "categories": "PC Cases, PC Components"
-    },
-    {
       "id": 31616,
       "name": "RAIDMAX INFINITA I800 CHROMA ARGB MID-TOWER GAMING CASE BLACK",
       "sku": "CASE-NEW-RAIDMAX-INFINITA-I800-CHROMA-ARGB-BLACK",
@@ -19032,21 +19152,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 20150,
-      "name": "MSI PRO B650M P DDR5 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "0001985",
-      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-pro-b650m-p-ddr5/",
-      "price_lkr": 52000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/02/image-removebg-preview-2024-02-20T181220.396.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 20148,
       "name": "MSI OPTIX MAG401QR 40″ UWQHD (3440 X 1440) IPS 155HZ MONITOR (3 YEARS WARRANTY)",
       "sku": "0002035",
@@ -19344,36 +19449,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T003556.016.png",
-      "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 19254,
-      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR5 5600MHZ C40 MEMORY (10 YEARS WARRANTY)",
-      "sku": "0001676",
-      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-560-16gb/",
-      "price_lkr": 96000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T004442.594.png",
-      "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
-      "id": 19252,
-      "name": "CORSAIR VENGEANCE LPX 16GB (16X1) DDR4 3200MHZ (10 YEARS WARRANTY)",
-      "sku": "0000119",
-      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr4-320-16gb/",
-      "price_lkr": 53000,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-40.png",
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {

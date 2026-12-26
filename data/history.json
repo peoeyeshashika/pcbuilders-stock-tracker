@@ -6763,7 +6763,7 @@
   {
     "date": "2026-12-26",
     "compared_to": "2026-12-26 open",
-    "generated_at": "2026-12-26T09:53:09.455Z",
+    "generated_at": "2026-12-26T09:55:11.875Z",
     "decreases": [
       {
         "id": 62302,
@@ -6950,6 +6950,19 @@
     ],
     "increases": [
       {
+        "id": 19871,
+        "name": "MSI A520M-A PRO MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "0000201",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png"
+      },
+      {
         "id": 66601,
         "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
         "sku": "CASE-NEW-NO-TITLE",
@@ -6965,13 +6978,13 @@
     ],
     "totals": {
       "decrease_items": 14,
-      "increase_items": 1,
+      "increase_items": 2,
       "decrease_units": 14,
-      "increase_units": 1,
+      "increase_units": 2,
       "decrease_value": 711650,
-      "increase_value": 25500,
-      "net_units": -13,
-      "net_value": -686150
+      "increase_value": 52500,
+      "net_units": -12,
+      "net_value": -659150
     }
   }
 ]
