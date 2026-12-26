@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "scraped_at": "2026-12-26T11:39:07.119Z",
+  "scraped_at": "2026-12-26T11:41:10.682Z",
   "counts": {
-    "products": 1342,
+    "products": 1343,
     "qty_known": 505,
     "qty_hidden": 41,
-    "backorder": 796,
+    "backorder": 797,
     "out_of_stock": 0,
     "sum_qty": 1163,
     "total_value": 32983040
@@ -16495,6 +16495,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/jAA7Ua0eMnmdqcDNmexBLqXyZxBsz9jLbIbPXw5M-500x500.webp",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 40229,
+      "name": "PCCOOLER R4000 ARGB BLACK ED CPU COOLER (3 MONTHS WARRANTY)",
+      "sku": "COOL-NEW-PCCOOLER-R4000-ARGB-BLACK-ED",
+      "permalink": "https://pcbuilders.lk/pccooler-cool-new-pccooler-r4000-argb-black-ed-black/",
+      "price_lkr": 5500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-15T142608.219.png",
+      "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
       "id": 40229,
