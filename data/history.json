@@ -7068,7 +7068,7 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T06:09:17.174Z",
+    "generated_at": "2026-12-27T06:11:15.493Z",
     "decreases": [
       {
         "id": 69257,
@@ -7084,6 +7084,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1tb_01-500x500.png"
       },
       {
+        "id": 47020,
+        "name": "KOORUI 25″ G2511E 320Hz IPS FHD HDR400 GAMING MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-KOORUI-25-G2511E-320HZ-IPS-FHD-HDR400",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 49000,
+        "value": 49000,
+        "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-25-g2511e-320hz-ips-fhd-hdr400/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-07T123200.431-500x435.png"
+      },
+      {
         "id": 66601,
         "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
         "sku": "CASE-NEW-NO-TITLE",
@@ -7095,18 +7108,31 @@
         "permalink": "https://pcbuilders.lk/no/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
+      },
+      {
+        "id": 65270,
+        "name": "UGREEN Bluetooth Adapter – CM748 – 35058 (18 Months Warranty)",
+        "sku": "ACC-NEW-UGREEN-BLUETOOTH-ADAPTER-CM748-35058",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 3650,
+        "value": 3650,
+        "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-bluetooth-adapter-cm748-35058/",
+        "categories": "Bluetooth Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T145246.086.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 84500,
+      "decrease_value": 137150,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -84500
+      "net_units": -4,
+      "net_value": -137150
     }
   }
 ]
