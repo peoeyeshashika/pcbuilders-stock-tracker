@@ -7068,7 +7068,7 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T08:15:15.455Z",
+    "generated_at": "2026-12-27T08:17:10.606Z",
     "decreases": [
       {
         "id": 69257,
@@ -7110,6 +7110,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
       },
       {
+        "id": 39286,
+        "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
+        "from": 4,
+        "to": 2,
+        "delta": -2,
+        "price_lkr": 6000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
+        "categories": "UPS, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
+      },
+      {
         "id": 65270,
         "name": "UGREEN Bluetooth Adapter – CM748 – 35058 (18 Months Warranty)",
         "sku": "ACC-NEW-UGREEN-BLUETOOTH-ADAPTER-CM748-35058",
@@ -7125,14 +7138,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 137150,
+      "decrease_value": 149150,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -137150
+      "net_units": -6,
+      "net_value": -149150
     }
   }
 ]
