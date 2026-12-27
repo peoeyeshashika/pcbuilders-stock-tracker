@@ -7068,8 +7068,21 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T11:57:09.704Z",
+    "generated_at": "2026-12-27T11:59:14.245Z",
     "decreases": [
+      {
+        "id": 43832,
+        "name": "MSI MAG 325QF E18V 31.5” inch WQHD (2560 x 1440) 180Hz 0.5ms Adaptive-Sync Gaming Monitor (3 YEARS WARRANTY)",
+        "sku": "0002968",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 97000,
+        "value": 97000,
+        "permalink": "https://pcbuilders.lk/msi-mag-325qf/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/8816.jpg"
+      },
       {
         "id": 69257,
         "name": "TEAM GROUP MP44Q M.2 PCIe 4.0 SSD (3 YEARS WARRANTY)",
@@ -7177,14 +7190,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 0,
-      "decrease_value": 172200,
+      "decrease_value": 269200,
       "increase_value": 0,
-      "net_units": -9,
-      "net_value": -172200
+      "net_units": -10,
+      "net_value": -269200
     }
   }
 ]
