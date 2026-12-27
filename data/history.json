@@ -7068,7 +7068,7 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T08:23:12.874Z",
+    "generated_at": "2026-12-27T08:25:16.908Z",
     "decreases": [
       {
         "id": 69257,
@@ -7136,30 +7136,16 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T145246.086.png"
       }
     ],
-    "increases": [
-      {
-        "id": 65838,
-        "name": "RUIX GT620 AIR COOLER (6 MONTHS WARRANTY)",
-        "sku": "COOL-NEW-RUIX-GT620",
-        "from": 1,
-        "to": 2,
-        "delta": 1,
-        "price_lkr": 9500,
-        "value": 9500,
-        "permalink": "https://pcbuilders.lk/auto-23/",
-        "categories": "Air Coolers",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-15T094703.508.png"
-      }
-    ],
+    "increases": [],
     "totals": {
       "decrease_items": 5,
-      "increase_items": 1,
+      "increase_items": 0,
       "decrease_units": 6,
-      "increase_units": 1,
+      "increase_units": 0,
       "decrease_value": 149150,
-      "increase_value": 9500,
-      "net_units": -5,
-      "net_value": -139650
+      "increase_value": 0,
+      "net_units": -6,
+      "net_value": -149150
     }
   }
 ]
