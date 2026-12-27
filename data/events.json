@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-27T04:32:57.087Z",
-    "date": "2026-11-27",
-    "direction": "decrease",
-    "id": 31283,
-    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
-    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
-    "from": 3,
-    "to": 2,
-    "delta": -1,
-    "price_lkr": 8000,
-    "value": 8000,
-    "permalink": "https://pcbuilders.lk/fantech-nc22/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
-    "categories": "Laptop Coolers, Laptops"
-  },
-  {
     "at": "2026-11-27T06:04:54.982Z",
     "date": "2026-11-27",
     "direction": "decrease",
@@ -7886,5 +7870,21 @@
     "permalink": "https://pcbuilders.lk/no/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png",
     "categories": "PC Cases"
+  },
+  {
+    "at": "2026-12-27T06:03:15.676Z",
+    "date": "2026-12-27",
+    "direction": "decrease",
+    "id": 69257,
+    "name": "TEAM GROUP MP44Q M.2 PCIe 4.0 SSD (3 YEARS WARRANTY)",
+    "sku": "SSD-NEW-TEAM-GROUP-MP44Q-M-2-PCIE-4-0-SSD",
+    "from": 10,
+    "to": 9,
+    "delta": -1,
+    "price_lkr": 59000,
+    "value": 59000,
+    "permalink": "https://pcbuilders.lk/team-ssd-new-team-group-mp44q-m-2-pcie-4-0-ssd-1tb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/1tb_01-500x500.png",
+    "categories": "NVMe SSD"
   }
 ]
