@@ -7068,7 +7068,7 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T11:03:07.853Z",
+    "generated_at": "2026-12-27T11:05:09.599Z",
     "decreases": [
       {
         "id": 69257,
@@ -7110,6 +7110,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
       },
       {
+        "id": 35506,
+        "name": "UGREEN 65W UNO RG GaN Fast Charging Adapter – 25686 (18 months WARRANTY)",
+        "sku": "GEN-NEW-UGREEN-65W-UNO-RG-GAN-FAST-CHARGING-ADAP",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 12200,
+        "value": 12200,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-65w-uno-rg-gan-fast-charging-adap/",
+        "categories": "Chargers, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-35-1.png"
+      },
+      {
         "id": 39286,
         "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
         "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
@@ -7147,18 +7160,31 @@
         "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-bluetooth-adapter-cm748-35058/",
         "categories": "Bluetooth Adapters",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-06T145246.086.png"
+      },
+      {
+        "id": 37525,
+        "name": "UGREEN 1 Meter Type C to Type C Cable Nickel Plating – US286 – 50997 (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-UGREEN-1-METER-TYPE-C-TO-TYPE-C-CABLE-NI",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 2350,
+        "value": 2350,
+        "permalink": "https://pcbuilders.lk/ugreen-1-6/",
+        "categories": "Mobile Cables, Mobile, Mobile Accessories",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-28T104427.979.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 8,
       "increase_items": 0,
-      "decrease_units": 7,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 157650,
+      "decrease_value": 172200,
       "increase_value": 0,
-      "net_units": -7,
-      "net_value": -157650
+      "net_units": -9,
+      "net_value": -172200
     }
   }
 ]
