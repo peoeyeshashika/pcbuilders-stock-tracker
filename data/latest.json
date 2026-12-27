@@ -1,14 +1,14 @@
 {
   "date": "2026-12-27",
-  "scraped_at": "2026-12-27T04:43:11.937Z",
+  "scraped_at": "2026-12-27T04:45:14.108Z",
   "counts": {
-    "products": 1343,
-    "qty_known": 506,
+    "products": 1346,
+    "qty_known": 507,
     "qty_hidden": 41,
-    "backorder": 796,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1162,
-    "total_value": 32998240
+    "sum_qty": 1163,
+    "total_value": 33034540
   },
   "products": [
     {
@@ -25,6 +25,36 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-ryzen-e1694344079159-300x300.png",
       "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 69411,
+      "name": "ASUS PRIME B760M-K DDR4 MOTHERBOARD (used item)",
+      "sku": "MB-NEW-ASUS-PRIME-B760M-K-DDR4-2",
+      "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-b760m-k-ddr4-copy/",
+      "price_lkr": 24000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-19T114840.417.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 69409,
+      "name": "THERMALTAKE SMART BX1 550W BRONZE 80 PLUS POWER SUPPLY (USED ITEM)",
+      "sku": "PSU-NEW-THERMALTAKE-SMART-BX1-550W-BRONZE-80-PLUS",
+      "permalink": "https://pcbuilders.lk/thermaltake-psu-new-thermaltake-smart-bx1-550w-bronze-80-plus-cop/",
+      "price_lkr": 13000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-07-12T093702.135.png",
+      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 69337,
@@ -4495,21 +4525,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/e079dcab66f5e3269a1afe05d1b7d513.png",
       "categories": "Gaming Peripherals, Keyboards"
-    },
-    {
-      "id": 52468,
-      "name": "Fantech MP256 Mouse Pad",
-      "sku": "GEN-NEW-FANTECH-MP256-PAD",
-      "permalink": "https://pcbuilders.lk/fantech-mp256/",
-      "price_lkr": 700,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/7314c4fc21aa699e1fcbe448c3f28cfedbf634b8-500x500-1.png",
-      "categories": "Gaming Peripherals, Mouse Mats"
     },
     {
       "id": 52468,
@@ -11965,6 +11980,36 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T155033.630.png",
       "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 64073,
+      "name": "Gamdias AETHER P1 Pro RGB Laptop Cooling Pad (1 Years Warranty)",
+      "sku": "0003352",
+      "permalink": "https://pcbuilders.lk/gamdias-aether-p1/",
+      "price_lkr": 12500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T104444.258.png",
+      "categories": "Laptop Coolers"
+    },
+    {
+      "id": 62483,
+      "name": "Marvo Cargo 200 HZ-21B Single Monitor Arm (1 YEARS WARRANTY)",
+      "sku": "MON-NEW-MARVO-CARGO-200-HZ-21B-SINGLE-MONITOR-ARM",
+      "permalink": "https://pcbuilders.lk/marvo-mon-new-marvo-cargo-200-hz-21b-single-monitor-arm/",
+      "price_lkr": 9000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-23T111104.727.png",
+      "categories": "Monitor Arms, Monitors &amp; Display"
     },
     {
       "id": 64073,
