@@ -7068,18 +7068,32 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T04:05:14.044Z",
-    "decreases": [],
+    "generated_at": "2026-12-27T04:07:11.571Z",
+    "decreases": [
+      {
+        "id": 66601,
+        "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-NO-TITLE",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 25500,
+        "value": 25500,
+        "permalink": "https://pcbuilders.lk/no/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 25500,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -25500
     }
   }
 ]

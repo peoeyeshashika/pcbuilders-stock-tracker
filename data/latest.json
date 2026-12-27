@@ -1,14 +1,14 @@
 {
   "date": "2026-12-27",
-  "scraped_at": "2026-12-27T04:05:14.021Z",
+  "scraped_at": "2026-12-27T04:07:11.502Z",
   "counts": {
     "products": 1341,
     "qty_known": 504,
     "qty_hidden": 41,
     "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1161,
-    "total_value": 32923040
+    "sum_qty": 1160,
+    "total_value": 32897540
   },
   "products": [
     {
@@ -798,8 +798,8 @@
       "permalink": "https://pcbuilders.lk/no/",
       "price_lkr": 25500,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20130,5 +20130,5 @@
   "baseline": false,
   "previous_date": "2026-12-27 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
