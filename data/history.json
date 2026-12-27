@@ -7068,7 +7068,7 @@
   {
     "date": "2026-12-27",
     "compared_to": "2026-12-27 open",
-    "generated_at": "2026-12-27T10:03:10.516Z",
+    "generated_at": "2026-12-27T10:05:11.842Z",
     "decreases": [
       {
         "id": 69257,
@@ -7123,6 +7123,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
       },
       {
+        "id": 51651,
+        "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+        "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+        "categories": "Keyboards, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png"
+      },
+      {
         "id": 65270,
         "name": "UGREEN Bluetooth Adapter – CM748 – 35058 (18 Months Warranty)",
         "sku": "ACC-NEW-UGREEN-BLUETOOTH-ADAPTER-CM748-35058",
@@ -7138,14 +7151,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 6,
+      "decrease_units": 7,
       "increase_units": 0,
-      "decrease_value": 149150,
+      "decrease_value": 157650,
       "increase_value": 0,
-      "net_units": -6,
-      "net_value": -149150
+      "net_units": -7,
+      "net_value": -157650
     }
   }
 ]

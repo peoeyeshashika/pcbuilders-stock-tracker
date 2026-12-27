@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-27T08:49:07.200Z",
-    "date": "2026-11-27",
-    "direction": "decrease",
-    "id": 37168,
-    "name": "Arctic Liquid Freezer III PRO 360 A-RGB Black Cooler (6 YEARS WARRANTY)",
-    "sku": "COOL-NEW-ARCTIC-LIQUID-FREEZER-III-PRO-360-A-RGB-",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 47000,
-    "value": 47000,
-    "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-liquid-freezer-iii-pro-360-a-rgb-black/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/09/image-removebg-preview-2025-09-20T100744.680.png",
-    "categories": "Liquid Coolers, CPU Cooling, PC Components"
-  },
-  {
     "at": "2026-11-27T10:08:59.780Z",
     "date": "2026-11-27",
     "direction": "decrease",
@@ -7934,5 +7918,21 @@
     "permalink": "https://pcbuilders.lk/ruix-cool-new-ruix-gt620/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-15T094703.508.png",
     "categories": "Air Coolers"
+  },
+  {
+    "at": "2026-12-27T10:05:11.817Z",
+    "date": "2026-12-27",
+    "direction": "decrease",
+    "id": 51651,
+    "name": "MEETION MK009 Hot-Swappable Mechanical Gaming Keyboard (1 YEAR WARRANTY)",
+    "sku": "KB-NEW-MEETION-MK009-MECHANICAL",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 8500,
+    "value": 8500,
+    "permalink": "https://pcbuilders.lk/meetion-kb-new-meetion-mk009-mechanical/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/mk009-meetion-official.png",
+    "categories": "Keyboards, Gaming Peripherals"
   }
 ]
