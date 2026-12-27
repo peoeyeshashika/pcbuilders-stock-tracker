@@ -1,16 +1,31 @@
 {
   "date": "2026-12-27",
-  "scraped_at": "2026-12-27T05:07:12.930Z",
+  "scraped_at": "2026-12-27T05:09:14.368Z",
   "counts": {
     "products": 1347,
-    "qty_known": 509,
+    "qty_known": 510,
     "qty_hidden": 41,
-    "backorder": 797,
+    "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1165,
-    "total_value": 33132040
+    "sum_qty": 1166,
+    "total_value": 33156040
   },
   "products": [
+    {
+      "id": 69430,
+      "name": "CORSAIR MP600 GS 500GB PCIE GEN 4 M.2 NVME SSD (USED ITEM)",
+      "sku": "SSD-NEW-CORSAIR-MP600-GS-500GB-PCIE-GEN-4-M-2-NVME-SS",
+      "permalink": "https://pcbuilders.lk/corsair-ssd-new-corsair-mp600-gs-500gb-pcie-gen-4-m-2-nvme-ss-500gb/",
+      "price_lkr": 24000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-02-06T133529.851.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
     {
       "id": 69424,
       "name": "GIGABYTE B650 AORUS ELITE AX ICE (WIFI) MOTHERBOARD (used item)",
@@ -19494,21 +19509,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/05/image-removebg-preview-53.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
-    },
-    {
-      "id": 19362,
-      "name": "DEEPCOOL LD240 240MM LIQUID COOLER WITH TRIPLE SATUS DISPLAY (3 YEARS WARRANTY)",
-      "sku": "COOL-NEW-DEEPCOOL-LD240-240MM-TRIPLE-SATUS-DISPLA",
-      "permalink": "https://pcbuilders.lk/deepcool-cool-new-deepcool-ld240-240mm-triple-satus-displa/",
-      "price_lkr": 31500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/05/image-removebg-preview-41.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
