@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "scraped_at": "2026-12-28T16:23:56.485Z",
+  "scraped_at": "2026-12-28T16:25:59.433Z",
   "counts": {
     "products": 1350,
     "qty_known": 511,
@@ -7752,6 +7752,21 @@
       "categories": "Desktop RAM, Memory, PC Components"
     },
     {
+      "id": 20688,
+      "name": "THERMALTAKE PACIFIC C360 DDC HARD TUBE WATER COOLING (2 YEARS WARRANTY)",
+      "sku": "COOL-NEW-THERMALTAKE-PACIFIC-C360-DDC-HARD-TUBE-W",
+      "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-pacific-c360-ddc-hard-tube-w/",
+      "price_lkr": 140000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/image-removebg-preview-2023-10-04T225439.636.png",
+      "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
       "id": 20382,
       "name": "PROLINK UPS PRO701SFC (2 YEARS BOARD & 1 YEARS BATTERY)",
       "sku": "GEN-NEW-PROLINK-UPS-PRO701SFC-2-YEARS-BOARD-1-YE",
@@ -8065,21 +8080,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4586-removebg-preview.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 20688,
-      "name": "THERMALTAKE PACIFIC C360 DDC HARD TUBE WATER COOLING (2 YEARS WARRANTY)",
-      "sku": "COOL-NEW-THERMALTAKE-PACIFIC-C360-DDC-HARD-TUBE-W",
-      "permalink": "https://pcbuilders.lk/thermaltake-cool-new-thermaltake-pacific-c360-ddc-hard-tube-w/",
-      "price_lkr": 140000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/10/image-removebg-preview-2023-10-04T225439.636.png",
-      "categories": "CPU Cooling, Liquid Coolers, PC Components"
     },
     {
       "id": 20642,
