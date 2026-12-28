@@ -7203,8 +7203,21 @@
   {
     "date": "2026-12-28",
     "compared_to": "2026-12-28 open",
-    "generated_at": "2026-12-28T08:37:47.500Z",
+    "generated_at": "2026-12-28T08:39:44.061Z",
     "decreases": [
+      {
+        "id": 61087,
+        "name": "AOC 22B30HM2 21.5″ FHD 100Hz Monitor (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-AOC-22B30HM2-21-5-FHD-100HZ",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 28500,
+        "value": 28500,
+        "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-22b30hm2-21-5-fhd-100hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-5.png"
+      },
       {
         "id": 26401,
         "name": "FANTECH ATOM96 MK890V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
@@ -7221,14 +7234,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 8500,
+      "decrease_value": 37000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -8500
+      "net_units": -2,
+      "net_value": -37000
     }
   }
 ]
