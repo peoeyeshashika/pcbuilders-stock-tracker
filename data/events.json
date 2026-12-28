@@ -1,53 +1,5 @@
 [
   {
-    "at": "2026-11-28T09:03:05.521Z",
-    "date": "2026-11-28",
-    "direction": "decrease",
-    "id": 39286,
-    "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
-    "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
-    "from": 5,
-    "to": 3,
-    "delta": -2,
-    "price_lkr": 6000,
-    "value": 12000,
-    "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x433.png",
-    "categories": "UPS, PC Components"
-  },
-  {
-    "at": "2026-11-28T09:13:06.139Z",
-    "date": "2026-11-28",
-    "direction": "decrease",
-    "id": 65325,
-    "name": "MEETION IKEY C210  KEYBOARD &#038; MOUSE COMBO (1 YEARS WARRANTY)",
-    "sku": "GEN-NEW-MEETION-IKEY-C210-KEYBOARD-MOUSE-COMBO",
-    "from": 5,
-    "to": 4,
-    "delta": -1,
-    "price_lkr": 9000,
-    "value": 9000,
-    "permalink": "https://pcbuilders.lk/meetion-gen-new-meetion-ikey-c210-keyboard-mouse-combo/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T161235.252.png",
-    "categories": "Combo Kits"
-  },
-  {
-    "at": "2026-11-28T10:03:04.286Z",
-    "date": "2026-11-28",
-    "direction": "decrease",
-    "id": 61221,
-    "name": "MEETION P100 Large Extended Gaming Mouse Pad (1 YEAR WARRANTY)",
-    "sku": "ACC-NEW-MEETION-P100-LARGE-EXTENDED-MOUSE-PAD",
-    "from": 3,
-    "to": 1,
-    "delta": -2,
-    "price_lkr": 2000,
-    "value": 4000,
-    "permalink": "https://pcbuilders.lk/meetion-acc-new-meetion-p100-large-extended-mouse-pad/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/p100-meetion-official.png",
-    "categories": "Gaming Peripherals, Mouse Mats"
-  },
-  {
     "at": "2026-11-28T10:41:09.426Z",
     "date": "2026-11-28",
     "direction": "decrease",
@@ -7582,5 +7534,21 @@
     "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-22b30hm2-21-5-fhd-100hz/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-5.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-28T10:12:57.838Z",
+    "date": "2026-12-28",
+    "direction": "decrease",
+    "id": 53295,
+    "name": "Arctic MX-7 (4g) (CN) Ultimate Performance Thermal Paste",
+    "sku": "GEN-NEW-ARCTIC-MX-7-4G-CN-ULTIMATE-PERFORMANCE-T",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 3500,
+    "value": 3500,
+    "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png",
+    "categories": "Thermal Paste, CPU Cooling, PC Components"
   }
 ]
