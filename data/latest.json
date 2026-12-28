@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "scraped_at": "2026-12-28T04:41:52.776Z",
+  "scraped_at": "2026-12-28T04:45:01.137Z",
   "counts": {
     "products": 1352,
     "qty_known": 514,
@@ -15133,9 +15133,9 @@
     },
     {
       "id": 50853,
-      "name": "ASUS Dual GeForce RTX 5060 TI 8GBB GDDR7 OC Graphics Card (3 YEARS WARRANTY)",
+      "name": "ASUS Dual GeForce RTX 5060 TI 8GB GDDR7 OC Graphics Card (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-ASUS-DUAL-RTX-5060-TI-8GBB-GDDR7-OC",
-      "permalink": "https://pcbuilders.lk/asus-rtx-5060-ti/",
+      "permalink": "https://pcbuilders.lk/asus-rtx-5060-ti-8gb-2/",
       "price_lkr": 192000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
@@ -16048,7 +16048,7 @@
     },
     {
       "id": 47416,
-      "name": "MSI Geforce RTX 5080 Ventus OC 3X 16GB GDDR7X Graphic Card(3 YEARS WARRANTY)",
+      "name": "MSI Geforce RTX 5080 Ventus OC 3X 16GB GDDR7 Graphic Card(3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5080-VENTUS-OC-3X-16GB",
       "permalink": "https://pcbuilders.lk/msi-rtx-5080-16gb-6/",
       "price_lkr": 774000,
@@ -17548,7 +17548,7 @@
     },
     {
       "id": 34826,
-      "name": "MSI GEFORCE RTX 5060 TI VENTUS 2X OC PLUS 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5060 TI VENTUS 2X OC PLUS 8GB GDDR7 GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "0002843",
       "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb-2/",
       "price_lkr": 286500,
@@ -17563,7 +17563,7 @@
     },
     {
       "id": 34812,
-      "name": "MSI GEFORCE RTX 5050 VENTUS 2X OC 8GB GDDR6X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5050 VENTUS 2X OC 8GB GDDR6 GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "GPU-NEW-MSI-RTX-5050-VENTUS-2X-OC-8GB",
       "permalink": "https://pcbuilders.lk/msi-rtx-5050-8gb/",
       "price_lkr": 164000,
@@ -17953,7 +17953,7 @@
     },
     {
       "id": 33457,
-      "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7X GRAPHICS CARD (3 YEARS WARRANTY)",
+      "name": "MSI GEFORCE RTX 5060 TI SHADOW 2X OC 8GB GDDR7 GRAPHICS CARD (3 YEARS WARRANTY)",
       "sku": "0002842",
       "permalink": "https://pcbuilders.lk/msi-rtx-5060-ti-8gb/",
       "price_lkr": 223000,
