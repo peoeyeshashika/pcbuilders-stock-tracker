@@ -7534,5 +7534,21 @@
     "permalink": "https://pcbuilders.lk/used-gigabyte-mb-used-b560-ultra-durable/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-18.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-28T12:04:31.749Z",
+    "date": "2026-12-28",
+    "direction": "decrease",
+    "id": 21462,
+    "name": "COMPUTER AM5 CPU CONTACT FRAME",
+    "sku": "GEN-NEW-INTEL-COMPUTER-AM5-CONTACT-FRAME",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 3000,
+    "value": 3000,
+    "permalink": "https://pcbuilders.lk/intel-gen-new-intel-computer-am5-contact-frame/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png",
+    "categories": "CPU Contact Frames, CPU Cooling, PC Components"
   }
 ]

@@ -7203,7 +7203,7 @@
   {
     "date": "2026-12-28",
     "compared_to": "2026-12-28 open",
-    "generated_at": "2026-12-28T12:01:57.419Z",
+    "generated_at": "2026-12-28T12:04:31.799Z",
     "decreases": [
       {
         "id": 25502,
@@ -7256,18 +7256,31 @@
         "permalink": "https://pcbuilders.lk/arctic-gen-new-arctic-mx-7-4g-cn-ultimate-performance-t/",
         "categories": "Thermal Paste, CPU Cooling, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-06T162805.141.png"
+      },
+      {
+        "id": 21462,
+        "name": "COMPUTER AM5 CPU CONTACT FRAME",
+        "sku": "GEN-NEW-INTEL-COMPUTER-AM5-CONTACT-FRAME",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 3000,
+        "value": 3000,
+        "permalink": "https://pcbuilders.lk/intel-gen-new-intel-computer-am5-contact-frame/",
+        "categories": "CPU Contact Frames, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 70500,
+      "decrease_value": 73500,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -70500
+      "net_units": -5,
+      "net_value": -73500
     }
   }
 ]
