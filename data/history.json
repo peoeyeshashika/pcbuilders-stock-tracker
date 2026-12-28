@@ -7203,8 +7203,21 @@
   {
     "date": "2026-12-28",
     "compared_to": "2026-12-28 open",
-    "generated_at": "2026-12-28T10:45:24.318Z",
+    "generated_at": "2026-12-28T10:47:21.037Z",
     "decreases": [
+      {
+        "id": 25502,
+        "name": "GIGABYTE B560 ULTRA DURABLE MOTHERBOARD (USED ITEM)",
+        "sku": "MB-USED-B560-ULTRA-DURABLE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 30000,
+        "value": 30000,
+        "permalink": "https://pcbuilders.lk/used-gigabyte-mb-used-b560-ultra-durable/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-18.png"
+      },
       {
         "id": 61087,
         "name": "AOC 22B30HM2 21.5″ FHD 100Hz Monitor (3 YEARS WARRANTY)",
@@ -7247,14 +7260,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 3,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 3,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 40500,
+      "decrease_value": 70500,
       "increase_value": 0,
-      "net_units": -3,
-      "net_value": -40500
+      "net_units": -4,
+      "net_value": -70500
     }
   }
 ]
