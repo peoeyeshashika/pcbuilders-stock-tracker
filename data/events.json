@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-29T06:21:05.284Z",
-    "date": "2026-11-29",
-    "direction": "decrease",
-    "id": 24694,
-    "name": "COMPUTER CABLE – POWER CABLE",
-    "sku": "ACC-NEW-COMPUTER-CABLE&amp;#8212;POWER-CABLE",
-    "from": 7,
-    "to": 6,
-    "delta": -1,
-    "price_lkr": 500,
-    "value": 500,
-    "permalink": "https://pcbuilders.lk/computer-4/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
-    "categories": "Power Cables, Cables &amp;amp; Adapters"
-  },
-  {
     "at": "2026-11-29T07:11:11.553Z",
     "date": "2026-11-29",
     "direction": "increase",
@@ -7582,5 +7566,21 @@
     "permalink": "https://pcbuilders.lk/ryzen-combo-2026-5700g-creator-pack-16gb-white/",
     "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-4-ryzen-5700g-creator-pack-500x500.png",
     "categories": "Combo Kits, PC Components"
+  },
+  {
+    "at": "2026-12-29T06:30:08.361Z",
+    "date": "2026-12-29",
+    "direction": "increase",
+    "id": 67141,
+    "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
+    "from": 3,
+    "to": 4,
+    "delta": 1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
   }
 ]
