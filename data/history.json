@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T09:58:09.830Z",
+    "generated_at": "2026-12-29T10:00:10.909Z",
     "decreases": [
       {
         "id": 35069,
@@ -7300,6 +7300,19 @@
         "permalink": "https://pcbuilders.lk/amd-ryzen-7/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3785-removebg-preview-1.png"
+      },
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
       },
       {
         "id": 62628,
@@ -7500,14 +7513,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 14,
       "increase_items": 3,
-      "decrease_units": 14,
+      "decrease_units": 15,
       "increase_units": 6,
-      "decrease_value": 268300,
+      "decrease_value": 313300,
       "increase_value": 211000,
-      "net_units": -8,
-      "net_value": -57300
+      "net_units": -9,
+      "net_value": -102300
     }
   }
 ]
