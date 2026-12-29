@@ -1,37 +1,5 @@
 [
   {
-    "at": "2026-11-29T07:11:11.553Z",
-    "date": "2026-11-29",
-    "direction": "increase",
-    "id": 42281,
-    "name": "casing fans – 4 pro white – pwm",
-    "sku": "COOL-NEW-FANS&amp;#8212;4-PRO-WHITE&amp;#8212;PWM",
-    "from": 1,
-    "to": 6,
-    "delta": 5,
-    "price_lkr": 1800,
-    "value": 9000,
-    "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-white-pwm-white/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T155611.810.png",
-    "categories": "Case Fans, PC Components"
-  },
-  {
-    "at": "2026-11-29T07:41:12.528Z",
-    "date": "2026-11-29",
-    "direction": "decrease",
-    "id": 43564,
-    "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
-    "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
-    "from": 7,
-    "to": 6,
-    "delta": -1,
-    "price_lkr": 45000,
-    "value": 45000,
-    "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png",
-    "categories": "SIM RACING, Steering Wheels"
-  },
-  {
     "at": "2026-11-29T09:51:14.409Z",
     "date": "2026-11-29",
     "direction": "decrease",
@@ -7582,5 +7550,21 @@
     "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png",
     "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-29T08:04:08.733Z",
+    "date": "2026-12-29",
+    "direction": "increase",
+    "id": 42276,
+    "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
+    "from": 1,
+    "to": 3,
+    "delta": 2,
+    "price_lkr": 57000,
+    "value": 114000,
+    "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
