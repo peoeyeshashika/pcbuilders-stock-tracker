@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T12:54:10.266Z",
+    "generated_at": "2026-12-29T12:56:07.039Z",
     "decreases": [
       {
         "id": 49612,
@@ -7471,19 +7471,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-80.png"
       },
       {
-        "id": 30433,
-        "name": "128GB SATA SSD (USED ITEM)",
-        "sku": "SSD-USED-128GB-2",
-        "from": 7,
-        "to": 6,
-        "delta": -1,
-        "price_lkr": 7000,
-        "value": 7000,
-        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
-        "categories": "PC Components, SATA SSD, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
-      },
-      {
         "id": 39286,
         "name": "Prolink Ups Battery (12V / 8.2Ah) (1 YEAR WARRANTY)",
         "sku": "GEN-NEW-PROLINK-UPS-BATTERY-12V-8-2AH",
@@ -7495,6 +7482,19 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
         "categories": "UPS, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
+      },
+      {
+        "id": 30433,
+        "name": "128GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-128GB-2",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
       }
     ],
     "increases": [
@@ -7543,10 +7543,10 @@
       "increase_items": 3,
       "decrease_units": 17,
       "increase_units": 6,
-      "decrease_value": 439800,
+      "decrease_value": 437800,
       "increase_value": 211000,
       "net_units": -11,
-      "net_value": -228800
+      "net_value": -226800
     }
   }
 ]
