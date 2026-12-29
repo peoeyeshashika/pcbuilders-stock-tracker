@@ -7286,8 +7286,21 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T11:24:05.055Z",
+    "generated_at": "2026-12-29T11:26:06.151Z",
     "decreases": [
+      {
+        "id": 49612,
+        "name": "TUF VG27AQ5A Gaming Monitor 27inch, QHD(2560×1440), 200Hz, Fast IPS MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-TUF-VG27AQ5A-27INCH-QHD-2560X1440-200HZ-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 75000,
+        "value": 75000,
+        "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png"
+      },
       {
         "id": 35069,
         "name": "AMD RYZEN 7 5700G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
@@ -7513,14 +7526,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 3,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 6,
-      "decrease_value": 328300,
+      "decrease_value": 403300,
       "increase_value": 211000,
-      "net_units": -9,
-      "net_value": -117300
+      "net_units": -10,
+      "net_value": -192300
     }
   }
 ]

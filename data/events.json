@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-29T11:21:07.630Z",
-    "date": "2026-11-29",
-    "direction": "decrease",
-    "id": 49145,
-    "name": "Anker Soundcore R60i NC Earbuds BLACK (1 YEARS &#038; 6 MONTHS WARRANTY)",
-    "sku": "GEN-NEW-ANKER-SOUNDCORE-R60I-NC-EARBUDS-BLACK-1-",
-    "from": 7,
-    "to": 6,
-    "delta": -1,
-    "price_lkr": 11000,
-    "value": 11000,
-    "permalink": "https://pcbuilders.lk/anker-gen-new-anker-soundcore-r60i-nc-earbuds-black-1-black/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-14T150034.983.png",
-    "categories": "Earbuds, Mobile, Mobile Accessories"
-  },
-  {
     "at": "2026-11-30T07:47:25.886Z",
     "date": "2026-11-30",
     "direction": "decrease",
@@ -7742,5 +7726,21 @@
     "permalink": "https://pcbuilders.lk/asus-hs-new-asus-a302-tuf-gaming-h1-gen-ii/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-10-18T150809.319.png",
     "categories": "Gaming Peripherals, Headsets"
+  },
+  {
+    "at": "2026-12-29T11:26:06.121Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 49612,
+    "name": "TUF VG27AQ5A Gaming Monitor 27inch, QHD(2560×1440), 200Hz, Fast IPS MONITOR (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-TUF-VG27AQ5A-27INCH-QHD-2560X1440-200HZ-",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 75000,
+    "value": 75000,
+    "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
