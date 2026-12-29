@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T08:18:03.540Z",
+    "generated_at": "2026-12-29T08:20:04.849Z",
     "decreases": [
       {
         "id": 35654,
@@ -7369,6 +7369,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
       },
       {
+        "id": 35059,
+        "name": "AMD RYZEN 5 3400G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
+        "sku": "0002656",
+        "from": 1,
+        "to": 4,
+        "delta": 3,
+        "price_lkr": 32000,
+        "value": 96000,
+        "permalink": "https://pcbuilders.lk/amd-ryzen-5/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/3400g.png"
+      },
+      {
         "id": 67141,
         "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
         "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
@@ -7384,13 +7397,13 @@
     ],
     "totals": {
       "decrease_items": 5,
-      "increase_items": 2,
+      "increase_items": 3,
       "decrease_units": 5,
-      "increase_units": 3,
+      "increase_units": 6,
       "decrease_value": 59500,
-      "increase_value": 115000,
-      "net_units": -2,
-      "net_value": 55500
+      "increase_value": 211000,
+      "net_units": 1,
+      "net_value": 151500
     }
   }
 ]

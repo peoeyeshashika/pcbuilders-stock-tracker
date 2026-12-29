@@ -7566,5 +7566,21 @@
     "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-29T08:20:04.825Z",
+    "date": "2026-12-29",
+    "direction": "increase",
+    "id": 35059,
+    "name": "AMD RYZEN 5 3400G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
+    "sku": "0002656",
+    "from": 1,
+    "to": 4,
+    "delta": 3,
+    "price_lkr": 32000,
+    "value": 96000,
+    "permalink": "https://pcbuilders.lk/amd-ryzen-5/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/3400g.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]
