@@ -7678,5 +7678,21 @@
     "permalink": "https://pcbuilders.lk/msi-mb-new-msi-a520m-a-pro/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-37-1.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2026-12-29T08:28:04.316Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 22199,
+    "name": "ARCTIC FREEZER 36 A-RGB BLACK AIR COOLER (6 YEARS WARRANTY)",
+    "sku": "COOL-NEW-ARCTIC-FREEZER-36-A-RGB-BLACK",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 19500,
+    "value": 19500,
+    "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-freezer-36-a-rgb-black-black/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
   }
 ]

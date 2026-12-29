@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T08:26:05.094Z",
+    "generated_at": "2026-12-29T08:28:04.366Z",
     "decreases": [
       {
         "id": 35069,
@@ -7365,6 +7365,19 @@
         "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx550-certified/",
         "categories": "Power Supplies, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-23T164534.122.png"
+      },
+      {
+        "id": 22199,
+        "name": "ARCTIC FREEZER 36 A-RGB BLACK AIR COOLER (6 YEARS WARRANTY)",
+        "sku": "COOL-NEW-ARCTIC-FREEZER-36-A-RGB-BLACK",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 19500,
+        "value": 19500,
+        "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-freezer-36-a-rgb-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png"
       },
       {
         "id": 19627,
@@ -7461,14 +7474,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 3,
-      "decrease_units": 11,
+      "decrease_units": 12,
       "increase_units": 6,
-      "decrease_value": 213300,
+      "decrease_value": 232800,
       "increase_value": 211000,
-      "net_units": -5,
-      "net_value": -2300
+      "net_units": -6,
+      "net_value": -21800
     }
   }
 ]
