@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T08:04:08.733Z",
+  "scraped_at": "2026-12-29T08:06:08.547Z",
   "counts": {
-    "products": 1347,
-    "qty_known": 508,
+    "products": 1346,
+    "qty_known": 507,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1151,
-    "total_value": 34503340
+    "sum_qty": 1150,
+    "total_value": 34467340
   },
   "products": [
     {
@@ -175,21 +175,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/c235-usb-wired-office-keyboard-and-mouse-combo-500x500.png",
       "categories": "Combo Kits, Gaming Peripherals"
-    },
-    {
-      "id": 69430,
-      "name": "CORSAIR MP600 GS 500GB PCIE GEN 4 M.2 NVME SSD (USED ITEM)",
-      "sku": "SSD-NEW-CORSAIR-MP600-GS-500GB-PCIE-GEN-4-M-2-NVME-SS",
-      "permalink": "https://pcbuilders.lk/corsair-ssd-new-corsair-mp600-gs-500gb-pcie-gen-4-m-2-nvme-ss-500gb/",
-      "price_lkr": 24000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-02-06T133529.851.png",
-      "categories": "NVMe SSD, PC Components, Storage"
     },
     {
       "id": 69424,
@@ -6166,7 +6151,7 @@
       "name": "INTEL CORE I5-12400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-INTEL-CORE-I5-12400F-2",
       "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-12400f-2/",
-      "price_lkr": 57000,
+      "price_lkr": 51000,
       "is_in_stock": true,
       "stock_text": "2 in stock",
       "qty": 2,
@@ -20220,5 +20205,5 @@
   "baseline": false,
   "previous_date": "2026-12-29 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
