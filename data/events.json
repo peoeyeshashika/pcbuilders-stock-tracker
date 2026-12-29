@@ -7566,5 +7566,21 @@
     "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
     "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-29T05:30:14.655Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 69532,
+    "name": "Ryzen 7 5700G + 16GB Corsair DDR4 + 240mm AIO + Corsair 3500X ARGB Case Combo Pack",
+    "sku": "COMBO-2026-5700G-CREATOR-PACK",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 179500,
+    "value": 179500,
+    "permalink": "https://pcbuilders.lk/ryzen-combo-2026-5700g-creator-pack-16gb-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-4-ryzen-5700g-creator-pack-500x500.png",
+    "categories": "Combo Kits, PC Components"
   }
 ]
