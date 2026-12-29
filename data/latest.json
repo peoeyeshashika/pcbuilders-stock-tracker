@@ -1,16 +1,106 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T04:58:10.834Z",
+  "scraped_at": "2026-12-29T05:00:04.864Z",
   "counts": {
     "products": 1357,
-    "qty_known": 516,
+    "qty_known": 518,
     "qty_hidden": 41,
-    "backorder": 800,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1166,
-    "total_value": 33169340
+    "sum_qty": 1164,
+    "total_value": 34909340
   },
   "products": [
+    {
+      "id": 69536,
+      "name": "TTRacing Swift X Pro Gaming Chair + Microlab 2.1 Subwoofer Combo Pack",
+      "sku": "COMBO-2026-TTRACING-SOUND-PACK",
+      "permalink": "https://pcbuilders.lk/ttracing-swift-x-pro-chair-microlab-subwoofer-combo-pack/",
+      "price_lkr": 101500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-6-streamer-chair-sound-500x500.png",
+      "categories": "Combo Kits, Gaming &amp; Desk Setup"
+    },
+    {
+      "id": 69534,
+      "name": "ASUS Dual RX 9050 8GB + Thermaltake View 290 ARGB Case + Microlab 2.1 Subwoofer Combo Pack",
+      "sku": "COMBO-2026-RX9050-GAMING-PACK",
+      "permalink": "https://pcbuilders.lk/asus-rx-9050-8gb-thermaltake-view-290-microlab-combo-pack/",
+      "price_lkr": 200000,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-5-rx9050-gaming-pack-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
+    {
+      "id": 69532,
+      "name": "Ryzen 7 5700G + 16GB Corsair DDR4 + 240mm AIO + White Case & 500W PSU Combo Pack",
+      "sku": "COMBO-2026-5700G-CREATOR-PACK",
+      "permalink": "https://pcbuilders.lk/ryzen-7-5700g-16gb-ddr4-240-aio-soeyi-case-combo-pack/",
+      "price_lkr": 154000,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-4-ryzen-5700g-creator-pack-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
+    {
+      "id": 69530,
+      "name": "AM5 Ryzen 5 8600G + ROG Strix B650E-F WiFi + 240mm Liquid Cooler Combo Pack",
+      "sku": "COMBO-2026-AM5-8600G-PACK",
+      "permalink": "https://pcbuilders.lk/am5-ryzen-5-8600g-rog-b650ef-240-aio-combo-pack/",
+      "price_lkr": 149000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-3-am5-ryzen-8600g-pack-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
+    {
+      "id": 69528,
+      "name": "Powered By ASUS ROG Flagship Halo Pack (Hyperion GR701 + Thor 1200W + Strix X870-A WiFi)",
+      "sku": "COMBO-2026-PBA-ROG-HALO",
+      "permalink": "https://pcbuilders.lk/powered-by-asus-rog-hyperion-thor-1200w-x870a-combo-pack/",
+      "price_lkr": 510500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-2-pba-flagship-halo-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
+    {
+      "id": 69526,
+      "name": "Intel Core i9-14900K + MSI Z790 Gaming Plus WiFi DDR5 + 360mm AIO Combo Pack",
+      "sku": "COMBO-2026-I9-14900K-MSI-360",
+      "permalink": "https://pcbuilders.lk/intel-i9-14900k-msi-z790-jl-360-combo-pack/",
+      "price_lkr": 283000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-1b-i9-14900k-msi-z790-360-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
     {
       "id": 69524,
       "name": "Intel Core i9-14900K + ASUS TUF Z790 WiFi DDR5 + Corsair 360mm AIO Combo Pack",
@@ -1512,21 +1602,6 @@
       "categories": "Action Figures"
     },
     {
-      "id": 65749,
-      "name": "MARVEL black panther (20cm)",
-      "sku": "FIGURE-NEW-BLACK-PANTHER-20CM",
-      "permalink": "https://pcbuilders.lk/marvel-figure-new-black-panther-20cm-black/",
-      "price_lkr": 5000,
-      "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png",
-      "categories": "Action Figures"
-    },
-    {
       "id": 65585,
       "name": "Ethernet Patch Internet White Cable Cat 6 – 1.5M",
       "sku": "CABLE-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT-6-1-5",
@@ -2995,21 +3070,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Gaming PCs, Used Gaming PCs"
-    },
-    {
-      "id": 62209,
-      "name": "AMD RYZEN 5 8500G PROCESSOR (TRAY) (USED ITEM)",
-      "sku": "CPU-USED-AMD-RYZEN-5-8500G-PROCESSOR-TRAY",
-      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-8500g-processor-tray/",
-      "price_lkr": 52000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-19T105933.912.png",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 62209,
@@ -6012,21 +6072,6 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
-      "id": 42505,
-      "name": "INTEL CORE I5-14600K PROCESSOR (USED ITEM)",
-      "sku": "CPU-USED-INTEL-CORE-I5-14600K",
-      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-14600k/",
-      "price_lkr": 78000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
       "id": 42281,
       "name": "casing fans – 4 pro white – pwm",
       "sku": "COOL-NEW-FANS&#8212;4-PRO-WHITE&#8212;PWM",
@@ -7494,21 +7539,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
-      "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 25093,
-      "name": "LEXAR NM620 256GB NVMe (3 YEARS WARRANTY)",
-      "sku": "SSD-NEW-LEXAR-NM620-256GB-NVME",
-      "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
-      "price_lkr": 22500,
-      "is_in_stock": true,
-      "stock_text": "5 in stock",
-      "qty": 5,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
@@ -10494,21 +10524,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05TLK-hero-500x500.jpg",
-      "categories": "Laptops, New Laptops"
-    },
-    {
-      "id": 67676,
-      "name": "Lenovo ThinkBook 16 G9 – Core Ultra 5, 16GB, 512GB SSD – 21URA05SLK (1 YEAR WARRANTY)",
-      "sku": "21URA05SLK",
-      "permalink": "https://pcbuilders.lk/lenovo-21ura05slk-16gb/",
-      "price_lkr": 543818,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05SLK-hero-500x500.jpg",
       "categories": "Laptops, New Laptops"
     },
     {
@@ -14994,21 +15009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T111817.152-500x417.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 53404,
-      "name": "ASROCK A620AM-HVS MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-A620AM-HVS",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a620am-hvs/",
-      "price_lkr": 34500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T100518.475-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
