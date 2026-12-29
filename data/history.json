@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T11:14:03.066Z",
+    "generated_at": "2026-12-29T11:16:10.044Z",
     "decreases": [
       {
         "id": 35069,
@@ -7469,19 +7469,6 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
         "categories": "UPS, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
-      },
-      {
-        "id": 19533,
-        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
-        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 2500,
-        "value": 2500,
-        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
-        "categories": "Gaming Peripherals, Mouse Mats",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       }
     ],
     "increases": [
@@ -7526,14 +7513,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 14,
       "increase_items": 3,
-      "decrease_units": 16,
+      "decrease_units": 15,
       "increase_units": 6,
-      "decrease_value": 330800,
+      "decrease_value": 328300,
       "increase_value": 211000,
-      "net_units": -10,
-      "net_value": -119800
+      "net_units": -9,
+      "net_value": -117300
     }
   }
 ]
