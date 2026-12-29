@@ -7694,5 +7694,37 @@
     "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-freezer-36-a-rgb-black-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png",
     "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-29T09:34:12.428Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 62628,
+    "name": "AOC 24B30H2 23.8″ FHD IPS 120Hz MONITOR (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-AOC-24B30H2",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 33000,
+    "value": 33000,
+    "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png",
+    "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-29T09:34:12.428Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 19533,
+    "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+    "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 2500,
+    "value": 2500,
+    "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png",
+    "categories": "Gaming Peripherals, Mouse Mats"
   }
 ]

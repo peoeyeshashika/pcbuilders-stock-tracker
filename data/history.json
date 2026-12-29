@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T09:32:10.701Z",
+    "generated_at": "2026-12-29T09:34:12.475Z",
     "decreases": [
       {
         "id": 35069,
@@ -7300,6 +7300,19 @@
         "permalink": "https://pcbuilders.lk/amd-ryzen-7/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3785-removebg-preview-1.png"
+      },
+      {
+        "id": 62628,
+        "name": "AOC 24B30H2 23.8″ FHD IPS 120Hz MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-AOC-24B30H2",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/aoc-mon-new-aoc-24b30h2/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/aoc-24b30h2-23-8-ips-120hz-monitor.png"
       },
       {
         "id": 19871,
@@ -7430,6 +7443,19 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
         "categories": "UPS, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
+      },
+      {
+        "id": 19533,
+        "name": "FANTECH VIGIL MP806 GAMING MOUSEPAD",
+        "sku": "GEN-NEW-FANTECH-VIGIL-MP806-GAMING-MOUSEPAD",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 2500,
+        "value": 2500,
+        "permalink": "https://pcbuilders.lk/fantech-vigil-mp806/",
+        "categories": "Gaming Peripherals, Mouse Mats",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-26.png"
       }
     ],
     "increases": [
@@ -7474,14 +7500,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 12,
+      "decrease_units": 14,
       "increase_units": 6,
-      "decrease_value": 232800,
+      "decrease_value": 268300,
       "increase_value": 211000,
-      "net_units": -6,
-      "net_value": -21800
+      "net_units": -8,
+      "net_value": -57300
     }
   }
 ]
