@@ -1,14 +1,14 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T06:02:10.618Z",
+  "scraped_at": "2026-12-29T06:04:06.152Z",
   "counts": {
-    "products": 1352,
-    "qty_known": 513,
+    "products": 1348,
+    "qty_known": 509,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1152,
-    "total_value": 34565840
+    "sum_qty": 1148,
+    "total_value": 34298840
   },
   "products": [
     {
@@ -54,21 +54,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-4-ryzen-5700g-creator-pack-500x500.png",
-      "categories": "Combo Kits, PC Components"
-    },
-    {
-      "id": 69530,
-      "name": "AM5 Ryzen 5 8600G + ROG Strix B650E-F WiFi + 240mm Liquid Cooler Combo Pack",
-      "sku": "COMBO-2026-AM5-8600G-PACK",
-      "permalink": "https://pcbuilders.lk/am5-combo-2026-am5-8600g-pack/",
-      "price_lkr": 149000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-3-am5-ryzen-8600g-pack-500x500.png",
       "categories": "Combo Kits, PC Components"
     },
     {
@@ -3762,21 +3747,6 @@
       "categories": "Monitor Arms, Monitors &amp; Display"
     },
     {
-      "id": 55689,
-      "name": "Gamdias NOTUS M11203 120mm ARGB 3 Fan Pack (1 YEARS WARRANTY)",
-      "sku": "COOL-NEW-GAMDIAS-NOTUS-M11203-120MM-ARGB-3-FAN-PA",
-      "permalink": "https://pcbuilders.lk/gamdias-cool-new-gamdias-notus-m11203-120mm-argb-3-fan-pa/",
-      "price_lkr": 8000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/08/image-removebg-preview-2026-08-20T131326.716.png",
-      "categories": "Case Fans, PC Components"
-    },
-    {
       "id": 55508,
       "name": "VERBATIM 66519 Wireless Keyboard & Mouse Combo (3 years warranty)",
       "sku": "GEN-NEW-VERBATIM-66519-WIRELESS-COMBO",
@@ -4405,21 +4375,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-31T133038.543.png",
       "categories": "PC Components, Power Supplies"
-    },
-    {
-      "id": 54596,
-      "name": "ROG STRIX B650E-F GAMING WIFI MOTHER BOARD (USED TEAM)",
-      "sku": "MB-USED-ROG-STRIX-B650E-F-GAMING-WIFI-MOTHER-BOA",
-      "permalink": "https://pcbuilders.lk/used-rog-mb-used-rog-strix-b650e-f-gaming-wifi-mother-boa/",
-      "price_lkr": 70000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-25T125053.350-500x367.png",
-      "categories": "Motherboards, PC Components"
     },
     {
       "id": 54464,
@@ -5485,21 +5440,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/UGREEN-1-Meter-16K-Type-C-to-DisplayPort-Nylon-Braided-Cable-CM707-25863-1-Year-Warranty-ugreenlk_-500x500.webp",
       "categories": "DisplayPort Cables, Cables &amp; Adapters"
-    },
-    {
-      "id": 47229,
-      "name": "Corsair FRAME 4000D RS ARGB Airflow Mid-Tower ATX Black Case (2 Years Warranty)",
-      "sku": "0002878",
-      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-frame-4000d-rs-argb-airflow-mid-black/",
-      "price_lkr": 40000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/8613.jpg",
-      "categories": "PC Cases, PC Components"
     },
     {
       "id": 47215,
