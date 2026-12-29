@@ -1,16 +1,31 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T08:28:04.316Z",
+  "scraped_at": "2026-12-29T08:30:04.855Z",
   "counts": {
-    "products": 1345,
-    "qty_known": 509,
+    "products": 1347,
+    "qty_known": 511,
     "qty_hidden": 41,
     "backorder": 795,
     "out_of_stock": 0,
-    "sum_qty": 1158,
-    "total_value": 34958040
+    "sum_qty": 1164,
+    "total_value": 35128040
   },
   "products": [
+    {
+      "id": 69561,
+      "name": "ASUS Dual GeForce RTX 3050 6GB Graphic card (USED ITEM)",
+      "sku": "GPU-USED-ASUS-DUAL-GEFORCE-RTX-3050-6GB",
+      "permalink": "https://pcbuilders.lk/used-asus-rtx-3050-8gb-2/",
+      "price_lkr": 120000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/fwebp-2-500x500.png",
+      "categories": "Graphics Cards, PC Components"
+    },
     {
       "id": 69536,
       "name": "TTRacing Swift X Pro Gaming Chair + Microlab 2.1 Subwoofer Combo Pack",
@@ -7630,6 +7645,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-99.png",
       "categories": "CPU Contact Frames, CPU Cooling, PC Components"
+    },
+    {
+      "id": 21012,
+      "name": "256GB SATA SSD (USED ITEM)",
+      "sku": "SSD-USED-256GB",
+      "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
+      "price_lkr": 10000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+      "categories": "PC Components, SATA SSD, Storage"
     },
     {
       "id": 20926,
@@ -20190,5 +20220,5 @@
   "baseline": false,
   "previous_date": "2026-12-29 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
