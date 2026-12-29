@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T15:52:05.920Z",
+  "scraped_at": "2026-12-29T15:54:04.267Z",
   "counts": {
     "products": 1353,
     "qty_known": 516,
@@ -8368,9 +8368,9 @@
     },
     {
       "id": 69578,
-      "name": "AFOX GTX 1660 Ti 6GB Dual Fan Graphiics Card ( 1 YEARS WARRANTY)",
+      "name": "AFOX GTX 1660 TI 6GB DUAL FAN GRAPHICS CARD (1 YEAR WARRANTY)",
       "sku": "GPU-NEW-AFOX-GTX-1660-TI-6GB-DUAL-FAN-GRAPHIICS-CARD",
-      "permalink": "https://pcbuilders.lk/auto/",
+      "permalink": "https://pcbuilders.lk/afox-gtx-1660-ti-6gb/",
       "price_lkr": 84000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
@@ -8379,7 +8379,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/10361.png",
-      "categories": "Graphics Cards"
+      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 69271,
