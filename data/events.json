@@ -7742,5 +7742,21 @@
     "permalink": "https://pcbuilders.lk/tuf-mon-new-tuf-vg27aq5a-27inch-qhd-2560x1440-200hz/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-02T114936.196.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2026-12-29T11:50:11.548Z",
+    "date": "2026-12-29",
+    "direction": "decrease",
+    "id": 25096,
+    "name": "LEXAR NM620 512GB NVMe (3 YEARS WARRANTY)",
+    "sku": "SSD-NEW-LEXAR-NM620-512GB-NVME",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 36500,
+    "value": 36500,
+    "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
+    "categories": "NVMe SSD, PC Components, Storage"
   }
 ]
