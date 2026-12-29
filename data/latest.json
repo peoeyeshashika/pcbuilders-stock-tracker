@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T08:12:05.811Z",
+  "scraped_at": "2026-12-29T08:14:04.821Z",
   "counts": {
     "products": 1346,
     "qty_known": 507,
@@ -8,7 +8,7 @@
     "backorder": 798,
     "out_of_stock": 0,
     "sum_qty": 1150,
-    "total_value": 34461340
+    "total_value": 34458340
   },
   "products": [
     {
@@ -6661,7 +6661,7 @@
       "name": "AMD RYZEN 5 3400G (TRAY) PROCESSOR (3 YEARS WARRANTY)",
       "sku": "0002656",
       "permalink": "https://pcbuilders.lk/amd-ryzen-5/",
-      "price_lkr": 35000,
+      "price_lkr": 32000,
       "is_in_stock": true,
       "stock_text": "1 in stock",
       "qty": 1,
