@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T08:30:04.855Z",
+  "scraped_at": "2026-12-29T08:32:03.982Z",
   "counts": {
     "products": 1347,
     "qty_known": 511,
@@ -8,7 +8,7 @@
     "backorder": 795,
     "out_of_stock": 0,
     "sum_qty": 1164,
-    "total_value": 35128040
+    "total_value": 35135540
   },
   "products": [
     {
@@ -7651,7 +7651,7 @@
       "name": "256GB SATA SSD (USED ITEM)",
       "sku": "SSD-USED-256GB",
       "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
-      "price_lkr": 10000,
+      "price_lkr": 11500,
       "is_in_stock": true,
       "stock_text": "5 in stock",
       "qty": 5,
