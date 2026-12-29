@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T08:14:04.821Z",
+  "scraped_at": "2026-12-29T08:16:07.461Z",
   "counts": {
     "products": 1346,
     "qty_known": 507,
@@ -19710,7 +19710,7 @@
       "id": 18881,
       "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "0002570",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5600x/",
+      "permalink": "https://pcbuilders.lk/amd-ryzen-5-2/",
       "price_lkr": 47000,
       "is_in_stock": true,
       "stock_text": "",
@@ -19726,7 +19726,7 @@
       "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
       "sku": "CPU-NEW-AMD-RYZEN-5-5500",
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
-      "price_lkr": 34000,
+      "price_lkr": 36500,
       "is_in_stock": true,
       "stock_text": "",
       "qty": null,
