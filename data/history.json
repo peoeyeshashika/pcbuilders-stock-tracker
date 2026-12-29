@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T15:40:03.295Z",
+    "generated_at": "2026-12-29T15:42:02.646Z",
     "decreases": [
       {
         "id": 49612,
@@ -7482,19 +7482,6 @@
         "permalink": "https://pcbuilders.lk/prolink-gen-new-prolink-ups-battery-12v-8-2ah/",
         "categories": "UPS, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/10/image-removebg-preview-2025-10-26T120657.147-500x375.png"
-      },
-      {
-        "id": 30433,
-        "name": "128GB SATA SSD (USED ITEM)",
-        "sku": "SSD-USED-128GB-2",
-        "from": 7,
-        "to": 6,
-        "delta": -1,
-        "price_lkr": 5000,
-        "value": 5000,
-        "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
-        "categories": "PC Components, SATA SSD, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
       }
     ],
     "increases": [
@@ -7539,14 +7526,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 16,
+      "decrease_items": 15,
       "increase_items": 3,
-      "decrease_units": 17,
+      "decrease_units": 16,
       "increase_units": 6,
-      "decrease_value": 437800,
+      "decrease_value": 432800,
       "increase_value": 211000,
-      "net_units": -11,
-      "net_value": -226800
+      "net_units": -10,
+      "net_value": -221800
     }
   }
 ]

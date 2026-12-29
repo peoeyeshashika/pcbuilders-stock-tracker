@@ -7758,5 +7758,21 @@
     "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-512gb-nvme-512gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
     "categories": "NVMe SSD, PC Components, Storage"
+  },
+  {
+    "at": "2026-12-29T15:42:02.594Z",
+    "date": "2026-12-29",
+    "direction": "increase",
+    "id": 30433,
+    "name": "128GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-128GB-2",
+    "from": 6,
+    "to": 7,
+    "delta": 1,
+    "price_lkr": 5000,
+    "value": 5000,
+    "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
   }
 ]
