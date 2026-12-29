@@ -7286,7 +7286,7 @@
   {
     "date": "2026-12-29",
     "compared_to": "2026-12-29 open",
-    "generated_at": "2026-12-29T10:54:05.772Z",
+    "generated_at": "2026-12-29T10:56:07.411Z",
     "decreases": [
       {
         "id": 35069,
@@ -7406,6 +7406,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png"
       },
       {
+        "id": 61112,
+        "name": "ASUS A302 TUF GAMING H1 GEN II GAMING HEADSET (1 YEAR WARRANTY)",
+        "sku": "HS-NEW-ASUS-A302-TUF-GAMING-H1-GEN-II",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 17500,
+        "value": 17500,
+        "permalink": "https://pcbuilders.lk/asus-hs-new-asus-a302-tuf-gaming-h1-gen-ii/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-10-18T150809.319.png"
+      },
+      {
         "id": 19627,
         "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
         "sku": "0001723",
@@ -7513,14 +7526,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 3,
-      "decrease_units": 15,
+      "decrease_units": 16,
       "increase_units": 6,
-      "decrease_value": 313300,
+      "decrease_value": 330800,
       "increase_value": 211000,
-      "net_units": -9,
-      "net_value": -102300
+      "net_units": -10,
+      "net_value": -119800
     }
   }
 ]
