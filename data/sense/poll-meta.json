@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-29T13:30:13.695Z",
+  "scraped_at": "2026-12-29T13:40:50.502Z",
   "mode": "in_stock_smart",
   "pages_fetched": 196,
-  "duration_seconds": 881,
-  "products": 3555,
-  "in_stock": 3433,
-  "sum_qty": 342048,
-  "total_value": 1723521063.9,
-  "changed": false,
-  "change_count": 0
+  "duration_seconds": 617,
+  "products": 3556,
+  "in_stock": 3432,
+  "sum_qty": 342047,
+  "total_value": 1723496213.9,
+  "changed": true,
+  "change_count": 1
 }
