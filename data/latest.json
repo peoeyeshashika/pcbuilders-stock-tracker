@@ -1,16 +1,31 @@
 {
   "date": "2026-12-29",
-  "scraped_at": "2026-12-29T04:56:07.687Z",
+  "scraped_at": "2026-12-29T04:58:10.834Z",
   "counts": {
-    "products": 1350,
-    "qty_known": 511,
+    "products": 1357,
+    "qty_known": 516,
     "qty_hidden": 41,
-    "backorder": 798,
+    "backorder": 800,
     "out_of_stock": 0,
-    "sum_qty": 1153,
-    "total_value": 32617340
+    "sum_qty": 1166,
+    "total_value": 33169340
   },
   "products": [
+    {
+      "id": 69524,
+      "name": "Intel Core i9-14900K + ASUS TUF Z790 WiFi DDR5 + Corsair 360mm AIO Combo Pack",
+      "sku": "COMBO-2026-I9-14900K-ASUS-360",
+      "permalink": "https://pcbuilders.lk/intel-i9-14900k-asus-z790-corsair-360-combo-pack/",
+      "price_lkr": 284500,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-1a-i9-14900k-asus-z790-360-500x500.png",
+      "categories": "Combo Kits, PC Components"
+    },
     {
       "id": 69445,
       "name": "MEETION BTM010L Left-Handed Ergonomic Wireless Mouse (1 YEAR WARRANTY)",
@@ -1497,6 +1512,21 @@
       "categories": "Action Figures"
     },
     {
+      "id": 65749,
+      "name": "MARVEL black panther (20cm)",
+      "sku": "FIGURE-NEW-BLACK-PANTHER-20CM",
+      "permalink": "https://pcbuilders.lk/marvel-figure-new-black-panther-20cm-black/",
+      "price_lkr": 5000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-14T113247.709.png",
+      "categories": "Action Figures"
+    },
+    {
       "id": 65585,
       "name": "Ethernet Patch Internet White Cable Cat 6 – 1.5M",
       "sku": "CABLE-NEW-ETHERNET-PATCH-INTERNET-WHITE-CABLE-CAT-6-1-5",
@@ -2965,6 +2995,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-02T101619.913-500x495.png",
       "categories": "Gaming PCs, Used Gaming PCs"
+    },
+    {
+      "id": 62209,
+      "name": "AMD RYZEN 5 8500G PROCESSOR (TRAY) (USED ITEM)",
+      "sku": "CPU-USED-AMD-RYZEN-5-8500G-PROCESSOR-TRAY",
+      "permalink": "https://pcbuilders.lk/used-amd-cpu-used-amd-ryzen-5-8500g-processor-tray/",
+      "price_lkr": 52000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-19T105933.912.png",
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 62209,
@@ -5967,6 +6012,21 @@
       "categories": "INTEL, PC Components, Processors"
     },
     {
+      "id": 42505,
+      "name": "INTEL CORE I5-14600K PROCESSOR (USED ITEM)",
+      "sku": "CPU-USED-INTEL-CORE-I5-14600K",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-14600k/",
+      "price_lkr": 78000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
+      "categories": "INTEL, PC Components, Processors"
+    },
+    {
       "id": 42281,
       "name": "casing fans – 4 pro white – pwm",
       "sku": "COOL-NEW-FANS&#8212;4-PRO-WHITE&#8212;PWM",
@@ -7434,6 +7494,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-16T162547.084.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
+    {
+      "id": 25093,
+      "name": "LEXAR NM620 256GB NVMe (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-LEXAR-NM620-256GB-NVME",
+      "permalink": "https://pcbuilders.lk/lexar-ssd-new-lexar-nm620-256gb-nvme-256gb/",
+      "price_lkr": 22500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png",
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
@@ -10419,6 +10494,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05TLK-hero-500x500.jpg",
+      "categories": "Laptops, New Laptops"
+    },
+    {
+      "id": 67676,
+      "name": "Lenovo ThinkBook 16 G9 – Core Ultra 5, 16GB, 512GB SSD – 21URA05SLK (1 YEAR WARRANTY)",
+      "sku": "21URA05SLK",
+      "permalink": "https://pcbuilders.lk/lenovo-21ura05slk-16gb/",
+      "price_lkr": 543818,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-21URA05SLK-hero-500x500.jpg",
       "categories": "Laptops, New Laptops"
     },
     {
@@ -14904,6 +14994,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T111817.152-500x417.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 53404,
+      "name": "ASROCK A620AM-HVS MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASROCK-A620AM-HVS",
+      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a620am-hvs/",
+      "price_lkr": 34500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T100518.475-500x417.png",
       "categories": "Motherboards, PC Components"
     },
     {
