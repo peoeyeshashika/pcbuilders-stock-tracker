@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T04:12:01.990Z",
+    "generated_at": "2026-12-30T04:14:00.922Z",
     "decreases": [
       {
         "id": 19585,
@@ -7555,16 +7555,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 61112,
+        "name": "ASUS A302 TUF GAMING H1 GEN II GAMING HEADSET (1 YEAR WARRANTY)",
+        "sku": "HS-NEW-ASUS-A302-TUF-GAMING-H1-GEN-II",
+        "from": 2,
+        "to": 4,
+        "delta": 2,
+        "price_lkr": 17500,
+        "value": 35000,
+        "permalink": "https://pcbuilders.lk/asus-hs-new-asus-a302-tuf-gaming-h1-gen-ii/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-10-18T150809.319.png"
+      }
+    ],
     "totals": {
       "decrease_items": 1,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 1,
-      "increase_units": 0,
+      "increase_units": 2,
       "decrease_value": 4000,
-      "increase_value": 0,
-      "net_units": -1,
-      "net_value": -4000
+      "increase_value": 35000,
+      "net_units": 1,
+      "net_value": 31000
     }
   }
 ]
