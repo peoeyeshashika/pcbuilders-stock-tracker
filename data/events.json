@@ -7806,5 +7806,21 @@
     "permalink": "https://pcbuilders.lk/asus-hs-new-asus-a302-tuf-gaming-h1-gen-ii/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-10-18T150809.319.png",
     "categories": "Gaming Peripherals, Headsets"
+  },
+  {
+    "at": "2026-12-30T05:08:03.143Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 52332,
+    "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
+    "sku": "GEN-NEW-FANTECH-ZENITH-PRO-WGP18-WIRELESS-GAME",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 13000,
+    "value": 13000,
+    "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x489.png",
+    "categories": "Game Controllers, Gaming Peripherals"
   }
 ]
