@@ -7774,5 +7774,21 @@
     "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
     "categories": "PC Components, SATA SSD, Storage"
+  },
+  {
+    "at": "2026-12-30T02:17:59.133Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 19585,
+    "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
+    "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 4000,
+    "value": 4000,
+    "permalink": "https://pcbuilders.lk/fantech-mou-new-fantech-x9-thor-wired-gaming-rgb-mouse/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/X9-1-500x300.png",
+    "categories": "Gaming Peripherals, Mouse"
   }
 ]
