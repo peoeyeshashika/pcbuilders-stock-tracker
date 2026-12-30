@@ -7539,8 +7539,47 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T05:48:01.610Z",
+    "generated_at": "2026-12-30T05:50:04.592Z",
     "decreases": [
+      {
+        "id": 31914,
+        "name": "PALIT RTX 3060 TI 8GB GRAPHIC CARD (USED ITEM)",
+        "sku": "GPU-USED-PALIT-RTX-3060-TI-8GB",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 105000,
+        "value": 105000,
+        "permalink": "https://pcbuilders.lk/used-palit-rtx-3060-ti-8gb/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/p03875_bigimage_17145fa0c4602f661-500x322.png"
+      },
+      {
+        "id": 66902,
+        "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B550M-WIFI-DDR4",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 49500,
+        "value": 49500,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png"
+      },
+      {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 36500,
+        "value": 36500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
       {
         "id": 52332,
         "name": "FANTECH Zenith Pro WGP18 Wireless Game Controller (6 MONTHS WARRANTY)",
@@ -7553,6 +7592,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x489.png"
+      },
+      {
+        "id": 21012,
+        "name": "256GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-256GB",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 11500,
+        "value": 11500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
       },
       {
         "id": 19585,
@@ -7584,14 +7636,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 6,
       "increase_items": 1,
-      "decrease_units": 2,
+      "decrease_units": 6,
       "increase_units": 2,
-      "decrease_value": 17000,
+      "decrease_value": 219500,
       "increase_value": 35000,
-      "net_units": 0,
-      "net_value": 18000
+      "net_units": -4,
+      "net_value": -184500
     }
   }
 ]
