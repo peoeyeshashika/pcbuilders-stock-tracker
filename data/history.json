@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T11:04:12.400Z",
+    "generated_at": "2026-12-30T11:07:01.919Z",
     "decreases": [
       {
         "id": 31914,
@@ -7579,6 +7579,19 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 66601,
+        "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-NO-TITLE",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 25500,
+        "value": 25500,
+        "permalink": "https://pcbuilders.lk/no/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
       },
       {
         "id": 64859,
@@ -7701,14 +7714,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 10,
       "increase_items": 3,
-      "decrease_units": 9,
+      "decrease_units": 10,
       "increase_units": 4,
-      "decrease_value": 259500,
+      "decrease_value": 285000,
       "increase_value": 41400,
-      "net_units": -5,
-      "net_value": -218100
+      "net_units": -6,
+      "net_value": -243600
     }
   }
 ]
