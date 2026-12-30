@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T13:58:01.454Z",
+  "scraped_at": "2026-12-30T14:00:04.638Z",
   "counts": {
     "products": 1353,
     "qty_known": 516,
     "qty_hidden": 41,
     "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1195,
-    "total_value": 35429980
+    "sum_qty": 1194,
+    "total_value": 35424380
   },
   "products": [
     {
@@ -1338,8 +1338,8 @@
       "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
       "price_lkr": 5600,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "3 in stock",
+      "qty": 3,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20310,5 +20310,5 @@
   "baseline": false,
   "previous_date": "2026-12-30 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

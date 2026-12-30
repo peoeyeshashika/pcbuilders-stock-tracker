@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T13:58:01.484Z",
+    "generated_at": "2026-12-30T14:00:04.663Z",
     "decreases": [
       {
         "id": 66902,
@@ -7685,6 +7685,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x500.png"
       },
       {
+        "id": 66285,
+        "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
+        "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 5600,
+        "value": 5600,
+        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
+        "categories": "Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
+      },
+      {
         "id": 19585,
         "name": "FANTECH X9 THOR WIRED GAMING RGB MOUSE (6 MONTHS WARRANTY)",
         "sku": "MOU-NEW-FANTECH-X9-THOR-WIRED-GAMING-RGB-MOUSE",
@@ -7740,14 +7753,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 12,
+      "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 14,
+      "decrease_units": 15,
       "increase_units": 4,
-      "decrease_value": 269000,
+      "decrease_value": 274600,
       "increase_value": 41400,
-      "net_units": -10,
-      "net_value": -227600
+      "net_units": -11,
+      "net_value": -233200
     }
   }
 ]
