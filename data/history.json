@@ -7539,21 +7539,8 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T13:14:14.149Z",
+    "generated_at": "2026-12-30T13:16:17.619Z",
     "decreases": [
-      {
-        "id": 31914,
-        "name": "PALIT RTX 3060 TI 8GB GRAPHIC CARD (USED ITEM)",
-        "sku": "GPU-USED-PALIT-RTX-3060-TI-8GB",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 105000,
-        "value": 105000,
-        "permalink": "https://pcbuilders.lk/used-palit-rtx-3060-ti-8gb/",
-        "categories": "Graphics Cards, PC Components",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/p03875_bigimage_17145fa0c4602f661-500x322.png"
-      },
       {
         "id": 66902,
         "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
@@ -7753,14 +7740,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 13,
+      "decrease_items": 12,
       "increase_items": 3,
-      "decrease_units": 15,
+      "decrease_units": 14,
       "increase_units": 4,
-      "decrease_value": 374000,
+      "decrease_value": 269000,
       "increase_value": 41400,
-      "net_units": -11,
-      "net_value": -332600
+      "net_units": -10,
+      "net_value": -227600
     }
   }
 ]
