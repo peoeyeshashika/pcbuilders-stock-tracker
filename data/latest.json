@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T13:00:12.681Z",
+  "scraped_at": "2026-12-30T13:02:14.476Z",
   "counts": {
-    "products": 1354,
-    "qty_known": 515,
+    "products": 1356,
+    "qty_known": 519,
     "qty_hidden": 41,
-    "backorder": 798,
+    "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1194,
-    "total_value": 35479980
+    "sum_qty": 1198,
+    "total_value": 35567980
   },
   "products": [
     {
@@ -4602,6 +4602,21 @@
       "categories": "Laptop RAM, Memory, PC Components"
     },
     {
+      "id": 53521,
+      "name": "Raidmax Infinita i803 ARGB Mid-Tower Gaming Case (USED ITEM)",
+      "sku": "GEN-USED-RAIDMAX-INFINITA-I803-ARGB",
+      "permalink": "https://pcbuilders.lk/used-raidmax-gen-used-raidmax-infinita-i803-argb/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-08T162513.883.png",
+      "categories": "PC Cases, PC Components"
+    },
+    {
       "id": 53447,
       "name": "Asrock H610M-X D5 GEN5 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
       "sku": "MB-NEW-ASROCK-H610M-X-D5-GEN5-WIFI",
@@ -6912,6 +6927,21 @@
       "categories": "NVMe SSD, PC Components, Storage"
     },
     {
+      "id": 32905,
+      "name": "PALIT GEFORCE GTX 1050TI STORMX GRAPHIC CARD (USED ITEM)",
+      "sku": "GPU-USED-PALIT-GTX-1050TI-STORMX",
+      "permalink": "https://pcbuilders.lk/used-palit-gtx-1050-ti/",
+      "price_lkr": 33000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-22T165809.709.png",
+      "categories": "Graphics Cards, PC Components"
+    },
+    {
       "id": 32870,
       "name": "MSI H610M – E PRO DDR5 MOTHERBOARD (USED ITEM)",
       "sku": "MB-USED-MSI-H610M-E-PRO-DDR5",
@@ -6985,6 +7015,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/p03875_bigimage_17145fa0c4602f661-500x322.png",
       "categories": "Graphics Cards, PC Components"
+    },
+    {
+      "id": 31736,
+      "name": "INTEL I5 – 9500 DESKTOP PROCESSOR (USED ITEM)",
+      "sku": "CPU-USED-INTEL-I5-9500-DESKTOP",
+      "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-i5-9500-desktop/",
+      "price_lkr": 25000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-ps-21.png",
+      "categories": "INTEL, PC Components, Processors"
     },
     {
       "id": 31644,
@@ -7435,6 +7480,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/POWER1.png",
       "categories": "Power Cables, Cables &amp; Adapters"
+    },
+    {
+      "id": 25287,
+      "name": "H310 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-USED-H310",
+      "permalink": "https://pcbuilders.lk/used-h310-mb-used-h310/",
+      "price_lkr": 15000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-10-26T164648.946.png",
+      "categories": "Motherboards, PC Components"
     },
     {
       "id": 25206,
@@ -19479,36 +19539,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3955-removebg-preview.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 19755,
-      "name": "INTEL CORE I5-14600K PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-      "sku": "CPU-NEW-INTEL-CORE-I5-14600K",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14600k/",
-      "price_lkr": 92500,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
-      "categories": "INTEL, PC Components, Processors"
-    },
-    {
-      "id": 19748,
-      "name": "INTEL CORE I5-12400F PROCESSOR (3 YEARS WARRANTY)",
-      "sku": "0000881",
-      "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-12400f/",
-      "price_lkr": 53500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4128-removebg-preview.png",
       "categories": "INTEL, PC Components, Processors"
     },
     {
