@@ -1,14 +1,14 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T12:38:02.965Z",
+  "scraped_at": "2026-12-30T12:40:03.407Z",
   "counts": {
-    "products": 1359,
-    "qty_known": 522,
+    "products": 1358,
+    "qty_known": 521,
     "qty_hidden": 41,
     "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1204,
-    "total_value": 35715480
+    "sum_qty": 1203,
+    "total_value": 35700480
   },
   "products": [
     {
@@ -7750,21 +7750,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-95.png",
       "categories": "Air Coolers, CPU Cooling, PC Components"
-    },
-    {
-      "id": 21602,
-      "name": "DESKTOP HARD DRIVE – 2TB (USED ITEM)",
-      "sku": "SSD-USED-DESKTOP-HARD-DRIVE&#8212;2TB",
-      "permalink": "https://pcbuilders.lk/used-hard-ssd-used-desktop-hard-drive-2tb-2tb/",
-      "price_lkr": 15000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-24T115427.306-300x300.png",
-      "categories": "Hard Drives, PC Components, Storage"
     },
     {
       "id": 21504,
