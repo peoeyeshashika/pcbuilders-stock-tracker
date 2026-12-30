@@ -7902,5 +7902,37 @@
     "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png",
     "categories": "PC Cases"
+  },
+  {
+    "at": "2026-12-30T08:40:05.780Z",
+    "date": "2026-12-30",
+    "direction": "increase",
+    "id": 65319,
+    "name": "UGREEN 3 Meter 8K@60Hz HDMI to HDMI Cable – HD171 – 25911 (18 Months Warranty)",
+    "sku": "CABLE-NEW-UGREEN-3-METER-8K-60HZ-HDMI-TO-HDMI-CABLE-HD1",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 5900,
+    "value": 5900,
+    "permalink": "https://pcbuilders.lk/ugreen-cable-new-ugreen-3-meter-8k-60hz-hdmi-to-hdmi-cable-hd1/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T144045.526.png",
+    "categories": "HDMI Cables"
+  },
+  {
+    "at": "2026-12-30T08:40:05.780Z",
+    "date": "2026-12-30",
+    "direction": "increase",
+    "id": 24694,
+    "name": "COMPUTER CABLE – POWER CABLE",
+    "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/computer-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
+    "categories": "Power Cables, Cables &amp; Adapters"
   }
 ]
