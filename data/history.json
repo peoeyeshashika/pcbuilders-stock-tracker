@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T12:04:03.206Z",
+    "generated_at": "2026-12-30T12:06:02.872Z",
     "decreases": [
       {
         "id": 31914,
@@ -7713,6 +7713,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-07T144045.526.png"
       },
       {
+        "id": 34597,
+        "name": "CONTACT CLEANER",
+        "sku": "GEN-NEW-CONTACT-CLEANER",
+        "from": 2,
+        "to": 4,
+        "delta": 2,
+        "price_lkr": 1250,
+        "value": 2500,
+        "permalink": "https://pcbuilders.lk/contact/",
+        "categories": "Cleaning Items, Gaming &amp; Desk Setup",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-06T115113.462.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
@@ -7728,13 +7741,13 @@
     ],
     "totals": {
       "decrease_items": 11,
-      "increase_items": 3,
+      "increase_items": 4,
       "decrease_units": 11,
-      "increase_units": 4,
+      "increase_units": 6,
       "decrease_value": 330000,
-      "increase_value": 41400,
-      "net_units": -7,
-      "net_value": -288600
+      "increase_value": 43900,
+      "net_units": -5,
+      "net_value": -286100
     }
   }
 ]
