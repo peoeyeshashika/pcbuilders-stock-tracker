@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T12:26:07.230Z",
+  "scraped_at": "2026-12-30T12:28:08.110Z",
   "counts": {
     "products": 1359,
     "qty_known": 522,
@@ -389,7 +389,7 @@
     {
       "id": 69323,
       "name": "Corsair 3500X RS-R ARGB Mid-Tower Case – White (used item)",
-      "sku": "CASE-NEW-CORSAIR-3500X-RS-R-ARGB-MID-TOWER-CASE-WHITE",
+      "sku": "CASE-USED-CORSAIR-3500X-RS-R-ARGB-MID-TOWER-CASE-WHITE",
       "permalink": "https://pcbuilders.lk/used-corsair-case-new-corsair-3500x-rs-r-argb-mid-tower-case-white-white/",
       "price_lkr": 30000,
       "is_in_stock": true,
