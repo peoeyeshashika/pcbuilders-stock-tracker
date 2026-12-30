@@ -1,16 +1,61 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T05:52:18.547Z",
+  "scraped_at": "2026-12-30T05:54:19.680Z",
   "counts": {
     "products": 1355,
-    "qty_known": 515,
+    "qty_known": 518,
     "qty_hidden": 41,
-    "backorder": 799,
+    "backorder": 796,
     "out_of_stock": 0,
-    "sum_qty": 1159,
-    "total_value": 34555640
+    "sum_qty": 1181,
+    "total_value": 35219640
   },
   "products": [
+    {
+      "id": 69615,
+      "name": "ASUS PRIME B860M-K-CSM MOTHERBOARD (3 YEARS WARRANTY)",
+      "sku": "MB-NEW-ASUS-PRIME-B860M-K-CSM",
+      "permalink": "https://pcbuilders.lk/asus-prime-b860m-k-csm-motherboard-3-years-warranty/",
+      "price_lkr": 64500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/asus-prime-b860m-k-csm-motherboard-box.png",
+      "categories": "Motherboards, PC Components"
+    },
+    {
+      "id": 69613,
+      "name": "TEAMGROUP MP33 256GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-TEAMGROUP-MP33-256GB-M2-PCIE3-NVME",
+      "permalink": "https://pcbuilders.lk/teamgroup-mp33-256gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
+      "price_lkr": 18500,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/teamgroup-mp33-256gb-m2-pcie-nvme-ssd.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
+    {
+      "id": 69611,
+      "name": "TEAMGROUP MP33 512GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
+      "sku": "SSD-NEW-TEAMGROUP-MP33-512GB-M2-PCIE3-NVME",
+      "permalink": "https://pcbuilders.lk/teamgroup-mp33-512gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
+      "price_lkr": 29500,
+      "is_in_stock": true,
+      "stock_text": "15 in stock",
+      "qty": 15,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/teamgroup-mp33-512gb-m2-pcie-nvme-ssd.png",
+      "categories": "NVMe SSD, PC Components, Storage"
+    },
     {
       "id": 69586,
       "name": "600W NORMAL POWER SUPPLY (USED ITEM)",
@@ -15012,36 +15057,6 @@
       "categories": "Computer Desks, Gaming &amp; Desk Setup"
     },
     {
-      "id": 53404,
-      "name": "ASROCK A620AM-HVS MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-A620AM-HVS",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a620am-hvs/",
-      "price_lkr": 34500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-11T100518.475-500x417.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 53104,
-      "name": "Rae SlideDrawer – Under Desk Drawer",
-      "sku": "GEN-NEW-RAE-SLIDEDRAWER&#8212;UNDER-DESK-DRAWER",
-      "permalink": "https://pcbuilders.lk/rae/",
-      "price_lkr": 8500,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2.png",
-      "categories": "Computer Desks, Gaming &amp; Desk Setup"
-    },
-    {
       "id": 53096,
       "name": "Rae Elevate Pro Dual Motor Sit Stand Desk (4 YEARS WARRANTY)",
       "sku": "GEN-NEW-RAE-ELEVATE-PRO-DUAL-MOTOR-SIT-STAND-DES",
@@ -16495,21 +16510,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/FfElXzm6f6fjrRci668bT7DLk1eacaNxz6niyipJ-500x500.webp",
       "categories": "GPU Holders &amp; Mounts, PC Components"
-    },
-    {
-      "id": 42257,
-      "name": "ASUS Vivobook 15, X1504VAP-BQ5850W, 14th Gen Intel Core 5, 8GB RAM, 512GB SSD, Cool Silver (2 YEARS WARRANTY)",
-      "sku": "LAP-NEW-ASUS-VIVOBOOK-15-X1504VAP-BQ5850W-14TH-G",
-      "permalink": "https://pcbuilders.lk/asus-vivobook-15-8gb-silver/",
-      "price_lkr": 219000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-21T113448.618.png",
-      "categories": "New Laptops, Laptops"
     },
     {
       "id": 42257,
