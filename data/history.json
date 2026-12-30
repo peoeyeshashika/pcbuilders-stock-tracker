@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T10:30:10.946Z",
+    "generated_at": "2026-12-30T10:32:04.872Z",
     "decreases": [
       {
         "id": 31914,
@@ -7605,6 +7605,19 @@
         "permalink": "https://pcbuilders.lk/fantech-gen-new-fantech-zenith-pro-wgp18-wireless-game/",
         "categories": "Game Controllers, Gaming Peripherals",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/05/image-removebg-preview-2026-05-23T125550.852-500x489.png"
+      },
+      {
+        "id": 66649,
+        "name": "ARCTIC P12 PRO ARGB LN 120MM 3 PCK (6 YEARS WARRANTY)",
+        "sku": "COOL-NEW-ARCTIC-P12-PRO-ARGB-LN-120MM-3-PCK",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-argb-ln-120mm-3-pck/",
+        "categories": "Case Fans",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-14-500x500.png"
       },
       {
         "id": 21012,
@@ -7688,14 +7701,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 8,
+      "decrease_items": 9,
       "increase_items": 3,
-      "decrease_units": 8,
+      "decrease_units": 9,
       "increase_units": 4,
-      "decrease_value": 247500,
+      "decrease_value": 259500,
       "increase_value": 41400,
-      "net_units": -4,
-      "net_value": -206100
+      "net_units": -5,
+      "net_value": -218100
     }
   }
 ]

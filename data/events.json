@@ -7934,5 +7934,21 @@
     "permalink": "https://pcbuilders.lk/computer-4/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
     "categories": "Power Cables, Cables &amp; Adapters"
+  },
+  {
+    "at": "2026-12-30T10:32:04.823Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 66649,
+    "name": "ARCTIC P12 PRO ARGB LN 120MM 3 PCK (6 YEARS WARRANTY)",
+    "sku": "COOL-NEW-ARCTIC-P12-PRO-ARGB-LN-120MM-3-PCK",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 12000,
+    "value": 12000,
+    "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-argb-ln-120mm-3-pck/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-14-500x500.png",
+    "categories": "Case Fans"
   }
 ]
