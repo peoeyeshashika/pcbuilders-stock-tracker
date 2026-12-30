@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T05:56:11.547Z",
+  "scraped_at": "2026-12-30T05:58:30.576Z",
   "counts": {
     "products": 1355,
     "qty_known": 518,
@@ -8,7 +8,7 @@
     "backorder": 796,
     "out_of_stock": 0,
     "sum_qty": 1181,
-    "total_value": 35219640
+    "total_value": 35264640
   },
   "products": [
     {
@@ -31,7 +31,7 @@
       "name": "TEAMGROUP MP33 256GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
       "sku": "SSD-NEW-TEAMGROUP-MP33-256GB-M2-PCIE3-NVME",
       "permalink": "https://pcbuilders.lk/teamgroup-mp33-256gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
-      "price_lkr": 18500,
+      "price_lkr": 20000,
       "is_in_stock": true,
       "stock_text": "5 in stock",
       "qty": 5,
@@ -46,7 +46,7 @@
       "name": "TEAMGROUP MP33 512GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
       "sku": "SSD-NEW-TEAMGROUP-MP33-512GB-M2-PCIE3-NVME",
       "permalink": "https://pcbuilders.lk/teamgroup-mp33-512gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
-      "price_lkr": 29500,
+      "price_lkr": 32000,
       "is_in_stock": true,
       "stock_text": "15 in stock",
       "qty": 15,
