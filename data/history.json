@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T11:28:13.845Z",
+    "generated_at": "2026-12-30T11:30:15.856Z",
     "decreases": [
       {
         "id": 31914,
@@ -7566,6 +7566,19 @@
         "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
         "categories": "Motherboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png"
+      },
+      {
+        "id": 43564,
+        "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+        "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 45000,
+        "value": 45000,
+        "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+        "categories": "SIM RACING, Steering Wheels",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png"
       },
       {
         "id": 18880,
@@ -7714,14 +7727,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 3,
-      "decrease_units": 10,
+      "decrease_units": 11,
       "increase_units": 4,
-      "decrease_value": 285000,
+      "decrease_value": 330000,
       "increase_value": 41400,
-      "net_units": -6,
-      "net_value": -243600
+      "net_units": -7,
+      "net_value": -288600
     }
   }
 ]

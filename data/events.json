@@ -7966,5 +7966,21 @@
     "permalink": "https://pcbuilders.lk/no/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png",
     "categories": "PC Cases"
+  },
+  {
+    "at": "2026-12-30T11:30:15.807Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 43564,
+    "name": "PXN V9 GEN 2 PRO Steering Wheel (1 YEAR WARRANTY)",
+    "sku": "GEN-NEW-PXN-V9-GEN-2-RACING-WHEEL",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 45000,
+    "value": 45000,
+    "permalink": "https://pcbuilders.lk/pxn-gen-new-pxn-v9-gen-2-racing-wheel/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/image-removebg-preview-2026-01-17T143049.402.png",
+    "categories": "SIM RACING, Steering Wheels"
   }
 ]
