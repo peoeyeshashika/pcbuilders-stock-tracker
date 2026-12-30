@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T11:48:06.877Z",
+  "scraped_at": "2026-12-30T11:50:06.214Z",
   "counts": {
     "products": 1357,
     "qty_known": 522,
@@ -16512,21 +16512,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 42334,
-      "name": "MSI H810M B DDR5 Motherboard (3 YEARS WARRANTY)",
-      "sku": "0003030",
-      "permalink": "https://pcbuilders.lk/msi-mb-new-msi-h810m-b-ddr5/",
-      "price_lkr": 54000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-22T121242.901.png",
-      "categories": "Motherboards, PC Components"
-    },
-    {
       "id": 42322,
       "name": "ANTEC DAGGER ARGB GPU HOLDER",
       "sku": "GEN-NEW-ANTEC-DAGGER-ARGB-GPU-HOLDER",
@@ -18775,6 +18760,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-39.png",
       "categories": "Desktop RAM, Memory, PC Components"
+    },
+    {
+      "id": 25552,
+      "name": "FANTECH ALTO 7.1 HG26 RGB HEADSET GAMING (6 MONTHS WARRANTY)",
+      "sku": "HS-NEW-FANTECH-ALTO-7-1-HG26-RGB-HEADSET-GAMING",
+      "permalink": "https://pcbuilders.lk/fantech-hs-new-fantech-alto-7-1-hg26-rgb-headset-gaming/",
+      "price_lkr": 10500,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/11/image-removebg-preview-21.png",
+      "categories": "Gaming Peripherals, Headsets"
     },
     {
       "id": 24939,
