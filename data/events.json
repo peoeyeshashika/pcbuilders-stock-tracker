@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-30T07:47:25.886Z",
-    "date": "2026-11-30",
-    "direction": "decrease",
-    "id": 50263,
-    "name": "MSI Pro MP225 E12VL 21.5&#8243; Inch 120Hz 1ms FHD Ultra Slim Frameless Monitor (3 years warranty)",
-    "sku": "MON-NEW-MSI-PRO-MP225-E12VL-21-5-INCH-120HZ-1MS-",
-    "from": 9,
-    "to": 8,
-    "delta": -1,
-    "price_lkr": 28000,
-    "value": 28000,
-    "permalink": "https://pcbuilders.lk/msi-pro-mp225-2/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
-    "categories": "Monitors, Monitors &amp;amp; Display"
-  },
-  {
     "at": "2026-11-30T17:49:11.892Z",
     "date": "2026-11-30",
     "direction": "decrease",
@@ -7886,5 +7870,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2026-12-30T07:48:05.450Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 66835,
+    "name": "FANTECH ATOM63 MK874V2 YORU Edition Mechanical Gaming Keyboard (6 MONTHS WARRANTY)",
+    "sku": "KB-NEW-FANTECH-ATOM63-MK874V2-YORU-EDITION-MECHANICA",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 6500,
+    "value": 6500,
+    "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x500.png",
+    "categories": "Gaming Peripherals, Keyboards"
   }
 ]
