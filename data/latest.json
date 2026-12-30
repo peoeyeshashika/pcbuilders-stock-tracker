@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T05:20:21.530Z",
+  "scraped_at": "2026-12-30T05:22:06.344Z",
   "counts": {
     "products": 1355,
     "qty_known": 518,
@@ -8,7 +8,7 @@
     "backorder": 796,
     "out_of_stock": 0,
     "sum_qty": 1166,
-    "total_value": 34778540
+    "total_value": 34817940
   },
   "products": [
     {
@@ -3355,6 +3355,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/thermalright-aqua-elite-240-black-cooler-official-500x500.png",
       "categories": "Liquid Coolers, CPU Cooling, PC Components"
+    },
+    {
+      "id": 61564,
+      "name": "AWP AID2000 2000VA LINE INTERACTIVE UPS (2 YEARS WARRANTY)",
+      "sku": "GEN-NEW-AWP-AID2000-2000VA-LINE-INTERACTIVE-UPS",
+      "permalink": "https://pcbuilders.lk/awp-gen-new-awp-aid2000-2000va-line-interactive-ups/",
+      "price_lkr": 39900,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-8.png",
+      "categories": "UPS, PC Components"
     },
     {
       "id": 61231,
@@ -7495,21 +7510,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-22T111108.963.png",
       "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 24694,
-      "name": "COMPUTER CABLE – POWER CABLE",
-      "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
-      "permalink": "https://pcbuilders.lk/computer-4/",
-      "price_lkr": 500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
-      "categories": "Power Cables, Cables &amp; Adapters"
     },
     {
       "id": 24694,
