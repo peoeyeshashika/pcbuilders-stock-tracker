@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-30T22:00:13.586Z",
+  "scraped_at": "2026-12-30T22:02:07.910Z",
   "counts": {
-    "products": 1354,
+    "products": 1353,
     "qty_known": 518,
     "qty_hidden": 41,
-    "backorder": 795,
+    "backorder": 794,
     "out_of_stock": 0,
     "sum_qty": 1196,
     "total_value": 35788380
@@ -8982,36 +8982,6 @@
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
-      "id": 68894,
-      "name": "Canon PGI 2700 BK Ink Cartridge",
-      "sku": "CANON-PGI-2700-BK-INK-CARTRIDGE-COCTCNPGI2700BK",
-      "permalink": "https://pcbuilders.lk/canon-pgi-2700-bk-ink-cartridge/",
-      "price_lkr": 12200,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68894-1-500x500.png",
-      "categories": "Printers &amp; Supplies, Toners &amp; Inks"
-    },
-    {
-      "id": 68892,
-      "name": "Canon PGI 2700 Cyan Ink Cartridge",
-      "sku": "CANON-PGI-2700-CYAN-INK-CARTRIDGE-COCTCNPGI2700C",
-      "permalink": "https://pcbuilders.lk/canon-pgi-2700-cyan-ink-cartridge/",
-      "price_lkr": 8000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68892-1-500x500.png",
-      "categories": "Printers &amp; Supplies, Toners &amp; Inks"
-    },
-    {
       "id": 68890,
       "name": "Canon PGI 2700 Magenta Ink Cartridge",
       "sku": "CANON-PGI-2700-MAGENTA-INK-CARTRIDGE-COCTCNPGI27",
@@ -9024,21 +8994,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68890-1-500x500.png",
-      "categories": "Printers &amp; Supplies, Toners &amp; Inks"
-    },
-    {
-      "id": 68888,
-      "name": "Canon PGI 2700 Yellow Ink Cartridge",
-      "sku": "CANON-PGI-2700-YELLOW-INK-CARTRIDGE-COCTCNPGI270",
-      "permalink": "https://pcbuilders.lk/canon-pgi-2700-yellow-ink-cartridge/",
-      "price_lkr": 8000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68888-1-500x500.png",
       "categories": "Printers &amp; Supplies, Toners &amp; Inks"
     },
     {
@@ -9582,6 +9537,21 @@
       "categories": "Printers &amp; Supplies, Toners &amp; Inks"
     },
     {
+      "id": 68150,
+      "name": "Canon 054 Yellow Toner Cartridge Cotpcn054Yl",
+      "sku": "CANON-054-YELLOW-TONER-CARTRIDGE-COTPCN054YL",
+      "permalink": "https://pcbuilders.lk/canon-054-yellow-toner-cartridge-cotpcn054yl/",
+      "price_lkr": 35000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68150-1-500x500.png",
+      "categories": "Printers &amp; Supplies, Toners &amp; Inks"
+    },
+    {
       "id": 68148,
       "name": "Canon 054H High Yield Cyan Toner Cartridge Cotpcn054Ch",
       "sku": "CANON-054H-HIGH-YIELD-CYAN-TONER-CARTRIDGE-COTPC",
@@ -10044,6 +10014,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68039-clean2-500x500.png",
+      "categories": "Printers, Printers &amp; Supplies"
+    },
+    {
+      "id": 68035,
+      "name": "Canon PIXMA G1010 Refillable Ink Tank Printer – Print Only",
+      "sku": "CANON-PIXMA-G1010-PRINT-ONLY-REFILLABLE-INK-TANK",
+      "permalink": "https://pcbuilders.lk/canon-pixma-g1010-refillable-ink-tank-printer-print-only/",
+      "price_lkr": 47900,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/canon-68035-clean2-500x500.png",
       "categories": "Printers, Printers &amp; Supplies"
     },
     {
