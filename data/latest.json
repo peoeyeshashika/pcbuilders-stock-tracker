@@ -1,16 +1,31 @@
 {
   "date": "2026-12-30",
-  "scraped_at": "2026-12-30T06:08:02.864Z",
+  "scraped_at": "2026-12-30T06:10:08.823Z",
   "counts": {
-    "products": 1354,
-    "qty_known": 517,
+    "products": 1355,
+    "qty_known": 522,
     "qty_hidden": 41,
-    "backorder": 796,
+    "backorder": 792,
     "out_of_stock": 0,
-    "sum_qty": 1180,
-    "total_value": 34584640
+    "sum_qty": 1209,
+    "total_value": 35827880
   },
   "products": [
+    {
+      "id": 69619,
+      "name": "EAST EA610S-Pro Gaming UPS 1000VA / 600W LCD Pure Sine Wave (2 YEARS WARRANTY)",
+      "sku": "UPS-NEW-EAST-EA610S-PRO-1000VA-600W",
+      "permalink": "https://pcbuilders.lk/east-ea610s-pro-gaming-ups-1000va-600w-lcd-pure-sine-wave-2-years-warranty/",
+      "price_lkr": 43500,
+      "is_in_stock": true,
+      "stock_text": "3 in stock",
+      "qty": 3,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/east-ea610s-pro-gaming-ups-1000va.png",
+      "categories": "UPS, PC Components"
+    },
     {
       "id": 69615,
       "name": "ASUS PRIME B860M-K-CSM MOTHERBOARD (3 YEARS WARRANTY)",
@@ -445,6 +460,36 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
       "categories": "Liquid Coolers, CPU Cooling"
+    },
+    {
+      "id": 69082,
+      "name": "Lenovo Legion 24-10 23.8″ FHD 240Hz IPS Gaming Monitor – 68C4GAC4MY (3 YEARS WARRANTY)",
+      "sku": "68C4GAC4MY",
+      "permalink": "https://pcbuilders.lk/lenovo-68c4gac4my/",
+      "price_lkr": 39589,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-legion-24-10-68c4gac4my-view-1.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 69073,
+      "name": "Lenovo L27q-4A 27″ QHD 100Hz IPS Monitor – 67BFGAC6MY (3 YEARS WARRANTY)",
+      "sku": "67BFGAC6MY",
+      "permalink": "https://pcbuilders.lk/lenovo-67bfgac6my/",
+      "price_lkr": 68794,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-l27q-4a-67bfgac6my-view-1.png",
+      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 68871,
@@ -5337,6 +5382,21 @@
       "categories": "Air Coolers, CPU Cooling, PC Components"
     },
     {
+      "id": 47914,
+      "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-LENOVO-LEGION-27-27Q-10-IPS-1440P-240HZ-",
+      "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
+      "price_lkr": 59259.6,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
       "id": 47907,
       "name": "Lenovo Legion 27″ 27-10 IPS 1080P 240Hz 99% SRGB – 68C5GAC4MY (3 YEARS WARRANTY)",
       "sku": "MON-NEW-LENOVO-LEGION-27-27-10-IPS-1080P-240HZ-9",
@@ -5349,6 +5409,21 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-68.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
+    {
+      "id": 47891,
+      "name": "LENOVO L24-4C 24″ 144HZ FHD IPS MONITOR (3 YEARS WARRANTY)",
+      "sku": "MON-NEW-LENOVO-L24-4C-24-144HZ-FHD-IPS",
+      "permalink": "https://pcbuilders.lk/lenovo-l24/",
+      "price_lkr": 35175.8,
+      "is_in_stock": true,
+      "stock_text": "10 in stock",
+      "qty": 10,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-64.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -8907,21 +8982,6 @@
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
-      "id": 69082,
-      "name": "Lenovo Legion 24-10 23.8″ FHD 240Hz IPS Gaming Monitor – 68C4GAC4MY (3 YEARS WARRANTY)",
-      "sku": "68C4GAC4MY",
-      "permalink": "https://pcbuilders.lk/lenovo-68c4gac4my/",
-      "price_lkr": 39589,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-legion-24-10-68c4gac4my-view-1.png",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
       "id": 69079,
       "name": "Lenovo L32p-30 31.5″ 4K UHD 60Hz IPS Monitor – 66C9UAC-1MY (3 YEARS WARRANTY)",
       "sku": "66C9UAC-1MY",
@@ -8949,21 +9009,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-d32-40-66fcgac2my-view-1.png",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
-      "id": 69073,
-      "name": "Lenovo L27q-4A 27″ QHD 100Hz IPS Monitor – 67BFGAC6MY (3 YEARS WARRANTY)",
-      "sku": "67BFGAC6MY",
-      "permalink": "https://pcbuilders.lk/lenovo-67bfgac6my/",
-      "price_lkr": 68794,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-l27q-4a-67bfgac6my-view-1.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
@@ -15777,21 +15822,6 @@
       "categories": "Motherboards, PC Components"
     },
     {
-      "id": 47914,
-      "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-LENOVO-LEGION-27-27Q-10-IPS-1440P-240HZ-",
-      "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
-      "price_lkr": 59259.6,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
       "id": 47900,
       "name": "Lenovo Legion 25-10 24.5″ IPS 1080P 320Hz Monitor – 67D4GAC3MY (3 YEARS WARRANTY)",
       "sku": "MON-NEW-LENOVO-LEGION-25-10-24-5-IPS-1080P-320HZ",
@@ -15804,21 +15834,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-66.png",
-      "categories": "Monitors, Monitors &amp; Display"
-    },
-    {
-      "id": 47891,
-      "name": "LENOVO L24-4C 24″ 144HZ FHD IPS MONITOR (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-LENOVO-L24-4C-24-144HZ-FHD-IPS",
-      "permalink": "https://pcbuilders.lk/lenovo-l24/",
-      "price_lkr": 35175.8,
-      "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-64.png",
       "categories": "Monitors, Monitors &amp; Display"
     },
     {
