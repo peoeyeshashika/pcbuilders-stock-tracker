@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T12:46:09.039Z",
+    "generated_at": "2026-12-30T12:48:05.268Z",
     "decreases": [
       {
         "id": 31914,
@@ -7594,6 +7594,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
       },
       {
+        "id": 21012,
+        "name": "256GB SATA SSD (USED ITEM)",
+        "sku": "SSD-USED-256GB",
+        "from": 5,
+        "to": 2,
+        "delta": -3,
+        "price_lkr": 11500,
+        "value": 34500,
+        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
+        "categories": "PC Components, SATA SSD, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
+      },
+      {
         "id": 66601,
         "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
         "sku": "CASE-NEW-NO-TITLE",
@@ -7607,19 +7620,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
       },
       {
-        "id": 21012,
-        "name": "256GB SATA SSD (USED ITEM)",
-        "sku": "SSD-USED-256GB",
-        "from": 5,
-        "to": 3,
-        "delta": -2,
-        "price_lkr": 11500,
-        "value": 23000,
-        "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
-        "categories": "PC Components, SATA SSD, Storage",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png"
-      },
-      {
         "id": 64859,
         "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
         "sku": "0003390",
@@ -7631,6 +7631,19 @@
         "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
+      },
+      {
+        "id": 19627,
+        "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+        "sku": "0001723",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
       },
       {
         "id": 52332,
@@ -7657,6 +7670,19 @@
         "permalink": "https://pcbuilders.lk/arctic-cool-new-arctic-p12-pro-argb-ln-120mm-3-pck/",
         "categories": "Case Fans",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom-14-500x500.png"
+      },
+      {
+        "id": 67130,
+        "name": "LOVINGCOOL LC AP400 WHITE AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-AP400-WHITE",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 7500,
+        "value": 7500,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap400-white-white/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/3b8a917a-c0f1-4c6f-ae00-0e2bb12444b3_removalai_preview-500x500.png"
       },
       {
         "id": 66835,
@@ -7727,14 +7753,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 13,
       "increase_items": 3,
-      "decrease_units": 12,
+      "decrease_units": 15,
       "increase_units": 4,
-      "decrease_value": 341500,
+      "decrease_value": 374000,
       "increase_value": 41400,
-      "net_units": -8,
-      "net_value": -300100
+      "net_units": -11,
+      "net_value": -332600
     }
   }
 ]

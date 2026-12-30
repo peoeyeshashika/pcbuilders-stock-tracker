@@ -8014,5 +8014,53 @@
     "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
     "categories": "PC Components, SATA SSD, Storage"
+  },
+  {
+    "at": "2026-12-30T12:48:05.220Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 67130,
+    "name": "LOVINGCOOL LC AP400 WHITE AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-LC-AP400-WHITE",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 7500,
+    "value": 7500,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap400-white-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/3b8a917a-c0f1-4c6f-ae00-0e2bb12444b3_removalai_preview-500x500.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
+  },
+  {
+    "at": "2026-12-30T12:48:05.220Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 21012,
+    "name": "256GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-256GB",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 11500,
+    "value": 11500,
+    "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
+  },
+  {
+    "at": "2026-12-30T12:48:05.220Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 19627,
+    "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+    "sku": "0001723",
+    "from": 9,
+    "to": 8,
+    "delta": -1,
+    "price_lkr": 13500,
+    "value": 13500,
+    "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
+    "categories": "PC Components, Power Supplies"
   }
 ]
