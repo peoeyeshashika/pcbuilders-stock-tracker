@@ -7886,5 +7886,21 @@
     "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom63-mk874v2-yoru-edition-mechanica/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/FANTECH_ATOM63_MK874V2_YORU_Edition_Mechanical-500x500.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2026-12-30T08:18:01.739Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 64859,
+    "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
+    "sku": "0003390",
+    "from": 6,
+    "to": 5,
+    "delta": -1,
+    "price_lkr": 21500,
+    "value": 21500,
+    "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png",
+    "categories": "PC Cases"
   }
 ]

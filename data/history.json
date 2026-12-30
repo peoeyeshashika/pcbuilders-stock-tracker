@@ -7539,7 +7539,7 @@
   {
     "date": "2026-12-30",
     "compared_to": "2026-12-30 open",
-    "generated_at": "2026-12-30T08:16:02.109Z",
+    "generated_at": "2026-12-30T08:18:01.778Z",
     "decreases": [
       {
         "id": 31914,
@@ -7579,6 +7579,19 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 64859,
+        "name": "Gamdias Aura GC107 Elite ARGB Micro-Tower Case",
+        "sku": "0003390",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 21500,
+        "value": 21500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamdias-aura-gc107-elite-argb-micro-tower-cas/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-27T133123.399.png"
       },
       {
         "id": 52332,
@@ -7649,14 +7662,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 7,
+      "decrease_items": 8,
       "increase_items": 1,
-      "decrease_units": 7,
+      "decrease_units": 8,
       "increase_units": 2,
-      "decrease_value": 226000,
+      "decrease_value": 247500,
       "increase_value": 35000,
-      "net_units": -5,
-      "net_value": -191000
+      "net_units": -6,
+      "net_value": -212500
     }
   }
 ]
