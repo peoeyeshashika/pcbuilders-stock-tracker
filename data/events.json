@@ -7998,5 +7998,21 @@
     "permalink": "https://pcbuilders.lk/contact/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/08/image-removebg-preview-2025-08-06T115113.462.png",
     "categories": "Cleaning Items, Gaming &amp; Desk Setup"
+  },
+  {
+    "at": "2026-12-30T12:12:02.140Z",
+    "date": "2026-12-30",
+    "direction": "decrease",
+    "id": 21012,
+    "name": "256GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-256GB",
+    "from": 4,
+    "to": 3,
+    "delta": -1,
+    "price_lkr": 11500,
+    "value": 11500,
+    "permalink": "https://pcbuilders.lk/used-256gb-ssd-used-256gb-256gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
   }
 ]
