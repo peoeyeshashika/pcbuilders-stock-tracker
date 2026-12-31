@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T12:10:12.948Z",
+    "generated_at": "2026-12-31T12:12:10.756Z",
     "decreases": [
       {
         "id": 69227,
@@ -8018,6 +8018,19 @@
     ],
     "increases": [
       {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 4,
+        "to": 7,
+        "delta": 3,
+        "price_lkr": 27000,
+        "value": 81000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
+      },
+      {
         "id": 20828,
         "name": "DESKTOP HARD DRIVE – 1TB (USED ITEM)",
         "sku": "SSD-USED-DESKTOP-HARD-DRIVE&#8212;1TB",
@@ -8033,13 +8046,13 @@
     ],
     "totals": {
       "decrease_items": 19,
-      "increase_items": 1,
+      "increase_items": 2,
       "decrease_units": 23,
-      "increase_units": 1,
+      "increase_units": 4,
       "decrease_value": 489859.6,
-      "increase_value": 12000,
-      "net_units": -22,
-      "net_value": -477859.6
+      "increase_value": 93000,
+      "net_units": -19,
+      "net_value": -396859.6
     }
   }
 ]
