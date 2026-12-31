@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T04:46:07.987Z",
+  "scraped_at": "2026-12-31T04:48:13.253Z",
   "counts": {
-    "products": 1353,
-    "qty_known": 517,
+    "products": 1350,
+    "qty_known": 512,
     "qty_hidden": 41,
-    "backorder": 795,
+    "backorder": 797,
     "out_of_stock": 0,
-    "sum_qty": 1191,
-    "total_value": 35687320.4
+    "sum_qty": 1179,
+    "total_value": 35313120.4
   },
   "products": [
     {
@@ -78,8 +78,8 @@
       "permalink": "https://pcbuilders.lk/teamgroup-mp33-512gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
       "price_lkr": 32000,
       "is_in_stock": true,
-      "stock_text": "15 in stock",
-      "qty": 15,
+      "stock_text": "14 in stock",
+      "qty": 14,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -100,21 +100,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-7-300x300.png",
       "categories": "Power Supplies, PC Components"
-    },
-    {
-      "id": 69585,
-      "name": "ASUS TUF GAMING VG279QE5A 27-INCH FULL HD 146HZ GAMING MONITOR (USED ITEM)",
-      "sku": "MON-USED-ASUS-TUF-GAMING-VG279QE5A-27-FHD-146HZ",
-      "permalink": "https://pcbuilders.lk/asus-tuf-gaming-vg279qe5a-27-inch-full-hd-146hz-gaming-monitor-used-item/",
-      "price_lkr": 40000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-25T165105.210.png",
-      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 69584,
@@ -408,8 +393,8 @@
       "permalink": "https://pcbuilders.lk/pny-ram-new-pny-3200mhz-ddr4-desktop-memory/",
       "price_lkr": 45000,
       "is_in_stock": true,
-      "stock_text": "4 in stock",
-      "qty": 4,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -430,21 +415,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/01-pny-ddr5-desktop-low-profile-heatsink-1x-la-1-500x500.png",
       "categories": "Desktop RAM"
-    },
-    {
-      "id": 69107,
-      "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (USED ITEM)",
-      "sku": "COOL-USED-MSI-MAG-CORELIQUID-ARGB-A13-360MM-CPU-BLACK",
-      "permalink": "https://pcbuilders.lk/used-msi-cool-used-msi-mag-coreliquid-argb-a13-360mm-cpu-black-black/",
-      "price_lkr": 24000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
-      "categories": "Liquid Coolers, CPU Cooling"
     },
     {
       "id": 69082,
@@ -759,21 +729,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/H610M-COMBO-IIL1-1-500x417.png",
-      "categories": "Motherboards"
-    },
-    {
-      "id": 66902,
-      "name": "ASROCK B550M WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
-      "sku": "MB-NEW-ASROCK-B550M-WIFI-DDR4",
-      "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-b550m-wifi-ddr4/",
-      "price_lkr": 49500,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550M-WiFiM1-1-500x417.png",
       "categories": "Motherboards"
     },
     {
@@ -1158,8 +1113,8 @@
       "permalink": "https://pcbuilders.lk/no/",
       "price_lkr": 25500,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -1353,8 +1308,8 @@
       "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
       "price_lkr": 5600,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -3549,21 +3504,6 @@
       "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m930-meetion-official.png",
-      "categories": "Gaming Peripherals, Mouse"
-    },
-    {
-      "id": 61169,
-      "name": "MEETION M371 RGB Backlit Wired Gaming Mouse (1 YEAR WARRANTY)",
-      "sku": "MOU-NEW-MEETION-M371-RGB-GAMING",
-      "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-m371-rgb-gaming/",
-      "price_lkr": 1600,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m371-meetion-official.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -6348,8 +6288,8 @@
       "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700x-2/",
       "price_lkr": 59500,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -6910,21 +6850,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/07/image-removebg-preview-2025-07-11T095654.467-500x333.png",
       "categories": "NVMe SSD, PC Components, Storage"
-    },
-    {
-      "id": 32905,
-      "name": "PALIT GEFORCE GTX 1050TI STORMX GRAPHIC CARD (USED ITEM)",
-      "sku": "GPU-USED-PALIT-GTX-1050TI-STORMX",
-      "permalink": "https://pcbuilders.lk/used-palit-gtx-1050-ti/",
-      "price_lkr": 33000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-22T165809.709.png",
-      "categories": "Graphics Cards, PC Components"
     },
     {
       "id": 32870,
@@ -7968,8 +7893,8 @@
       "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
       "price_lkr": 13500,
       "is_in_stock": true,
-      "stock_text": "8 in stock",
-      "qty": 8,
+      "stock_text": "7 in stock",
+      "qty": 7,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -8860,6 +8785,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/lenovo-GX41C86982-500x500.png",
       "categories": "Laptop Bags, Laptops"
+    },
+    {
+      "id": 69107,
+      "name": "MSI MAG CORELIQUID ARGB A13 360MM CPU LIQUID COOLER BLACK (USED ITEM)",
+      "sku": "COOL-USED-MSI-MAG-CORELIQUID-ARGB-A13-360MM-CPU-BLACK",
+      "permalink": "https://pcbuilders.lk/used-msi-cool-used-msi-mag-coreliquid-argb-a13-360mm-cpu-black-black/",
+      "price_lkr": 24000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/06/image-removebg-preview-2025-06-15T111516.265.png",
+      "categories": "Liquid Coolers, CPU Cooling"
     },
     {
       "id": 69092,
@@ -13224,6 +13164,21 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m915-meetion-official.png",
+      "categories": "Gaming Peripherals, Mouse"
+    },
+    {
+      "id": 61169,
+      "name": "MEETION M371 RGB Backlit Wired Gaming Mouse (1 YEAR WARRANTY)",
+      "sku": "MOU-NEW-MEETION-M371-RGB-GAMING",
+      "permalink": "https://pcbuilders.lk/meetion-mou-new-meetion-m371-rgb-gaming/",
+      "price_lkr": 1600,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/m371-meetion-official.png",
       "categories": "Gaming Peripherals, Mouse"
     },
     {
@@ -20310,5 +20265,5 @@
   "baseline": false,
   "previous_date": "2026-12-31 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 6
 }

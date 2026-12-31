@@ -7766,8 +7766,34 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T04:46:08.037Z",
+    "generated_at": "2026-12-31T04:48:13.302Z",
     "decreases": [
+      {
+        "id": 69227,
+        "name": "PNY 3200MHz 16GB DDR4 Desktop Memory (5 YEARS WARRANTY)",
+        "sku": "RAM-NEW-PNY-3200MHZ-DDR4-DESKTOP-MEMORY",
+        "from": 4,
+        "to": 2,
+        "delta": -2,
+        "price_lkr": 45000,
+        "value": 90000,
+        "permalink": "https://pcbuilders.lk/pny-ram-new-pny-3200mhz-ddr4-desktop-memory/",
+        "categories": "Desktop RAM",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/pny-performance-ddr4-desktop-memory-3200mhz-ra-1-500x500.png"
+      },
+      {
+        "id": 39579,
+        "name": "AMD RYZEN 7 5700X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-5700X-2",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 59500,
+        "value": 59500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700x-2/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4856__1_-removebg-preview.png"
+      },
       {
         "id": 47914,
         "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
@@ -7782,14 +7808,53 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png"
       },
       {
+        "id": 69611,
+        "name": "TEAMGROUP MP33 512GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-TEAMGROUP-MP33-512GB-M2-PCIE3-NVME",
+        "from": 15,
+        "to": 14,
+        "delta": -1,
+        "price_lkr": 32000,
+        "value": 32000,
+        "permalink": "https://pcbuilders.lk/teamgroup-mp33-512gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/teamgroup-mp33-512gb-m2-pcie-nvme-ssd.png"
+      },
+      {
+        "id": 66601,
+        "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-NO-TITLE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 25500,
+        "value": 25500,
+        "permalink": "https://pcbuilders.lk/no/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
+      },
+      {
+        "id": 19627,
+        "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+        "sku": "0001723",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
+      },
+      {
         "id": 66285,
         "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
         "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
         "from": 3,
-        "to": 2,
-        "delta": -1,
+        "to": 1,
+        "delta": -2,
         "price_lkr": 5600,
-        "value": 5600,
+        "value": 11200,
         "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
         "categories": "Keyboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
@@ -7823,14 +7888,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 11,
       "increase_units": 0,
-      "decrease_value": 73059.6,
+      "decrease_value": 299159.6,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -73059.6
+      "net_units": -11,
+      "net_value": -299159.6
     }
   }
 ]
