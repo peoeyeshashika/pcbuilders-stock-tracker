@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T18:18:07.207Z",
+  "scraped_at": "2026-12-31T18:20:10.688Z",
   "counts": {
-    "products": 1349,
+    "products": 1348,
     "qty_known": 511,
     "qty_hidden": 41,
-    "backorder": 797,
+    "backorder": 796,
     "out_of_stock": 0,
     "sum_qty": 1169,
     "total_value": 34991720.4
@@ -11964,21 +11964,6 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T180629.540-500x489.png",
-      "categories": "Graphics Cards"
-    },
-    {
-      "id": 64129,
-      "name": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 8GB GRAPHIC CARD (3 YEARS WARRANTY)",
-      "sku": "GPU-NEW-GIGABYTE-GEFORCE-RTX-5060-TI-WINDFORCE-MAX-OC-2",
-      "permalink": "https://pcbuilders.lk/auto-14/",
-      "price_lkr": 189000,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/image-removebg-preview-2026-10-07T175038.224-500x491.png",
       "categories": "Graphics Cards"
     },
     {
