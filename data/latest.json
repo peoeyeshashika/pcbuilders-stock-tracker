@@ -1,16 +1,31 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T12:16:11.478Z",
+  "scraped_at": "2026-12-31T12:18:11.921Z",
   "counts": {
-    "products": 1348,
-    "qty_known": 510,
+    "products": 1350,
+    "qty_known": 512,
     "qty_hidden": 41,
     "backorder": 797,
     "out_of_stock": 0,
-    "sum_qty": 1169,
-    "total_value": 34964720.4
+    "sum_qty": 1171,
+    "total_value": 35002470.4
   },
   "products": [
+    {
+      "id": 69677,
+      "name": "Lenovo Legion 25-10 24.5″ IPS 1080P 320Hz Monitor – 67D4GAC3MY (USED ITEM)",
+      "sku": "MON-NEW-LENOVO-LEGION-25-10-24-5-IPS-1080P-320HZ-MONI",
+      "permalink": "https://pcbuilders.lk/used-lenovo-mon-new-lenovo-legion-25-10-24-5-ips-1080p-320hz-moni/",
+      "price_lkr": 37000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-66.png",
+      "categories": "Monitors, Monitors &amp; Display"
+    },
     {
       "id": 69645,
       "name": "EMTEK GEFORCE RTX 4070 SUPER 12GB WHITE DUAL FAN GRAPHIC CARD (USED ITEM)",
@@ -7480,6 +7495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-02T141632.369.png",
       "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 24279,
+      "name": "COMPUTER CABLE – HDMI CABLE",
+      "sku": "ACC-NEW-COMPUTER-CABLE&#8212;HDMI-CABLE",
+      "permalink": "https://pcbuilders.lk/computer-3/",
+      "price_lkr": 750,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/10/image-removebg-preview-2024-10-02T102220.224.png",
+      "categories": "HDMI Cables, Cables &amp; Adapters"
     },
     {
       "id": 24279,
