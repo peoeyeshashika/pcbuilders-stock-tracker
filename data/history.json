@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T06:00:17.864Z",
+    "generated_at": "2026-12-31T06:02:12.564Z",
     "decreases": [
       {
         "id": 69227,
@@ -7821,6 +7821,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/teamgroup-mp33-512gb-m2-pcie-nvme-ssd.png"
       },
       {
+        "id": 19627,
+        "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+        "sku": "0001723",
+        "from": 8,
+        "to": 6,
+        "delta": -2,
+        "price_lkr": 13500,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
+      },
+      {
         "id": 66601,
         "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
         "sku": "CASE-NEW-NO-TITLE",
@@ -7832,19 +7845,6 @@
         "permalink": "https://pcbuilders.lk/no/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
-      },
-      {
-        "id": 19627,
-        "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
-        "sku": "0001723",
-        "from": 8,
-        "to": 7,
-        "delta": -1,
-        "price_lkr": 13500,
-        "value": 13500,
-        "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
-        "categories": "PC Components, Power Supplies",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
       },
       {
         "id": 66285,
@@ -7903,12 +7903,12 @@
     "totals": {
       "decrease_items": 10,
       "increase_items": 0,
-      "decrease_units": 12,
+      "decrease_units": 13,
       "increase_units": 0,
-      "decrease_value": 299659.6,
+      "decrease_value": 313159.6,
       "increase_value": 0,
-      "net_units": -12,
-      "net_value": -299659.6
+      "net_units": -13,
+      "net_value": -313159.6
     }
   }
 ]
