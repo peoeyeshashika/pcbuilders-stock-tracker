@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T14:44:08.931Z",
+    "generated_at": "2026-12-31T14:46:07.707Z",
     "decreases": [
       {
         "id": 69227,
@@ -7938,6 +7938,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
       },
       {
+        "id": 61208,
+        "name": "MEETION BTH015 Tri-Mode Wireless RGB Gaming Headset (1 YEAR WARRANTY)",
+        "sku": "HS-NEW-MEETION-BTH015-TRI-MODE-RGB-WIRELESS",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 9000,
+        "value": 9000,
+        "permalink": "https://pcbuilders.lk/meetion-bth015-tri-mode-wireless-rgb-gaming-headset-1-year-warranty/",
+        "categories": "Gaming Peripherals, Headsets",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/bth015-meetion-official.png"
+      },
+      {
         "id": 67162,
         "name": "Snowman A40 Dual 24 PIN GPU Extension ARGB Cable – BLACK",
         "sku": "CABLE-NEW-SNOWMAN-A40-DUAL-24-PIN-GPU-EXTENSION-ARGB-CA",
@@ -8045,14 +8058,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 19,
+      "decrease_items": 20,
       "increase_items": 2,
-      "decrease_units": 23,
+      "decrease_units": 24,
       "increase_units": 4,
-      "decrease_value": 489859.6,
+      "decrease_value": 498859.6,
       "increase_value": 93000,
-      "net_units": -19,
-      "net_value": -396859.6
+      "net_units": -20,
+      "net_value": -405859.6
     }
   }
 ]
