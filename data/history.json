@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T11:52:10.699Z",
+    "generated_at": "2026-12-31T11:54:10.040Z",
     "decreases": [
       {
         "id": 69227,
@@ -7990,6 +7990,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png"
       },
       {
+        "id": 19531,
+        "name": "FANTECH VIGIL MP356 GAMING MOUSEPAD",
+        "sku": "GEN-NEW-FANTECH-VIGIL-MP356-GAMING-MOUSEPAD",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 1500,
+        "value": 1500,
+        "permalink": "https://pcbuilders.lk/fantech-vigil-mp356/",
+        "categories": "Gaming Peripherals, Mouse Mats",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/05/image-removebg-preview-14-2.png"
+      },
+      {
         "id": 24694,
         "name": "COMPUTER CABLE – POWER CABLE",
         "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
@@ -8019,14 +8032,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 19,
       "increase_items": 1,
-      "decrease_units": 22,
+      "decrease_units": 23,
       "increase_units": 1,
-      "decrease_value": 488359.6,
+      "decrease_value": 489859.6,
       "increase_value": 12000,
-      "net_units": -21,
-      "net_value": -476359.6
+      "net_units": -22,
+      "net_value": -477859.6
     }
   }
 ]
