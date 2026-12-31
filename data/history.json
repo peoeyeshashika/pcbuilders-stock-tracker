@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T05:18:13.321Z",
+    "generated_at": "2026-12-31T05:20:14.451Z",
     "decreases": [
       {
         "id": 69227,
@@ -7884,18 +7884,31 @@
         "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
         "categories": "Gaming Peripherals, Mouse",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png"
+      },
+      {
+        "id": 24694,
+        "name": "COMPUTER CABLE – POWER CABLE",
+        "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 500,
+        "value": 500,
+        "permalink": "https://pcbuilders.lk/computer-4/",
+        "categories": "Power Cables, Cables &amp; Adapters",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 9,
+      "decrease_items": 10,
       "increase_items": 0,
-      "decrease_units": 11,
+      "decrease_units": 12,
       "increase_units": 0,
-      "decrease_value": 299159.6,
+      "decrease_value": 299659.6,
       "increase_value": 0,
-      "net_units": -11,
-      "net_value": -299159.6
+      "net_units": -12,
+      "net_value": -299659.6
     }
   }
 ]

@@ -8222,5 +8222,21 @@
     "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
     "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2026-12-31T05:20:14.396Z",
+    "date": "2026-12-31",
+    "direction": "decrease",
+    "id": 24694,
+    "name": "COMPUTER CABLE – POWER CABLE",
+    "sku": "ACC-NEW-COMPUTER-CABLE&#8212;POWER-CABLE",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 500,
+    "value": 500,
+    "permalink": "https://pcbuilders.lk/computer-4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png",
+    "categories": "Power Cables, Cables &amp; Adapters"
   }
 ]
