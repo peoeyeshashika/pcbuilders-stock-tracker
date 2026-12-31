@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T12:14:07.804Z",
+  "scraped_at": "2026-12-31T12:16:11.478Z",
   "counts": {
-    "products": 1349,
+    "products": 1348,
     "qty_known": 510,
     "qty_hidden": 41,
-    "backorder": 798,
+    "backorder": 797,
     "out_of_stock": 0,
     "sum_qty": 1169,
     "total_value": 34964720.4
@@ -15685,21 +15685,6 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-92.png",
       "categories": "Motherboards, PC Components"
-    },
-    {
-      "id": 47900,
-      "name": "Lenovo Legion 25-10 24.5″ IPS 1080P 320Hz Monitor – 67D4GAC3MY (3 YEARS WARRANTY)",
-      "sku": "MON-NEW-LENOVO-LEGION-25-10-24-5-IPS-1080P-320HZ",
-      "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-25-10-24-5-ips-1080p-320hz/",
-      "price_lkr": 51790,
-      "is_in_stock": true,
-      "stock_text": "Available on backorder",
-      "qty": null,
-      "qty_known": false,
-      "status": "backorder",
-      "on_backorder": true,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-66.png",
-      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 47873,
