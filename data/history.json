@@ -8070,8 +8070,8 @@
   },
   {
     "date": "2027-01-01",
-    "compared_to": "2026-12-31",
-    "generated_at": "2026-12-31T18:32:07.333Z",
+    "compared_to": "2027-01-01 open",
+    "generated_at": "2026-12-31T18:34:07.372Z",
     "decreases": [],
     "increases": [],
     "totals": {
