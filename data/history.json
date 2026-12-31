@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T09:30:14.577Z",
+    "generated_at": "2026-12-31T09:32:10.937Z",
     "decreases": [
       {
         "id": 69227,
@@ -7912,16 +7912,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/03/image-removebg-preview-2024-03-01T123310.126.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 20828,
+        "name": "DESKTOP HARD DRIVE – 1TB (USED ITEM)",
+        "sku": "SSD-USED-DESKTOP-HARD-DRIVE&#8212;1TB",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 12000,
+        "value": 12000,
+        "permalink": "https://pcbuilders.lk/used-hard-ssd-used-desktop-hard-drive-1tb-1tb/",
+        "categories": "Hard Drives, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-07-02T100909.167.png"
+      }
+    ],
     "totals": {
       "decrease_items": 11,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 14,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 317559.6,
-      "increase_value": 0,
-      "net_units": -14,
-      "net_value": -317559.6
+      "increase_value": 12000,
+      "net_units": -13,
+      "net_value": -305559.6
     }
   }
 ]

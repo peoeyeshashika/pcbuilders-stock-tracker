@@ -8078,5 +8078,21 @@
     "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png",
     "categories": "WiFi Adapters, Networking &amp; Connectivity"
+  },
+  {
+    "at": "2026-12-31T09:32:10.909Z",
+    "date": "2026-12-31",
+    "direction": "increase",
+    "id": 20828,
+    "name": "DESKTOP HARD DRIVE – 1TB (USED ITEM)",
+    "sku": "SSD-USED-DESKTOP-HARD-DRIVE&#8212;1TB",
+    "from": 1,
+    "to": 2,
+    "delta": 1,
+    "price_lkr": 12000,
+    "value": 12000,
+    "permalink": "https://pcbuilders.lk/used-hard-ssd-used-desktop-hard-drive-1tb-1tb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-07-02T100909.167.png",
+    "categories": "Hard Drives, PC Components, Storage"
   }
 ]
