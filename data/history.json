@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T08:38:10.772Z",
+    "generated_at": "2026-12-31T08:40:12.165Z",
     "decreases": [
       {
         "id": 69227,
@@ -7873,6 +7873,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/wha-500x365.png"
       },
       {
+        "id": 47362,
+        "name": "UGREEN AX900 Wi-Fi 6 (USB Dual-Band) Adapter – CM762 – 35264 – (18 months Warranty)",
+        "sku": "GEN-NEW-UGREEN-AX900-WI-FI-6-USB-DUAL-BAND-ADAPT",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 4400,
+        "value": 4400,
+        "permalink": "https://pcbuilders.lk/ugreen-gen-new-ugreen-ax900-wi-fi-6-usb-dual-band-adapt/",
+        "categories": "WiFi Adapters, Networking &amp; Connectivity",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-06-11T151746.653.png"
+      },
+      {
         "id": 21428,
         "name": "FANTECH KANATA VX9 GAMING MOUSE (6 MONTHS WARRANTY)",
         "sku": "MOU-NEW-FANTECH-KANATA-VX9",
@@ -7901,14 +7914,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 10,
+      "decrease_items": 11,
       "increase_items": 0,
-      "decrease_units": 13,
+      "decrease_units": 14,
       "increase_units": 0,
-      "decrease_value": 313159.6,
+      "decrease_value": 317559.6,
       "increase_value": 0,
-      "net_units": -13,
-      "net_value": -313159.6
+      "net_units": -14,
+      "net_value": -317559.6
     }
   }
 ]
