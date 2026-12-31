@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T05:58:07.901Z",
+  "scraped_at": "2026-12-31T06:00:17.814Z",
   "counts": {
-    "products": 1350,
-    "qty_known": 512,
+    "products": 1349,
+    "qty_known": 510,
     "qty_hidden": 41,
-    "backorder": 797,
+    "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1178,
-    "total_value": 35312620.4
+    "sum_qty": 1176,
+    "total_value": 35069620.4
   },
   "products": [
     {
@@ -5172,21 +5172,6 @@
       "categories": "Case Fans, PC Components"
     },
     {
-      "id": 48600,
-      "name": "Corsair Vengeance LPX 16GB (16×1) DDR5 6000MHz Memory (10 YEARS WARRANTY)",
-      "sku": "RAM-NEW-CORSAIR-VENGEANCE-LPX-16GB-16X1-DDR5-600",
-      "permalink": "https://pcbuilders.lk/corsair-ram-new-corsair-vengeance-lpx-16gb-16x1-ddr5-600-16gb/",
-      "price_lkr": 96000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2026/03/image-removebg-preview-2026-03-03T110133.899.png",
-      "categories": "Desktop RAM, Memory, PC Components"
-    },
-    {
       "id": 48573,
       "name": "Jungle Leopard ASTROBEAT DGT 240 LIQUID COOLER – BLACK (3 YEARS WARRANTY)",
       "sku": "COOL-NEW-JUNGLE-LEOPARD-ASTROBEAT-DGT-240&#8212;BLACK",
@@ -7180,21 +7165,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-10-500x375.png",
       "categories": "WiFi Adapters, Networking &amp; Connectivity"
-    },
-    {
-      "id": 27650,
-      "name": "AMD RYZEN 7 9800X3D PROCESSOR TRAY (3 YEARS WARRANTY)",
-      "sku": "0002541",
-      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-9800x3d-processor-tray/",
-      "price_lkr": 147000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T101626.845.png",
-      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 27606,
@@ -18535,6 +18505,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-14.png",
       "categories": "CPU Cooling, Liquid Coolers, PC Components"
+    },
+    {
+      "id": 27650,
+      "name": "AMD RYZEN 7 9800X3D PROCESSOR TRAY (3 YEARS WARRANTY)",
+      "sku": "0002541",
+      "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-9800x3d-processor-tray/",
+      "price_lkr": 147000,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T101626.845.png",
+      "categories": "PC Components, Processors, AMD"
     },
     {
       "id": 27403,
