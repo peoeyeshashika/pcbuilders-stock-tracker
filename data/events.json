@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-11-30T17:49:11.892Z",
-    "date": "2026-11-30",
-    "direction": "decrease",
-    "id": 31283,
-    "name": "FANTECH NC22 NOTEBOOK COOLING PAD (6 MONTHS WARRANTY)",
-    "sku": "GEN-NEW-FANTECH-NC22-NOTEBOOK-COOLING-PAD",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 8000,
-    "value": 8000,
-    "permalink": "https://pcbuilders.lk/fantech-nc22/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-25.png",
-    "categories": "Laptop Coolers, Laptops"
-  },
-  {
     "at": "2026-12-01T05:53:18.577Z",
     "date": "2026-12-01",
     "direction": "decrease",
@@ -8078,5 +8062,21 @@
     "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png",
     "categories": "Keyboards"
+  },
+  {
+    "at": "2026-12-31T04:26:07.513Z",
+    "date": "2026-12-31",
+    "direction": "decrease",
+    "id": 47914,
+    "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
+    "sku": "MON-NEW-LENOVO-LEGION-27-27Q-10-IPS-1440P-240HZ-",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 59259.6,
+    "value": 59259.6,
+    "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
