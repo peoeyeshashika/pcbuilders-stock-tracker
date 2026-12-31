@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T06:28:11.258Z",
+  "scraped_at": "2026-12-31T06:30:18.438Z",
   "counts": {
-    "products": 1349,
-    "qty_known": 510,
+    "products": 1348,
+    "qty_known": 509,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1175,
-    "total_value": 35056120.4
+    "sum_qty": 1174,
+    "total_value": 35046120.4
   },
   "products": [
     {
@@ -8215,21 +8215,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2023/11/image-removebg-preview-93-500x300.png",
       "categories": "Gaming Peripherals, Headsets"
-    },
-    {
-      "id": 19481,
-      "name": "FANTECH LUMINOUS C30 WEBCAM",
-      "sku": "GEN-NEW-FANTECH-LUMINOUS-C30-WEBCAM",
-      "permalink": "https://pcbuilders.lk/fantech-luminous-c30/",
-      "price_lkr": 10000,
-      "is_in_stock": true,
-      "stock_text": "1 in stock",
-      "qty": 1,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/C30-7-min-500x300.png",
-      "categories": "Gaming Peripherals, Webcams"
     },
     {
       "id": 19474,
