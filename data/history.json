@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T11:48:11.376Z",
+    "generated_at": "2026-12-31T11:50:11.177Z",
     "decreases": [
       {
         "id": 69227,
@@ -7821,6 +7821,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/7561.gif"
       },
       {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 36500,
+        "value": 36500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
         "id": 69611,
         "name": "TEAMGROUP MP33 512GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
         "sku": "SSD-NEW-TEAMGROUP-MP33-512GB-M2-PCIE3-NVME",
@@ -7847,6 +7860,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
       },
       {
+        "id": 48755,
+        "name": "ASUS PRIME A520M-K MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASUS-PRIME-A520M-K",
+        "from": 14,
+        "to": 13,
+        "delta": -1,
+        "price_lkr": 26500,
+        "value": 26500,
+        "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp"
+      },
+      {
         "id": 66601,
         "name": "ANTEC CX Mirror MID TOWER CASE (1 YEARS WARRANTY)",
         "sku": "CASE-NEW-NO-TITLE",
@@ -7858,6 +7884,19 @@
         "permalink": "https://pcbuilders.lk/no/",
         "categories": "PC Cases",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/image-Photoroom.png"
+      },
+      {
+        "id": 20821,
+        "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 20000,
+        "value": 20000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
       },
       {
         "id": 48688,
@@ -7980,14 +8019,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 18,
       "increase_items": 1,
-      "decrease_units": 19,
+      "decrease_units": 22,
       "increase_units": 1,
-      "decrease_value": 405359.6,
+      "decrease_value": 488359.6,
       "increase_value": 12000,
-      "net_units": -18,
-      "net_value": -393359.6
+      "net_units": -21,
+      "net_value": -476359.6
     }
   }
 ]
