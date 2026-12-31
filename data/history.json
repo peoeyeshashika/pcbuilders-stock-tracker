@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T04:34:05.359Z",
+    "generated_at": "2026-12-31T04:36:09.740Z",
     "decreases": [
       {
         "id": 47914,
@@ -7780,18 +7780,57 @@
         "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png"
+      },
+      {
+        "id": 66285,
+        "name": "R8 KEYBOARD – GK101 Compact Wired RGB Mechanical Gaming Keyboard (6 months warranty)",
+        "sku": "KB-NEW-R8-KEYBOARD-GK101-COMPACT-WIRED-RGB-MECHANICA",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 5600,
+        "value": 5600,
+        "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
+        "categories": "Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/11/image-removebg-preview-2026-11-25T121555.030.png"
+      },
+      {
+        "id": 44299,
+        "name": "Son Goku ACTION FIGURE – (07)",
+        "sku": "ACC-NEW-SON-GOKU-ACTION-FIGURE&#8212;07",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/son-af07/",
+        "categories": "Action Figures",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/wha-500x365.png"
+      },
+      {
+        "id": 21428,
+        "name": "FANTECH KANATA VX9 GAMING MOUSE (6 MONTHS WARRANTY)",
+        "sku": "MOU-NEW-FANTECH-KANATA-VX9",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 3200,
+        "value": 3200,
+        "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
+        "categories": "Gaming Peripherals, Mouse",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 4,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 4,
       "increase_units": 0,
-      "decrease_value": 59259.6,
+      "decrease_value": 73059.6,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -59259.6
+      "net_units": -4,
+      "net_value": -73059.6
     }
   }
 ]

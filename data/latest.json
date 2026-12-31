@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T04:34:05.329Z",
+  "scraped_at": "2026-12-31T04:36:09.686Z",
   "counts": {
     "products": 1353,
     "qty_known": 517,
     "qty_hidden": 41,
     "backorder": 795,
     "out_of_stock": 0,
-    "sum_qty": 1194,
-    "total_value": 35701120.4
+    "sum_qty": 1191,
+    "total_value": 35687320.4
   },
   "products": [
     {
@@ -418,8 +418,8 @@
     },
     {
       "id": 69224,
-      "name": "PNY 5600MHz DDR5 Desktop Memory (5 YEARS WARRANTY)",
-      "sku": "RAM-NEW-PNY-5600MHZ-DDR5-DESKTOP-MEMORY",
+      "name": "PNY 5600MHz 16GB DDR5 Desktop Memory (5 YEARS WARRANTY)",
+      "sku": "RAM-NEW-PNY-5600MHZ-16GB-DDR5-DESKTOP-MEMORY",
       "permalink": "https://pcbuilders.lk/pny-ram-new-pny-5600mhz-ddr5-desktop-memory/",
       "price_lkr": 87500,
       "is_in_stock": true,
@@ -1353,8 +1353,8 @@
       "permalink": "https://pcbuilders.lk/r8-kb-new-r8-keyboard-gk101-compact-wired-rgb-mechanica/",
       "price_lkr": 5600,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -5628,8 +5628,8 @@
       "permalink": "https://pcbuilders.lk/son-af07/",
       "price_lkr": 5000,
       "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
+      "stock_text": "1 in stock",
+      "qty": 1,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -7713,8 +7713,8 @@
       "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
       "price_lkr": 3200,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20310,5 +20310,5 @@
   "baseline": false,
   "previous_date": "2026-12-31 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 3
 }
