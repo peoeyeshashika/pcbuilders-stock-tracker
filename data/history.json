@@ -7766,7 +7766,7 @@
   {
     "date": "2026-12-31",
     "compared_to": "2026-12-31 open",
-    "generated_at": "2026-12-31T11:22:12.767Z",
+    "generated_at": "2026-12-31T11:24:10.580Z",
     "decreases": [
       {
         "id": 69227,
@@ -7806,6 +7806,19 @@
         "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
         "categories": "Monitors, Monitors &amp; Display",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png"
+      },
+      {
+        "id": 42977,
+        "name": "Corsair RMx RM850X CYBERNETICS 850 WATT 80 Plus Gold Certified Fully Modular Power Supply (10 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-RMX-RM850X-CYBERNETICS-850-WATT-",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 54000,
+        "value": 54000,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rmx-rm850x-cybernetics-850-watt-gold/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/7561.gif"
       },
       {
         "id": 69611,
@@ -7928,14 +7941,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 12,
       "increase_items": 1,
-      "decrease_units": 14,
+      "decrease_units": 15,
       "increase_units": 1,
-      "decrease_value": 317559.6,
+      "decrease_value": 371559.6,
       "increase_value": 12000,
-      "net_units": -13,
-      "net_value": -305559.6
+      "net_units": -14,
+      "net_value": -359559.6
     }
   }
 ]

@@ -1,14 +1,14 @@
 {
   "date": "2026-12-31",
-  "scraped_at": "2026-12-31T11:22:12.694Z",
+  "scraped_at": "2026-12-31T11:24:10.546Z",
   "counts": {
     "products": 1348,
     "qty_known": 509,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1174,
-    "total_value": 35053720.4
+    "sum_qty": 1173,
+    "total_value": 34999720.4
   },
   "products": [
     {
@@ -5913,8 +5913,8 @@
       "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rmx-rm850x-cybernetics-850-watt-gold/",
       "price_lkr": 54000,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20235,5 +20235,5 @@
   "baseline": false,
   "previous_date": "2026-12-31 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }
