@@ -8071,7 +8071,7 @@
   {
     "date": "2027-01-01",
     "compared_to": "2027-01-01 open",
-    "generated_at": "2027-01-01T11:42:08.767Z",
+    "generated_at": "2027-01-01T11:44:09.190Z",
     "decreases": [
       {
         "id": 69534,
@@ -8243,6 +8243,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
       },
       {
+        "id": 26401,
+        "name": "FANTECH ATOM96 MK890V2 MECHANICAL GAMING KEYBOARD (6 MONTHS WARRANTY)",
+        "sku": "KB-NEW-FANTECH-ATOM96-MK890V2-MECHANICAL",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 8500,
+        "value": 8500,
+        "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
+        "categories": "Gaming Peripherals, Keyboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png"
+      },
+      {
         "id": 41453,
         "name": "casing fans – 4 pro black – pwm ( REVERSE )",
         "sku": "COOL-NEW-FANS&#8212;4-PRO-BLACK&#8212;PWM-REVERSE",
@@ -8271,14 +8284,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 15,
+      "decrease_items": 16,
       "increase_items": 0,
-      "decrease_units": 18,
+      "decrease_units": 19,
       "increase_units": 0,
-      "decrease_value": 869959.6,
+      "decrease_value": 878459.6,
       "increase_value": 0,
-      "net_units": -18,
-      "net_value": -869959.6
+      "net_units": -19,
+      "net_value": -878459.6
     }
   }
 ]
