@@ -8071,7 +8071,7 @@
   {
     "date": "2027-01-01",
     "compared_to": "2027-01-01 open",
-    "generated_at": "2027-01-01T12:12:10.150Z",
+    "generated_at": "2027-01-01T12:14:10.298Z",
     "decreases": [
       {
         "id": 69534,
@@ -8176,6 +8176,19 @@
         "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 53364,
+        "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+        "from": 7,
+        "to": 6,
+        "delta": -1,
+        "price_lkr": 27000,
+        "value": 27000,
+        "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png"
       },
       {
         "id": 48755,
@@ -8284,14 +8297,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 16,
+      "decrease_items": 17,
       "increase_items": 0,
-      "decrease_units": 19,
+      "decrease_units": 20,
       "increase_units": 0,
-      "decrease_value": 878459.6,
+      "decrease_value": 905459.6,
       "increase_value": 0,
-      "net_units": -19,
-      "net_value": -878459.6
+      "net_units": -20,
+      "net_value": -905459.6
     }
   }
 ]

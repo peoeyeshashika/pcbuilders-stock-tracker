@@ -8190,5 +8190,21 @@
     "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom96-mk890v2-mechanical/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/12/image-removebg-preview-46-1.png",
     "categories": "Gaming Peripherals, Keyboards"
+  },
+  {
+    "at": "2027-01-01T12:14:10.239Z",
+    "date": "2027-01-01",
+    "direction": "decrease",
+    "id": 53364,
+    "name": "ASROCK A520M/ac Ddr4 WIFI MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-ASROCK-A520M-AC-D4",
+    "from": 7,
+    "to": 6,
+    "delta": -1,
+    "price_lkr": 27000,
+    "value": 27000,
+    "permalink": "https://pcbuilders.lk/asrock-mb-new-asrock-a520m-ac-d4/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/06/image-removebg-preview-2026-06-10T103333.884-500x462.png",
+    "categories": "Motherboards, PC Components"
   }
 ]
