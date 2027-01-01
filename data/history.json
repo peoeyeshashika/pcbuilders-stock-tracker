@@ -8309,8 +8309,8 @@
   },
   {
     "date": "2027-01-02",
-    "compared_to": "2027-01-01",
-    "generated_at": "2027-01-01T18:32:08.654Z",
+    "compared_to": "2027-01-02 open",
+    "generated_at": "2027-01-01T18:34:09.540Z",
     "decreases": [],
     "increases": [],
     "totals": {
