@@ -8071,7 +8071,7 @@
   {
     "date": "2027-01-01",
     "compared_to": "2027-01-01 open",
-    "generated_at": "2027-01-01T10:06:23.048Z",
+    "generated_at": "2027-01-01T10:08:20.965Z",
     "decreases": [
       {
         "id": 69534,
@@ -8098,6 +8098,19 @@
         "permalink": "https://pcbuilders.lk/asus-vga-asus-rx9050-8g-8gb/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/asus-dual-radeon-rx-9050-8gb-gddr6-500x500.png"
+      },
+      {
+        "id": 40588,
+        "name": "KOORUI G3441XC 34″ Curved UWQHD 240Hz Gaming Monitor (3 Years Warranty)",
+        "sku": "MON-NEW-KOORUI-G3441XC-34-21-9-CURVED-UHD-240HZ-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 99000,
+        "value": 99000,
+        "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-g3441xc-34-21-9-curved-uhd-240hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x375.png"
       },
       {
         "id": 69224,
@@ -8258,14 +8271,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 14,
+      "decrease_items": 15,
       "increase_items": 0,
-      "decrease_units": 17,
+      "decrease_units": 18,
       "increase_units": 0,
-      "decrease_value": 770959.6,
+      "decrease_value": 869959.6,
       "increase_value": 0,
-      "net_units": -17,
-      "net_value": -770959.6
+      "net_units": -18,
+      "net_value": -869959.6
     }
   }
 ]

@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T09:51:23.176Z",
-    "date": "2026-12-02",
-    "direction": "decrease",
-    "id": 61052,
-    "name": "FANTECH ATOM X66 MK614 MECHANICAL GAMING KEYBOARD WHITE (6 MONTHS WARRANTY)",
-    "sku": "KB-NEW-FANTECH-ATOM-X66-MK614-MECHANICAL-GAMIN",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 9500,
-    "value": 9500,
-    "permalink": "https://pcbuilders.lk/fantech-kb-new-fantech-atom-x66-mk614-mechanical-gamin-white/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-19T100704.128.png",
-    "categories": "Gaming Peripherals, Keyboards"
-  },
-  {
     "at": "2026-12-02T12:45:18.861Z",
     "date": "2026-12-02",
     "direction": "decrease",
@@ -8174,5 +8158,21 @@
     "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2027-01-01T10:08:20.904Z",
+    "date": "2027-01-01",
+    "direction": "decrease",
+    "id": 40588,
+    "name": "KOORUI G3441XC 34″ Curved UWQHD 240Hz Gaming Monitor (3 Years Warranty)",
+    "sku": "MON-NEW-KOORUI-G3441XC-34-21-9-CURVED-UHD-240HZ-",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 99000,
+    "value": 99000,
+    "permalink": "https://pcbuilders.lk/koorui-mon-new-koorui-g3441xc-34-21-9-curved-uhd-240hz/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/image-removebg-preview-2025-11-22T145713.992-500x375.png",
+    "categories": "Monitors, Monitors &amp; Display"
   }
 ]
