@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "scraped_at": "2027-01-01T13:20:14.039Z",
+  "scraped_at": "2027-01-01T13:22:12.799Z",
   "counts": {
     "products": 1346,
     "qty_known": 508,
@@ -15174,7 +15174,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2026/04/image-removebg-preview-2026-04-24T151514.598.png",
-      "categories": "Monitors &amp; Display, Monitors"
+      "categories": "Monitors, Monitors &amp; Display"
     },
     {
       "id": 50231,
@@ -18474,7 +18474,7 @@
       "status": "backorder",
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/01/image-removebg-preview-2025-01-24T101626.845.png",
-      "categories": "PC Components, Processors, AMD"
+      "categories": "AMD, PC Components, Processors"
     },
     {
       "id": 27403,
