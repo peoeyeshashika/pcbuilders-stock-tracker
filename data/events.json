@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-02T09:25:23.068Z",
-    "date": "2026-12-02",
-    "direction": "decrease",
-    "id": 62769,
-    "name": "UGREEN 2.5 Inch SATA HDD / SSD 5GBPS Hard Drive Enclosure – US221 – 30847 (1 Year Warranty)",
-    "sku": "ACC-NEW-UGREEN-2-5-INCH-SATA-HDD-SSD-5GBPS-HARD-DRIVE",
-    "from": 2,
-    "to": 1,
-    "delta": -1,
-    "price_lkr": 4400,
-    "value": 4400,
-    "permalink": "https://pcbuilders.lk/ugreen-acc-new-ugreen-2-5-inch-sata-hdd-ssd-5gbps-hard-drive/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2026/09/image-removebg-preview-2026-09-30T110729.416.png",
-    "categories": "Storage Enclosures"
-  },
-  {
     "at": "2026-12-02T09:51:23.176Z",
     "date": "2026-12-02",
     "direction": "decrease",
@@ -8174,5 +8158,21 @@
     "permalink": "https://pcbuilders.lk/casing-cool-new-fans-4-pro-black-pwm-reverse-black/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/12/image-removebg-preview-2025-12-06T105923.804.png",
     "categories": "Case Fans, PC Components"
+  },
+  {
+    "at": "2027-01-01T09:44:09.727Z",
+    "date": "2027-01-01",
+    "direction": "decrease",
+    "id": 42276,
+    "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 55000,
+    "value": 55000,
+    "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
+    "categories": "INTEL, PC Components, Processors"
   }
 ]
