@@ -8071,18 +8071,136 @@
   {
     "date": "2027-01-01",
     "compared_to": "2027-01-01 open",
-    "generated_at": "2027-01-01T08:04:08.517Z",
-    "decreases": [],
+    "generated_at": "2027-01-01T08:06:10.326Z",
+    "decreases": [
+      {
+        "id": 69534,
+        "name": "ASUS Dual RX 9050 8GB + Thermaltake View 290 ARGB Case + Microlab 2.1 Subwoofer Combo Pack",
+        "sku": "COMBO-2026-RX9050-GAMING-PACK",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 200000,
+        "value": 200000,
+        "permalink": "https://pcbuilders.lk/asus-combo-2026-rx9050-gaming-pack-8gb/",
+        "categories": "Combo Kits, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/promo-combos-2026/combo-5-rx9050-gaming-pack-500x500.png"
+      },
+      {
+        "id": 64532,
+        "name": "ASUS Dual Radeon RX 9050 8GB GDDR6 Graphics Card (3 YEARS WARRANTY)",
+        "sku": "VGA-ASUS-RX9050-8G",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 148500,
+        "value": 148500,
+        "permalink": "https://pcbuilders.lk/asus-vga-asus-rx9050-8g-8gb/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/10/asus-dual-radeon-rx-9050-8gb-gddr6-500x500.png"
+      },
+      {
+        "id": 18880,
+        "name": "AMD RYZEN 5 5500 PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-5-5500",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 36500,
+        "value": 36500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-5-5500/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-2023-08-30T024051.733.png"
+      },
+      {
+        "id": 48755,
+        "name": "ASUS PRIME A520M-K MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASUS-PRIME-A520M-K",
+        "from": 13,
+        "to": 12,
+        "delta": -1,
+        "price_lkr": 26500,
+        "value": 26500,
+        "permalink": "https://pcbuilders.lk/asus-mb-new-asus-prime-a520m-k/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/tD2VstqYAGgljrpChjPy16BVrNBNUFy28k9xc46k.webp"
+      },
+      {
+        "id": 69613,
+        "name": "TEAMGROUP MP33 256GB M.2 PCIe 3.0 NVMe SSD (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-TEAMGROUP-MP33-256GB-M2-PCIE3-NVME",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 20000,
+        "value": 20000,
+        "permalink": "https://pcbuilders.lk/teamgroup-mp33-256gb-m-2-pcie-3-0-nvme-ssd-3-years-warranty/",
+        "categories": "NVMe SSD, PC Components, Storage",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/teamgroup-mp33-256gb-m2-pcie-nvme-ssd.png"
+      },
+      {
+        "id": 20821,
+        "name": "CORSAIR VENGEANCE LPX 8GB (1X8GB) DDR4 3200MHZ (USED ITEM)",
+        "sku": "RAM-USED-CORSAIR-VENGEANCE-LPX-8GB-1X8GB-DDR4-320",
+        "from": 9,
+        "to": 8,
+        "delta": -1,
+        "price_lkr": 20000,
+        "value": 20000,
+        "permalink": "https://pcbuilders.lk/used-corsair-ram-used-corsair-vengeance-lpx-8gb-1x8gb-ddr4-320-8gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/image-removebg-preview-42.png"
+      },
+      {
+        "id": 19627,
+        "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+        "sku": "0001723",
+        "from": 6,
+        "to": 5,
+        "delta": -1,
+        "price_lkr": 13500,
+        "value": 13500,
+        "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png"
+      },
+      {
+        "id": 39733,
+        "name": "ANTEC VX310 ARGB GAMING CASE (1 YEARS WARRANTY)",
+        "sku": "CASE-NEW-ANTEC-VX310-ARGB-GAMING-CASE",
+        "from": 8,
+        "to": 7,
+        "delta": -1,
+        "price_lkr": 12500,
+        "value": 12500,
+        "permalink": "https://pcbuilders.lk/antec-case-new-antec-vx310-argb-gaming-case/",
+        "categories": "PC Cases, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/11/VX310-ARGB_Antec-VX310-ARGB-ATX-Gaming-Chassis-Black_wr_01a-removebg-preview.png"
+      },
+      {
+        "id": 67141,
+        "name": "LOVINGCOOL LC T90 BLACK AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-T90-BLACK",
+        "from": 4,
+        "to": 3,
+        "delta": -1,
+        "price_lkr": 5000,
+        "value": 5000,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-t90-black-black/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/d9978af5-e150-4358-94b2-4fafc02808fd_removalai_preview.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 9,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 9,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 482500,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -9,
+      "net_value": -482500
     }
   }
 ]
