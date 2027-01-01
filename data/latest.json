@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "scraped_at": "2027-01-01T16:30:12.468Z",
+  "scraped_at": "2027-01-01T16:32:08.808Z",
   "counts": {
-    "products": 1345,
+    "products": 1346,
     "qty_known": 507,
     "qty_hidden": 41,
-    "backorder": 797,
+    "backorder": 798,
     "out_of_stock": 0,
     "sum_qty": 1145,
     "total_value": 33970260.8
@@ -18235,6 +18235,21 @@
       "on_backorder": true,
       "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2025-04-02T101920.385.png",
       "categories": "INTEL, PC Components, Processors"
+    },
+    {
+      "id": 30673,
+      "name": "ANTEC ATOM G750 750W 80+ GOLD SEMI MODULAR ATX 2.0 POWER SUPPLY (5 YEARS WARRANTY)",
+      "sku": "PSU-NEW-ANTEC-ATOM-G750-750W-80-GOLD-SEMI-MODULA",
+      "permalink": "https://pcbuilders.lk/antec-psu-new-antec-atom-g750-750w-80-gold-semi-modula-gold/",
+      "price_lkr": 26000,
+      "is_in_stock": true,
+      "stock_text": "Available on backorder",
+      "qty": null,
+      "qty_known": false,
+      "status": "backorder",
+      "on_backorder": true,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2025/04/image-removebg-preview-2025-04-01T103232.065.png",
+      "categories": "Power Supplies, PC Components"
     },
     {
       "id": 30664,
