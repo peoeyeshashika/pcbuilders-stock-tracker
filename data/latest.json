@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-01T19:38:06.918Z",
+  "scraped_at": "2027-01-01T19:40:10.570Z",
   "counts": {
     "products": 1346,
     "qty_known": 507,
@@ -18513,7 +18513,7 @@
       "permalink": "https://pcbuilders.lk/intel-ultra-9/",
       "price_lkr": 184500,
       "is_in_stock": true,
-      "stock_text": "Available on backorder",
+      "stock_text": "",
       "qty": null,
       "qty_known": false,
       "status": "backorder",
