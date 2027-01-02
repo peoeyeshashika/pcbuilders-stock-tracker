@@ -8310,8 +8310,21 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T10:20:30.222Z",
+    "generated_at": "2027-01-02T10:22:23.986Z",
     "decreases": [
+      {
+        "id": 52022,
+        "name": "T-FORCE VULCAN Z GARY 16GB DDR4 3200MHz MEMORY (10 YEARS WARRANTY)",
+        "sku": "RAM-NEW-T-FORCE-VULCAN-Z-GARY-16GB-DDR4-3200MHZ",
+        "from": 6,
+        "to": 4,
+        "delta": -2,
+        "price_lkr": 50000,
+        "value": 100000,
+        "permalink": "https://pcbuilders.lk/t-ram-new-t-force-vulcan-z-gary-16gb-ddr4-3200mhz-16gb/",
+        "categories": "Desktop RAM, Memory, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-2024-07-22T181244.522.png"
+      },
       {
         "id": 43037,
         "name": "SAMSUNG 990 PRO PCIe 4.0 NVMe SSD 1TB (3 YEARS WARRANTY)",
@@ -8324,6 +8337,32 @@
         "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-4-0-1tb-1tb/",
         "categories": "Storage, NVMe SSD, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/eI6GXeGCn7etNm5vHhEB4EDcYGXJnbxRRMWVUBRC-500x500.webp"
+      },
+      {
+        "id": 66897,
+        "name": "ASROCK B550 Rock WiFi DDR4 MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-ASROCK-B550-ROCK-WIFI-DDR4",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 59500,
+        "value": 59500,
+        "permalink": "https://pcbuilders.lk/auto-22/",
+        "categories": "Motherboards",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550-Rock-WiFiL1-1-500x417.png"
+      },
+      {
+        "id": 39579,
+        "name": "AMD RYZEN 7 5700X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-AMD-RYZEN-7-5700X-2",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 59500,
+        "value": 59500,
+        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700x-2/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4856__1_-removebg-preview.png"
       },
       {
         "id": 42276,
@@ -8350,6 +8389,19 @@
         "permalink": "https://pcbuilders.lk/amd-ryzen-5-2/",
         "categories": "AMD, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png"
+      },
+      {
+        "id": 47679,
+        "name": "Corsair RMe RM750E CYBERNETICS-750 WATT 80 Plus Gold Certified Fully Modular Power Supply (7 YEARS WARRANTY)",
+        "sku": "PSU-NEW-CORSAIR-RME-RM750E-CYBERNETICS-750-WATT-",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 46500,
+        "value": 46500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-rme-rm750e-cybernetics-750-watt-gold/",
+        "categories": "Power Supplies, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-2026-02-17T112026.312.png"
       },
       {
         "id": 47891,
@@ -8472,14 +8524,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 11,
+      "decrease_items": 15,
       "increase_items": 1,
-      "decrease_units": 11,
+      "decrease_units": 16,
       "increase_units": 1,
-      "decrease_value": 332175.8,
+      "decrease_value": 597675.8,
       "increase_value": 20500,
-      "net_units": -10,
-      "net_value": -311675.8
+      "net_units": -15,
+      "net_value": -577175.8
     }
   }
 ]
