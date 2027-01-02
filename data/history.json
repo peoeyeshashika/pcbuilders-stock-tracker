@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T06:54:27.747Z",
+    "generated_at": "2027-01-02T06:56:26.869Z",
     "decreases": [
       {
         "id": 43037,
@@ -8352,6 +8352,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-64.png"
       },
       {
+        "id": 20926,
+        "name": "MSI GEFORCE GTX 1050 TI 4GT OC GRAPHIC CARD (USED ITEM)",
+        "sku": "GPU-USED-MSI-GTX-1050TI-4GB-OC",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 33000,
+        "value": 33000,
+        "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
+        "categories": "Graphics Cards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png"
+      },
+      {
         "id": 61046,
         "name": "FANTECH CRUZE HG31 7.1 SURROUND RGB GAMING HEADSET (6 MONTHS WARRANTY)",
         "sku": "HS-NEW-FANTECH-CRUZE-HG31-7-1-SURROUND-RGB",
@@ -8380,14 +8393,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 5,
+      "decrease_items": 6,
       "increase_items": 0,
-      "decrease_units": 5,
+      "decrease_units": 6,
       "increase_units": 0,
-      "decrease_value": 190675.8,
+      "decrease_value": 223675.8,
       "increase_value": 0,
-      "net_units": -5,
-      "net_value": -190675.8
+      "net_units": -6,
+      "net_value": -223675.8
     }
   }
 ]
