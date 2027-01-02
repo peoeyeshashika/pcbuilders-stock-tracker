@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T07:56:24.346Z",
+    "generated_at": "2027-01-02T07:58:24.612Z",
     "decreases": [
       {
         "id": 43037,
@@ -8391,16 +8391,30 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b78b9859-a5a1-4b2c-9854-bd1e2ab0c3d2_removalai_preview-1-500x500.png"
       }
     ],
-    "increases": [],
+    "increases": [
+      {
+        "id": 35654,
+        "name": "INTEL CORE I5 – 8400 PROCESSOR (USED ITEM)",
+        "sku": "CPU-USED-INTEL-CORE-I5&#8212;8400",
+        "from": 1,
+        "to": 2,
+        "delta": 1,
+        "price_lkr": 20500,
+        "value": 20500,
+        "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-8400/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png"
+      }
+    ],
     "totals": {
       "decrease_items": 6,
-      "increase_items": 0,
+      "increase_items": 1,
       "decrease_units": 6,
-      "increase_units": 0,
+      "increase_units": 1,
       "decrease_value": 223675.8,
-      "increase_value": 0,
-      "net_units": -6,
-      "net_value": -223675.8
+      "increase_value": 20500,
+      "net_units": -5,
+      "net_value": -203175.8
     }
   }
 ]
