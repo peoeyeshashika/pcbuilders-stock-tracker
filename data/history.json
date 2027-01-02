@@ -8310,18 +8310,32 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T05:36:24.486Z",
-    "decreases": [],
+    "generated_at": "2027-01-02T05:38:23.778Z",
+    "decreases": [
+      {
+        "id": 42276,
+        "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 55000,
+        "value": 55000,
+        "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
+        "categories": "INTEL, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
+      }
+    ],
     "increases": [],
     "totals": {
-      "decrease_items": 0,
+      "decrease_items": 1,
       "increase_items": 0,
-      "decrease_units": 0,
+      "decrease_units": 1,
       "increase_units": 0,
-      "decrease_value": 0,
+      "decrease_value": 55000,
       "increase_value": 0,
-      "net_units": 0,
-      "net_value": 0
+      "net_units": -1,
+      "net_value": -55000
     }
   }
 ]
