@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T06:04:24.129Z",
+    "generated_at": "2027-01-02T06:06:24.035Z",
     "decreases": [
       {
         "id": 43037,
@@ -8337,18 +8337,31 @@
         "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
         "categories": "INTEL, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
+      },
+      {
+        "id": 67137,
+        "name": "LOVINGCOOL LC AP300 WHITE AIR COOLER (6 MONTHS WARRANTY)",
+        "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK-COPY",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 7000,
+        "value": 7000,
+        "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-copy-white/",
+        "categories": "Air Coolers, CPU Cooling, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b78b9859-a5a1-4b2c-9854-bd1e2ab0c3d2_removalai_preview-1-500x500.png"
       }
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 2,
+      "decrease_items": 3,
       "increase_items": 0,
-      "decrease_units": 2,
+      "decrease_units": 3,
       "increase_units": 0,
-      "decrease_value": 140000,
+      "decrease_value": 147000,
       "increase_value": 0,
-      "net_units": -2,
-      "net_value": -140000
+      "net_units": -3,
+      "net_value": -147000
     }
   }
 ]

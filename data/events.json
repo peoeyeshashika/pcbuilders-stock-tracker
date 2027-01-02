@@ -8078,5 +8078,21 @@
     "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-4-0-1tb-1tb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/eI6GXeGCn7etNm5vHhEB4EDcYGXJnbxRRMWVUBRC-500x500.webp",
     "categories": "Storage, NVMe SSD, PC Components"
+  },
+  {
+    "at": "2027-01-02T06:06:23.974Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 67137,
+    "name": "LOVINGCOOL LC AP300 WHITE AIR COOLER (6 MONTHS WARRANTY)",
+    "sku": "COOL-NEW-LOVINGCOOL-LC-AP300-BLACK-COPY",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 7000,
+    "value": 7000,
+    "permalink": "https://pcbuilders.lk/lovingcool-cool-new-lovingcool-lc-ap300-black-copy-white/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/b78b9859-a5a1-4b2c-9854-bd1e2ab0c3d2_removalai_preview-1-500x500.png",
+    "categories": "Air Coolers, CPU Cooling, PC Components"
   }
 ]
