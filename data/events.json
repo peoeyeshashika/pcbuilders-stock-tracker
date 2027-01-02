@@ -7918,5 +7918,53 @@
     "permalink": "https://pcbuilders.lk/used-intel-cpu-used-intel-core-i5-8400/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2025/03/8500.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2027-01-02T08:12:27.497Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 69331,
+    "name": "GAMDIAS AURA GC12 ARGB MID-TOWER CASE",
+    "sku": "CASE-NEW-GAMDIAS-AURA-GC12-ARGB-MID-TOWER-CASE",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 18500,
+    "value": 18500,
+    "permalink": "https://pcbuilders.lk/gamdias-case-new-gamidias-aura-gc12-argb-mid-tower-case/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9428-1.png",
+    "categories": "PC Cases"
+  },
+  {
+    "at": "2027-01-02T08:12:27.497Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 28030,
+    "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+    "sku": "0001897",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 22500,
+    "value": 22500,
+    "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png",
+    "categories": "PC Components, Power Supplies"
+  },
+  {
+    "at": "2027-01-02T08:12:27.497Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 18881,
+    "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+    "sku": "0002570",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 47000,
+    "value": 47000,
+    "permalink": "https://pcbuilders.lk/amd-ryzen-5-2/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
+    "categories": "AMD, PC Components, Processors"
   }
 ]

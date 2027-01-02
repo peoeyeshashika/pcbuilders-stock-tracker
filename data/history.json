@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T08:10:25.939Z",
+    "generated_at": "2027-01-02T08:12:27.564Z",
     "decreases": [
       {
         "id": 43037,
@@ -8339,6 +8339,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
       },
       {
+        "id": 18881,
+        "name": "AMD RYZEN 5 5600X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
+        "sku": "0002570",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 47000,
+        "value": 47000,
+        "permalink": "https://pcbuilders.lk/amd-ryzen-5-2/",
+        "categories": "AMD, PC Components, Processors",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png"
+      },
+      {
         "id": 47891,
         "name": "LENOVO L24-4C 24″ 144HZ FHD IPS MONITOR (3 YEARS WARRANTY)",
         "sku": "MON-NEW-LENOVO-L24-4C-24-144HZ-FHD-IPS",
@@ -8363,6 +8376,32 @@
         "permalink": "https://pcbuilders.lk/used-msi-gtx-1050-ti/",
         "categories": "Graphics Cards, PC Components",
         "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2025-06-24T174118.344.png"
+      },
+      {
+        "id": 28030,
+        "name": "CORSAIR CX650 80 PLUS BRONZE CERTIFIED POWER SUPPLY (5 YEARS WARRANTY)",
+        "sku": "0001897",
+        "from": 5,
+        "to": 4,
+        "delta": -1,
+        "price_lkr": 22500,
+        "value": 22500,
+        "permalink": "https://pcbuilders.lk/corsair-psu-new-corsair-cx650-certified/",
+        "categories": "PC Components, Power Supplies",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/02/image-removebg-preview-18.png"
+      },
+      {
+        "id": 69331,
+        "name": "GAMDIAS AURA GC12 ARGB MID-TOWER CASE",
+        "sku": "CASE-NEW-GAMDIAS-AURA-GC12-ARGB-MID-TOWER-CASE",
+        "from": 2,
+        "to": 1,
+        "delta": -1,
+        "price_lkr": 18500,
+        "value": 18500,
+        "permalink": "https://pcbuilders.lk/gamdias-case-new-gamidias-aura-gc12-argb-mid-tower-case/",
+        "categories": "PC Cases",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9428-1.png"
       },
       {
         "id": 61046,
@@ -8407,14 +8446,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 6,
+      "decrease_items": 9,
       "increase_items": 1,
-      "decrease_units": 6,
+      "decrease_units": 9,
       "increase_units": 1,
-      "decrease_value": 223675.8,
+      "decrease_value": 311675.8,
       "increase_value": 20500,
-      "net_units": -5,
-      "net_value": -203175.8
+      "net_units": -8,
+      "net_value": -291175.8
     }
   }
 ]
