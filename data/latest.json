@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T07:40:28.562Z",
+  "scraped_at": "2027-01-02T07:42:23.619Z",
   "counts": {
     "products": 1345,
     "qty_known": 506,
@@ -23,7 +23,7 @@
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-12.36.51-500x419.png",
+      "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/s-l1200-1-500x500.png",
       "categories": "Graphics Cards"
     },
     {
