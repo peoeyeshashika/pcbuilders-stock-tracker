@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T08:06:22.730Z",
+  "scraped_at": "2027-01-02T08:08:24.900Z",
   "counts": {
     "products": 1347,
     "qty_known": 508,
@@ -358,9 +358,9 @@
     },
     {
       "id": 69331,
-      "name": "GAMIDIAS AURA GC12 ARGB MID-TOWER CASE",
-      "sku": "CASE-NEW-GAMIDIAS-AURA-GC12-ARGB-MID-TOWER-CASE",
-      "permalink": "https://pcbuilders.lk/gamidias-case-new-gamidias-aura-gc12-argb-mid-tower-case/",
+      "name": "GAMDIAS AURA GC12 ARGB MID-TOWER CASE",
+      "sku": "CASE-NEW-GAMDIAS-AURA-GC12-ARGB-MID-TOWER-CASE",
+      "permalink": "https://pcbuilders.lk/gamdias-case-new-gamidias-aura-gc12-argb-mid-tower-case/",
       "price_lkr": 18500,
       "is_in_stock": true,
       "stock_text": "2 in stock",
