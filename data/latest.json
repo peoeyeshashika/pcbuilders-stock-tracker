@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T06:18:26.479Z",
+  "scraped_at": "2027-01-02T06:20:28.273Z",
   "counts": {
     "products": 1343,
     "qty_known": 504,
@@ -16140,8 +16140,8 @@
       "id": 44510,
       "name": "Corsair ICUE 4000D RGB Airflow Mid-Tower ATX Case (2 Years Warranty)",
       "sku": "0001789",
-      "permalink": "https://pcbuilders.lk/corsair-case-new-corsair-icue-4000d-rgb-airflow-mid-tower/",
-      "price_lkr": 48500,
+      "permalink": "https://pcbuilders.lk/corsair-icue-4000d/",
+      "price_lkr": 40000,
       "is_in_stock": true,
       "stock_text": "Available on backorder",
       "qty": null,
