@@ -8310,8 +8310,21 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T05:46:22.802Z",
+    "generated_at": "2027-01-02T05:48:21.978Z",
     "decreases": [
+      {
+        "id": 43037,
+        "name": "SAMSUNG 990 PRO PCIe 4.0 NVMe SSD 1TB (3 YEARS WARRANTY)",
+        "sku": "SSD-NEW-SAMSUNG-990-PRO-4-0-1TB",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 85000,
+        "value": 85000,
+        "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-4-0-1tb-1tb/",
+        "categories": "Storage, NVMe SSD, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/eI6GXeGCn7etNm5vHhEB4EDcYGXJnbxRRMWVUBRC-500x500.webp"
+      },
       {
         "id": 42276,
         "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
@@ -8328,14 +8341,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 1,
+      "decrease_items": 2,
       "increase_items": 0,
-      "decrease_units": 1,
+      "decrease_units": 2,
       "increase_units": 0,
-      "decrease_value": 55000,
+      "decrease_value": 140000,
       "increase_value": 0,
-      "net_units": -1,
-      "net_value": -55000
+      "net_units": -2,
+      "net_value": -140000
     }
   }
 ]

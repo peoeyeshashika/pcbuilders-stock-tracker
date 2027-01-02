@@ -8062,5 +8062,21 @@
     "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png",
     "categories": "INTEL, PC Components, Processors"
+  },
+  {
+    "at": "2027-01-02T05:48:21.930Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 43037,
+    "name": "SAMSUNG 990 PRO PCIe 4.0 NVMe SSD 1TB (3 YEARS WARRANTY)",
+    "sku": "SSD-NEW-SAMSUNG-990-PRO-4-0-1TB",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 85000,
+    "value": 85000,
+    "permalink": "https://pcbuilders.lk/samsung-ssd-new-samsung-990-pro-4-0-1tb-1tb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/01/eI6GXeGCn7etNm5vHhEB4EDcYGXJnbxRRMWVUBRC-500x500.webp",
+    "categories": "Storage, NVMe SSD, PC Components"
   }
 ]
