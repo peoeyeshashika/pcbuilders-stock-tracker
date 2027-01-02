@@ -1,21 +1,5 @@
 [
   {
-    "at": "2026-12-03T10:57:40.115Z",
-    "date": "2026-12-03",
-    "direction": "decrease",
-    "id": 19683,
-    "name": "ANTEC GRAPHICS CARD HOLDER",
-    "sku": "GEN-NEW-ANTEC-HOLDER",
-    "from": 16,
-    "to": 15,
-    "delta": -1,
-    "price_lkr": 2000,
-    "value": 2000,
-    "permalink": "https://pcbuilders.lk/antec-4/",
-    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2026-06-21T161610.409.png",
-    "categories": "Gaming &amp;amp; Desk Setup, GPU Holders &amp;amp; Mounts"
-  },
-  {
     "at": "2026-12-04T07:07:06.535Z",
     "date": "2026-12-04",
     "direction": "decrease",
@@ -8062,5 +8046,21 @@
     "permalink": "https://pcbuilders.lk/used-hard-ssd-used-desktop-hard-drive-1tb-1tb/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-07-02T100909.167.png",
     "categories": "Hard Drives, PC Components, Storage"
+  },
+  {
+    "at": "2027-01-02T11:04:30.716Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 32275,
+    "name": "LOGITECH Z313 2.1 SPEAKER SYSTEM (2 YEARS WARRANTY)",
+    "sku": "GEN-NEW-LOGITECH-Z313-2-1-SPEAKER-SYSTEM",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 18000,
+    "value": 18000,
+    "permalink": "https://pcbuilders.lk/logitech-z313/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-57.png",
+    "categories": "Speakers and Sound, Gaming Peripherals"
   }
 ]

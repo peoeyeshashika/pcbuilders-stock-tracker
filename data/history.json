@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T11:02:28.637Z",
+    "generated_at": "2027-01-02T11:04:30.746Z",
     "decreases": [
       {
         "id": 69224,
@@ -8469,6 +8469,19 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/9428-1.png"
       },
       {
+        "id": 32275,
+        "name": "LOGITECH Z313 2.1 SPEAKER SYSTEM (2 YEARS WARRANTY)",
+        "sku": "GEN-NEW-LOGITECH-Z313-2-1-SPEAKER-SYSTEM",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 18000,
+        "value": 18000,
+        "permalink": "https://pcbuilders.lk/logitech-z313/",
+        "categories": "Speakers and Sound, Gaming Peripherals",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2025/05/image-removebg-preview-57.png"
+      },
+      {
         "id": 19627,
         "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
         "sku": "0001723",
@@ -8550,14 +8563,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 17,
+      "decrease_items": 18,
       "increase_items": 1,
-      "decrease_units": 19,
+      "decrease_units": 20,
       "increase_units": 1,
-      "decrease_value": 777175.8,
+      "decrease_value": 795175.8,
       "increase_value": 20500,
-      "net_units": -18,
-      "net_value": -756675.8
+      "net_units": -19,
+      "net_value": -774675.8
     }
   }
 ]
