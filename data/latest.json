@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T07:08:22.811Z",
+  "scraped_at": "2027-01-02T07:10:25.631Z",
   "counts": {
-    "products": 1342,
-    "qty_known": 503,
+    "products": 1343,
+    "qty_known": 504,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1135,
-    "total_value": 33864585
+    "sum_qty": 1137,
+    "total_value": 33870985
   },
   "products": [
     {
@@ -7495,6 +7495,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-13T104615.396.png",
       "categories": "AMD, PC Components, Processors"
+    },
+    {
+      "id": 21428,
+      "name": "FANTECH KANATA VX9 GAMING MOUSE (6 MONTHS WARRANTY)",
+      "sku": "MOU-NEW-FANTECH-KANATA-VX9",
+      "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
+      "price_lkr": 3200,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png",
+      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 21428,
