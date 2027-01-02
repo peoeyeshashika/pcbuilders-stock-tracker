@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T06:44:25.817Z",
+    "generated_at": "2027-01-02T06:46:25.567Z",
     "decreases": [
       {
         "id": 43037,
@@ -8337,6 +8337,19 @@
         "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
         "categories": "INTEL, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
+      },
+      {
+        "id": 47891,
+        "name": "LENOVO L24-4C 24″ 144HZ FHD IPS MONITOR (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-LENOVO-L24-4C-24-144HZ-FHD-IPS",
+        "from": 10,
+        "to": 9,
+        "delta": -1,
+        "price_lkr": 35175.8,
+        "value": 35175.8,
+        "permalink": "https://pcbuilders.lk/lenovo-l24/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-64.png"
       },
       {
         "id": 61046,
@@ -8367,14 +8380,14 @@
     ],
     "increases": [],
     "totals": {
-      "decrease_items": 4,
+      "decrease_items": 5,
       "increase_items": 0,
-      "decrease_units": 4,
+      "decrease_units": 5,
       "increase_units": 0,
-      "decrease_value": 155500,
+      "decrease_value": 190675.8,
       "increase_value": 0,
-      "net_units": -4,
-      "net_value": -155500
+      "net_units": -5,
+      "net_value": -190675.8
     }
   }
 ]
