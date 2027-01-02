@@ -8078,5 +8078,21 @@
     "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png",
     "categories": "Monitors, Monitors &amp; Display"
+  },
+  {
+    "at": "2027-01-02T12:26:25.359Z",
+    "date": "2027-01-02",
+    "direction": "increase",
+    "id": 69738,
+    "name": "PALIT JETSTREAM RTX 2070 SUPER 8GB Graphics Card (USED ITEM)",
+    "sku": "GPU-NEW-PALIT-JETSTREAM-RTX-2070-SUPER-8GB",
+    "from": 2,
+    "to": 3,
+    "delta": 1,
+    "price_lkr": 85000,
+    "value": 85000,
+    "permalink": "https://pcbuilders.lk/used-palit-rtx-2070-super-8gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/s-l1200-1-500x500.png",
+    "categories": "Graphics Cards"
   }
 ]
