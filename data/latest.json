@@ -1,16 +1,31 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T07:10:25.631Z",
+  "scraped_at": "2027-01-02T07:12:24.001Z",
   "counts": {
     "products": 1343,
-    "qty_known": 504,
-    "qty_hidden": 41,
+    "qty_known": 503,
+    "qty_hidden": 42,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1137,
-    "total_value": 33870985
+    "sum_qty": 1135,
+    "total_value": 33864585
   },
   "products": [
+    {
+      "id": 69738,
+      "name": "PALIT JETSTREAM RTX 2070 SUPER 8GB Graphics Card (USED ITEM)",
+      "sku": "GPU-NEW-PALIT-JETSTREAM-RTX-2070-SUPER-8GB",
+      "permalink": "https://pcbuilders.lk/used-palit-rtx-2070-super-8gb/",
+      "price_lkr": 75500,
+      "is_in_stock": true,
+      "stock_text": "",
+      "qty": null,
+      "qty_known": false,
+      "status": "in_stock_hidden",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-12.36.51-500x419.png",
+      "categories": "Graphics Cards"
+    },
     {
       "id": 69677,
       "name": "Lenovo Legion 25-10 24.5″ IPS 1080P 320Hz Monitor – 67D4GAC3MY (USED ITEM)",
@@ -7495,21 +7510,6 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-06-13T104615.396.png",
       "categories": "AMD, PC Components, Processors"
-    },
-    {
-      "id": 21428,
-      "name": "FANTECH KANATA VX9 GAMING MOUSE (6 MONTHS WARRANTY)",
-      "sku": "MOU-NEW-FANTECH-KANATA-VX9",
-      "permalink": "https://pcbuilders.lk/fantech-kanata-vx9/",
-      "price_lkr": 3200,
-      "is_in_stock": true,
-      "stock_text": "2 in stock",
-      "qty": 2,
-      "qty_known": true,
-      "status": "in_stock_qty",
-      "on_backorder": false,
-      "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-91.png",
-      "categories": "Gaming Peripherals, Mouse"
     },
     {
       "id": 21428,
