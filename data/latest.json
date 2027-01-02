@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T07:12:24.001Z",
+  "scraped_at": "2027-01-02T07:14:23.869Z",
   "counts": {
-    "products": 1343,
-    "qty_known": 503,
-    "qty_hidden": 42,
+    "products": 1345,
+    "qty_known": 506,
+    "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1135,
-    "total_value": 33864585
+    "sum_qty": 1144,
+    "total_value": 34142585
   },
   "products": [
     {
@@ -18,12 +18,27 @@
       "permalink": "https://pcbuilders.lk/used-palit-rtx-2070-super-8gb/",
       "price_lkr": 75500,
       "is_in_stock": true,
-      "stock_text": "",
-      "qty": null,
-      "qty_known": false,
-      "status": "in_stock_hidden",
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-12.36.51-500x419.png",
+      "categories": "Graphics Cards"
+    },
+    {
+      "id": 69710,
+      "name": "ZOTAC GTX 1070 Mini 8GB GRAPHIC CARD (USED ITEM)",
+      "sku": "CPU-NEW-ZOTAC-GTX-1070-MINI-8GB",
+      "permalink": "https://pcbuilders.lk/used-zotac-gtx-1070-8gb/",
+      "price_lkr": 48500,
+      "is_in_stock": true,
+      "stock_text": "2 in stock",
+      "qty": 2,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/zt-p10700g-10m_image2-500x315.png",
       "categories": "Graphics Cards"
     },
     {
@@ -7105,6 +7120,21 @@
       "on_backorder": false,
       "image": "https://pcbuilders.lk/wp-content/uploads/2024/07/image-removebg-preview-34-1.png",
       "categories": "PC Cases, PC Components"
+    },
+    {
+      "id": 27374,
+      "name": "600W GAMING POWER SUPPLY (USED ITEM)",
+      "sku": "PSU-USED-600W-GAMING",
+      "permalink": "https://pcbuilders.lk/used-600w-psu-used-600w-gaming/",
+      "price_lkr": 6000,
+      "is_in_stock": true,
+      "stock_text": "5 in stock",
+      "qty": 5,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2023/08/image-removebg-preview-7-300x300.png",
+      "categories": "PC Components, Power Supplies"
     },
     {
       "id": 27060,
