@@ -1,14 +1,14 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T11:50:28.933Z",
+  "scraped_at": "2027-01-02T11:52:23.187Z",
   "counts": {
     "products": 1354,
     "qty_known": 514,
     "qty_hidden": 41,
     "backorder": 799,
     "out_of_stock": 0,
-    "sum_qty": 1151,
-    "total_value": 33986085
+    "sum_qty": 1150,
+    "total_value": 33926825.4
   },
   "products": [
     {
@@ -5328,8 +5328,8 @@
       "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
       "price_lkr": 59259.6,
       "is_in_stock": true,
-      "stock_text": "3 in stock",
-      "qty": 3,
+      "stock_text": "2 in stock",
+      "qty": 2,
       "qty_known": true,
       "status": "in_stock_qty",
       "on_backorder": false,
@@ -20325,5 +20325,5 @@
   "baseline": false,
   "previous_date": "2027-01-02 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 0
+  "live_changes_this_poll": 1
 }

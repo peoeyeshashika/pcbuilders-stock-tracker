@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T11:50:29.005Z",
+    "generated_at": "2027-01-02T11:52:23.217Z",
     "decreases": [
       {
         "id": 69224,
@@ -8363,6 +8363,19 @@
         "permalink": "https://pcbuilders.lk/auto-22/",
         "categories": "Motherboards",
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550-Rock-WiFiL1-1-500x417.png"
+      },
+      {
+        "id": 47914,
+        "name": "Lenovo Legion 27″ 27Q-10 IPS 1440P 240Hz 99% SRGB – 68C6GAC4MY (3 YEARS WARRANTY)",
+        "sku": "MON-NEW-LENOVO-LEGION-27-27Q-10-IPS-1440P-240HZ-",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 59259.6,
+        "value": 59259.6,
+        "permalink": "https://pcbuilders.lk/lenovo-mon-new-lenovo-legion-27-27q-10-ips-1440p-240hz/",
+        "categories": "Monitors, Monitors &amp; Display",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/02/image-removebg-preview-69.png"
       },
       {
         "id": 42276,
@@ -8563,14 +8576,14 @@
       }
     ],
     "totals": {
-      "decrease_items": 18,
+      "decrease_items": 19,
       "increase_items": 1,
-      "decrease_units": 20,
+      "decrease_units": 21,
       "increase_units": 1,
-      "decrease_value": 795175.8,
+      "decrease_value": 854435.4,
       "increase_value": 20500,
-      "net_units": -19,
-      "net_value": -774675.8
+      "net_units": -20,
+      "net_value": -833935.4
     }
   }
 ]
