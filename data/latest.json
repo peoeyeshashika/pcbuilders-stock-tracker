@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T10:26:28.193Z",
+  "scraped_at": "2027-01-02T10:28:25.678Z",
   "counts": {
     "products": 1343,
     "qty_known": 503,
@@ -20160,5 +20160,5 @@
   "baseline": false,
   "previous_date": "2027-01-02 open",
   "poll_interval_minutes": 2,
-  "live_changes_this_poll": 1
+  "live_changes_this_poll": 0
 }
