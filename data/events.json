@@ -7966,5 +7966,37 @@
     "permalink": "https://pcbuilders.lk/amd-ryzen-5-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/3048-removebg-preview.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2027-01-02T08:18:24.821Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 30433,
+    "name": "128GB SATA SSD (USED ITEM)",
+    "sku": "SSD-USED-128GB-2",
+    "from": 7,
+    "to": 6,
+    "delta": -1,
+    "price_lkr": 7000,
+    "value": 7000,
+    "permalink": "https://pcbuilders.lk/used-128gb-ssd-used-128gb-2-128gb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2023/09/image-removebg-preview-59.png",
+    "categories": "PC Components, SATA SSD, Storage"
+  },
+  {
+    "at": "2027-01-02T08:18:24.821Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 19627,
+    "name": "GAMDIAS KRATOS M1-600B RGB 600 WATT 80 PLUS BRONZ POWER SUPPLY (2 YEARS WARRANTY)",
+    "sku": "0001723",
+    "from": 5,
+    "to": 4,
+    "delta": -1,
+    "price_lkr": 13500,
+    "value": 13500,
+    "permalink": "https://pcbuilders.lk/gamdias-kratos-m1/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/01/image-removebg-preview-2024-01-24T101414.689.png",
+    "categories": "PC Components, Power Supplies"
   }
 ]
