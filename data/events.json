@@ -8014,5 +8014,21 @@
     "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700x-2/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4856__1_-removebg-preview.png",
     "categories": "AMD, PC Components, Processors"
+  },
+  {
+    "at": "2027-01-02T10:26:28.193Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 54464,
+    "name": "GIGABYTE B550M K WIFI6E MOTHERBOARD (3 YEARS WARRANTY)",
+    "sku": "MB-NEW-GIGABYTE-B550M-K-WIFI6E",
+    "from": 3,
+    "to": 2,
+    "delta": -1,
+    "price_lkr": 52000,
+    "value": 52000,
+    "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b550m-k-wifi6e/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-21T102723.196-500x477.png",
+    "categories": "Motherboards, PC Components"
   }
 ]

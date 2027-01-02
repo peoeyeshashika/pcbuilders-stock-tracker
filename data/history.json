@@ -8310,7 +8310,7 @@
   {
     "date": "2027-01-02",
     "compared_to": "2027-01-02 open",
-    "generated_at": "2027-01-02T10:24:27.057Z",
+    "generated_at": "2027-01-02T10:26:28.261Z",
     "decreases": [
       {
         "id": 52022,
@@ -8352,19 +8352,6 @@
         "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/B550-Rock-WiFiL1-1-500x417.png"
       },
       {
-        "id": 39579,
-        "name": "AMD RYZEN 7 5700X PROCESSOR (TRAY) (3 YEARS WARRANTY)",
-        "sku": "CPU-NEW-AMD-RYZEN-7-5700X-2",
-        "from": 2,
-        "to": 1,
-        "delta": -1,
-        "price_lkr": 59500,
-        "value": 59500,
-        "permalink": "https://pcbuilders.lk/amd-cpu-new-amd-ryzen-7-5700x-2/",
-        "categories": "AMD, PC Components, Processors",
-        "image": "https://pcbuilders.lk/wp-content/uploads/2023/07/4856__1_-removebg-preview.png"
-      },
-      {
         "id": 42276,
         "name": "INTEL CORE I5-14400F PROCESSOR (TRAY) (3 YEARS WARRANTY)",
         "sku": "CPU-NEW-INTEL-CORE-I5-14400F-2",
@@ -8376,6 +8363,19 @@
         "permalink": "https://pcbuilders.lk/intel-cpu-new-intel-core-i5-14400f-2/",
         "categories": "INTEL, PC Components, Processors",
         "image": "https://pcbuilders.lk/wp-content/uploads/2023/12/image-removebg-preview-33.png"
+      },
+      {
+        "id": 54464,
+        "name": "GIGABYTE B550M K WIFI6E MOTHERBOARD (3 YEARS WARRANTY)",
+        "sku": "MB-NEW-GIGABYTE-B550M-K-WIFI6E",
+        "from": 3,
+        "to": 2,
+        "delta": -1,
+        "price_lkr": 52000,
+        "value": 52000,
+        "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b550m-k-wifi6e/",
+        "categories": "Motherboards, PC Components",
+        "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-21T102723.196-500x477.png"
       },
       {
         "id": 18881,
@@ -8528,10 +8528,10 @@
       "increase_items": 1,
       "decrease_units": 16,
       "increase_units": 1,
-      "decrease_value": 597675.8,
+      "decrease_value": 590175.8,
       "increase_value": 20500,
       "net_units": -15,
-      "net_value": -577175.8
+      "net_value": -569675.8
     }
   }
 ]
