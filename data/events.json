@@ -8030,5 +8030,37 @@
     "permalink": "https://pcbuilders.lk/gigabyte-mb-new-gigabyte-b550m-k-wifi6e/",
     "image": "https://pcbuilders.lk/wp-content/uploads/2026/07/image-removebg-preview-2026-07-21T102723.196-500x477.png",
     "categories": "Motherboards, PC Components"
+  },
+  {
+    "at": "2027-01-02T10:54:27.110Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 69224,
+    "name": "PNY 5600MHz 16GB DDR5 Desktop Memory (5 YEARS WARRANTY)",
+    "sku": "RAM-NEW-PNY-5600MHZ-16GB-DDR5-DESKTOP-MEMORY",
+    "from": 9,
+    "to": 7,
+    "delta": -2,
+    "price_lkr": 87500,
+    "value": 175000,
+    "permalink": "https://pcbuilders.lk/pny-ram-new-pny-5600mhz-ddr5-desktop-memory/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2026/12/01-pny-ddr5-desktop-low-profile-heatsink-1x-la-1-500x500.png",
+    "categories": "Desktop RAM"
+  },
+  {
+    "at": "2027-01-02T10:54:27.110Z",
+    "date": "2027-01-02",
+    "direction": "decrease",
+    "id": 20828,
+    "name": "DESKTOP HARD DRIVE – 1TB (USED ITEM)",
+    "sku": "SSD-USED-DESKTOP-HARD-DRIVE&#8212;1TB",
+    "from": 2,
+    "to": 1,
+    "delta": -1,
+    "price_lkr": 12000,
+    "value": 12000,
+    "permalink": "https://pcbuilders.lk/used-hard-ssd-used-desktop-hard-drive-1tb-1tb/",
+    "image": "https://pcbuilders.lk/wp-content/uploads/2024/06/image-removebg-preview-2024-07-02T100909.167.png",
+    "categories": "Hard Drives, PC Components, Storage"
   }
 ]
