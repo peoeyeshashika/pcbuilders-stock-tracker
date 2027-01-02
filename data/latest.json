@@ -1,16 +1,31 @@
 {
   "date": "2027-01-02",
-  "scraped_at": "2027-01-02T07:52:28.494Z",
+  "scraped_at": "2027-01-02T07:54:24.454Z",
   "counts": {
-    "products": 1345,
-    "qty_known": 506,
+    "products": 1346,
+    "qty_known": 507,
     "qty_hidden": 41,
     "backorder": 798,
     "out_of_stock": 0,
-    "sum_qty": 1144,
-    "total_value": 34142585
+    "sum_qty": 1145,
+    "total_value": 34172585
   },
   "products": [
+    {
+      "id": 69747,
+      "name": "ASROCK B550M Pro4 DDR4 MOTHERBOARD (USED ITEM)",
+      "sku": "MB-NEW-ASROCK-B550M-PRO4-DDR4-MOTHER-BOARD",
+      "permalink": "https://pcbuilders.lk/used-asrock-mb-new-asrock-b550m-pro4-ddr4-mother-board/",
+      "price_lkr": 30000,
+      "is_in_stock": true,
+      "stock_text": "1 in stock",
+      "qty": 1,
+      "qty_known": true,
+      "status": "in_stock_qty",
+      "on_backorder": false,
+      "image": "https://pcbuilders.lk/wp-content/uploads/2027/01/B550M-Pro4M2-1-500x417.png",
+      "categories": "Motherboards"
+    },
     {
       "id": 69738,
       "name": "PALIT JETSTREAM RTX 2070 SUPER 8GB Graphics Card (USED ITEM)",
